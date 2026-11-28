@@ -2,7 +2,7 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**6646 attackers** · **1,418,491 hostile actions** · covering 77 day(s) through 2026-11-28
+**6647 attackers** · **1,418,598 hostile actions** · covering 77 day(s) through 2026-11-28
 
 | signal | count |
 |---|---|
@@ -23,7 +23,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `litellm-key-replay` | 246 |
 | `docker-abuse` | 237 |
 | `llamacpp-abuse` | 229 |
-| `ollama-abuse` | 175 |
+| `ollama-abuse` | 176 |
 | `jupyter-abuse` | 59 |
 | `litellm-abuse` | 40 |
 | `vllm-abuse` | 35 |
@@ -40,7 +40,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `litellm` | 479 |
 | `docker` | 400 |
 | `jupyter` | 348 |
-| `ollama` | 322 |
+| `ollama` | 323 |
 | `hfhub` | 277 |
 | `php` | 216 |
 | `ray` | 81 |
@@ -79,7 +79,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `12345` | 366 |
 | `1` | 304 |
 | `admin123` | 269 |
-| `P@ssw0rd` | 260 |
+| `P@ssw0rd` | 259 |
 | `password` | 177 |
 | `1111` | 160 |
 | `123456789` | 156 |
