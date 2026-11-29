@@ -2,7 +2,7 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**6658 attackers** · **1,418,846 hostile actions** · covering 77 day(s) through 2026-11-28
+**6660 attackers** · **1,418,955 hostile actions** · covering 78 day(s) through 2026-11-29
 
 | signal | count |
 |---|---|
@@ -15,15 +15,15 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 13619 |
-| `ssh-bruteforce` | 2068 |
-| `ssh-exploit` | 1499 |
+| `canary-aws-key` | 13621 |
+| `ssh-bruteforce` | 2071 |
+| `ssh-exploit` | 1498 |
 | `redis-exploit` | 1259 |
 | `mcp-abuse` | 367 |
 | `litellm-key-replay` | 248 |
 | `docker-abuse` | 237 |
-| `llamacpp-abuse` | 230 |
-| `ollama-abuse` | 176 |
+| `llamacpp-abuse` | 229 |
+| `ollama-abuse` | 177 |
 | `jupyter-abuse` | 59 |
 | `litellm-abuse` | 40 |
 | `vllm-abuse` | 35 |
@@ -32,7 +32,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 3738 |
+| `ssh` | 3740 |
 | `redis` | 1292 |
 | `mcp` | 728 |
 | `llamacpp` | 647 |
@@ -49,7 +49,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | username | tries |
 |---|---|
-| `root` | 2061 |
+| `root` | 2062 |
 | `345gs5662d34` | 1109 |
 | `admin` | 975 |
 | `ubuntu` | 438 |
@@ -71,12 +71,12 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 |---|---|
 | `345gs5662d34` | 1104 |
 | `3245gs5662d34` | 1097 |
-| `123456` | 1071 |
+| `123456` | 1072 |
 | `123` | 656 |
 | `1234` | 550 |
 | `admin` | 428 |
 | `12345678` | 420 |
-| `12345` | 366 |
+| `12345` | 367 |
 | `1` | 304 |
 | `admin123` | 269 |
 | `P@ssw0rd` | 259 |
@@ -89,7 +89,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | command | times |
 |---|---|
-| `uname` | 1653 |
+| `uname` | 1654 |
 | `cat` | 1420 |
 | `cd` | 1416 |
 | `echo` | 1390 |
