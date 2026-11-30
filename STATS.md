@@ -2,12 +2,12 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**6891 attackers** · **1,452,588 hostile actions** · covering 79 day(s) through 2026-11-30
+**6894 attackers** · **1,452,698 hostile actions** · covering 79 day(s) through 2026-11-30
 
 | signal | count |
 |---|---|
 | GPU / AI-hardware probing | 365 |
-| Used a planted canary credential | 294 |
+| Used a planted canary credential | 295 |
 | Seen on more than one sensor | 554 |
 | Stage-2 hosts named in payloads | 78 |
 
@@ -15,12 +15,12 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 13649 |
+| `canary-aws-key` | 13651 |
 | `ssh-bruteforce` | 2140 |
 | `ssh-exploit` | 1504 |
-| `redis-exploit` | 1322 |
+| `redis-exploit` | 1323 |
 | `mcp-abuse` | 386 |
-| `llamacpp-abuse` | 261 |
+| `llamacpp-abuse` | 262 |
 | `litellm-key-replay` | 259 |
 | `docker-abuse` | 247 |
 | `ollama-abuse` | 180 |
@@ -33,13 +33,13 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | protocol | events |
 |---|---|
 | `ssh` | 3820 |
-| `redis` | 1356 |
-| `mcp` | 780 |
-| `llamacpp` | 688 |
+| `redis` | 1357 |
+| `mcp` | 781 |
+| `llamacpp` | 689 |
 | `vllm` | 526 |
 | `litellm` | 497 |
-| `docker` | 416 |
-| `jupyter` | 357 |
+| `docker` | 417 |
+| `jupyter` | 358 |
 | `ollama` | 328 |
 | `hfhub` | 284 |
 | `php` | 225 |
@@ -78,7 +78,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `12345678` | 425 |
 | `12345` | 371 |
 | `1` | 305 |
-| `admin123` | 272 |
+| `admin123` | 273 |
 | `P@ssw0rd` | 262 |
 | `password` | 178 |
 | `1111` | 163 |
@@ -101,9 +101,9 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `df` | 1227 |
 | `w` | 1226 |
 | `top` | 1225 |
-| `INFO` | 972 |
-| `PING` | 789 |
-| `canary_env` | 657 |
+| `INFO` | 973 |
+| `PING` | 790 |
+| `canary_env` | 658 |
 
 
 _Generated from first-party honeypot capture. CC BY 4.0._
