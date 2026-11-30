@@ -2,27 +2,27 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**6831 attackers** · **1,441,295 hostile actions** · covering 79 day(s) through 2026-11-30
+**6842 attackers** · **1,444,698 hostile actions** · covering 79 day(s) through 2026-11-30
 
 | signal | count |
 |---|---|
-| GPU / AI-hardware probing | 361 |
+| GPU / AI-hardware probing | 362 |
 | Used a planted canary credential | 290 |
-| Seen on more than one sensor | 549 |
-| Stage-2 hosts named in payloads | 75 |
+| Seen on more than one sensor | 550 |
+| Stage-2 hosts named in payloads | 76 |
 
 ### By category
 
 | category | IPs |
 |---|---|
 | `canary-aws-key` | 13639 |
-| `ssh-bruteforce` | 2128 |
+| `ssh-bruteforce` | 2133 |
 | `ssh-exploit` | 1503 |
-| `redis-exploit` | 1308 |
-| `mcp-abuse` | 380 |
+| `redis-exploit` | 1310 |
+| `mcp-abuse` | 382 |
 | `litellm-key-replay` | 257 |
 | `llamacpp-abuse` | 250 |
-| `docker-abuse` | 242 |
+| `docker-abuse` | 243 |
 | `ollama-abuse` | 180 |
 | `jupyter-abuse` | 60 |
 | `litellm-abuse` | 40 |
@@ -32,26 +32,26 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 3805 |
-| `redis` | 1341 |
-| `mcp` | 765 |
+| `ssh` | 3810 |
+| `redis` | 1343 |
+| `mcp` | 767 |
 | `llamacpp` | 675 |
-| `vllm` | 523 |
+| `vllm` | 524 |
 | `litellm` | 495 |
-| `docker` | 411 |
+| `docker` | 412 |
 | `jupyter` | 356 |
 | `ollama` | 327 |
 | `hfhub` | 283 |
 | `php` | 222 |
-| `ray` | 83 |
+| `ray` | 84 |
 
 ### Top usernames tried
 
 | username | tries |
 |---|---|
-| `root` | 2115 |
+| `root` | 2119 |
 | `345gs5662d34` | 1109 |
-| `admin` | 982 |
+| `admin` | 983 |
 | `ubuntu` | 441 |
 | `guest` | 251 |
 | `ftpuser` | 245 |
@@ -74,7 +74,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `123456` | 1088 |
 | `123` | 665 |
 | `1234` | 554 |
-| `admin` | 434 |
+| `admin` | 435 |
 | `12345678` | 424 |
 | `12345` | 370 |
 | `1` | 305 |
@@ -101,9 +101,9 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `df` | 1227 |
 | `w` | 1226 |
 | `top` | 1225 |
-| `INFO` | 957 |
-| `PING` | 777 |
-| `canary_env` | 641 |
+| `INFO` | 958 |
+| `PING` | 779 |
+| `canary_env` | 643 |
 
 
 _Generated from first-party honeypot capture. CC BY 4.0._
