@@ -2,7 +2,7 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**6929 attackers** · **1,453,594 hostile actions** · covering 79 day(s) through 2026-11-30
+**6931 attackers** · **1,453,871 hostile actions** · covering 79 day(s) through 2026-11-30
 
 | signal | count |
 |---|---|
@@ -15,11 +15,11 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 13655 |
-| `ssh-bruteforce` | 2140 |
+| `canary-aws-key` | 13662 |
+| `ssh-bruteforce` | 2141 |
 | `ssh-exploit` | 1505 |
 | `redis-exploit` | 1342 |
-| `mcp-abuse` | 390 |
+| `mcp-abuse` | 391 |
 | `llamacpp-abuse` | 264 |
 | `litellm-key-replay` | 263 |
 | `docker-abuse` | 248 |
@@ -32,11 +32,11 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 3822 |
+| `ssh` | 3823 |
 | `redis` | 1377 |
-| `mcp` | 789 |
+| `mcp` | 790 |
 | `llamacpp` | 692 |
-| `vllm` | 528 |
+| `vllm` | 529 |
 | `litellm` | 501 |
 | `docker` | 418 |
 | `jupyter` | 361 |
@@ -51,8 +51,8 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 |---|---|
 | `root` | 2128 |
 | `345gs5662d34` | 1109 |
-| `admin` | 985 |
-| `ubuntu` | 442 |
+| `admin` | 986 |
+| `ubuntu` | 443 |
 | `guest` | 252 |
 | `ftpuser` | 246 |
 | `user` | 229 |
@@ -72,7 +72,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `345gs5662d34` | 1103 |
 | `3245gs5662d34` | 1097 |
 | `123456` | 1091 |
-| `123` | 669 |
+| `123` | 670 |
 | `1234` | 556 |
 | `admin` | 437 |
 | `12345678` | 425 |
@@ -83,7 +83,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `password` | 178 |
 | `1111` | 163 |
 | `123456789` | 157 |
-| `000000` | 150 |
+| `000000` | 151 |
 
 ### Top commands run
 
@@ -103,7 +103,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `top` | 1225 |
 | `INFO` | 992 |
 | `PING` | 804 |
-| `canary_env` | 664 |
+| `canary_env` | 665 |
 
 
 _Generated from first-party honeypot capture. CC BY 4.0._
