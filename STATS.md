@@ -2,13 +2,13 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**6900 attackers** · **1,452,787 hostile actions** · covering 79 day(s) through 2026-11-30
+**6904 attackers** · **1,452,873 hostile actions** · covering 79 day(s) through 2026-11-30
 
 | signal | count |
 |---|---|
 | GPU / AI-hardware probing | 365 |
 | Used a planted canary credential | 295 |
-| Seen on more than one sensor | 554 |
+| Seen on more than one sensor | 555 |
 | Stage-2 hosts named in payloads | 78 |
 
 ### By category
@@ -18,13 +18,13 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `canary-aws-key` | 13653 |
 | `ssh-bruteforce` | 2140 |
 | `ssh-exploit` | 1504 |
-| `redis-exploit` | 1327 |
-| `mcp-abuse` | 386 |
+| `redis-exploit` | 1329 |
+| `mcp-abuse` | 387 |
 | `llamacpp-abuse` | 263 |
 | `litellm-key-replay` | 259 |
 | `docker-abuse` | 247 |
 | `ollama-abuse` | 180 |
-| `jupyter-abuse` | 61 |
+| `jupyter-abuse` | 62 |
 | `litellm-abuse` | 40 |
 | `vllm-abuse` | 36 |
 
@@ -32,16 +32,16 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 3820 |
-| `redis` | 1361 |
-| `mcp` | 782 |
+| `ssh` | 3821 |
+| `redis` | 1364 |
+| `mcp` | 784 |
 | `llamacpp` | 690 |
-| `vllm` | 526 |
+| `vllm` | 527 |
 | `litellm` | 497 |
 | `docker` | 417 |
-| `jupyter` | 359 |
-| `ollama` | 328 |
-| `hfhub` | 284 |
+| `jupyter` | 360 |
+| `ollama` | 329 |
+| `hfhub` | 285 |
 | `php` | 225 |
 | `ray` | 84 |
 
@@ -101,9 +101,9 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `df` | 1227 |
 | `w` | 1226 |
 | `top` | 1225 |
-| `INFO` | 977 |
-| `PING` | 792 |
-| `canary_env` | 659 |
+| `INFO` | 979 |
+| `PING` | 793 |
+| `canary_env` | 660 |
 
 
 _Generated from first-party honeypot capture. CC BY 4.0._
