@@ -2,7 +2,7 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**6937 attackers** · **1,454,679 hostile actions** · covering 80 day(s) through 2026-12-01
+**6939 attackers** · **1,454,928 hostile actions** · covering 80 day(s) through 2026-12-01
 
 | signal | count |
 |---|---|
@@ -20,8 +20,8 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `ssh-exploit` | 1505 |
 | `redis-exploit` | 1344 |
 | `mcp-abuse` | 391 |
-| `llamacpp-abuse` | 265 |
-| `litellm-key-replay` | 264 |
+| `llamacpp-abuse` | 266 |
+| `litellm-key-replay` | 265 |
 | `docker-abuse` | 248 |
 | `ollama-abuse` | 181 |
 | `jupyter-abuse` | 62 |
@@ -34,12 +34,12 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 |---|---|
 | `ssh` | 3823 |
 | `redis` | 1379 |
-| `mcp` | 791 |
-| `llamacpp` | 693 |
+| `mcp` | 792 |
+| `llamacpp` | 694 |
 | `vllm` | 530 |
-| `litellm` | 502 |
+| `litellm` | 503 |
 | `docker` | 418 |
-| `jupyter` | 361 |
+| `jupyter` | 362 |
 | `ollama` | 330 |
 | `hfhub` | 285 |
 | `php` | 225 |
@@ -54,7 +54,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `admin` | 986 |
 | `ubuntu` | 443 |
 | `guest` | 252 |
-| `ftpuser` | 246 |
+| `ftpuser` | 247 |
 | `user` | 229 |
 | `test` | 179 |
 | `ftp` | 159 |
@@ -103,7 +103,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `top` | 1225 |
 | `INFO` | 994 |
 | `PING` | 806 |
-| `canary_env` | 666 |
+| `canary_env` | 667 |
 
 
 _Generated from first-party honeypot capture. CC BY 4.0._
