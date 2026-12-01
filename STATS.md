@@ -2,13 +2,13 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7007 attackers** · **1,467,203 hostile actions** · covering 80 day(s) through 2026-12-01
+**7017 attackers** · **1,467,346 hostile actions** · covering 80 day(s) through 2026-12-01
 
 | signal | count |
 |---|---|
-| GPU / AI-hardware probing | 370 |
+| GPU / AI-hardware probing | 371 |
 | Used a planted canary credential | 302 |
-| Seen on more than one sensor | 561 |
+| Seen on more than one sensor | 562 |
 | Stage-2 hosts named in payloads | 78 |
 
 ### By category
@@ -18,31 +18,31 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `canary-aws-key` | 13686 |
 | `ssh-bruteforce` | 2149 |
 | `ssh-exploit` | 1506 |
-| `redis-exploit` | 1371 |
+| `redis-exploit` | 1377 |
 | `mcp-abuse` | 394 |
 | `llamacpp-abuse` | 278 |
-| `litellm-key-replay` | 269 |
-| `docker-abuse` | 251 |
+| `litellm-key-replay` | 270 |
+| `docker-abuse` | 252 |
 | `ollama-abuse` | 183 |
 | `jupyter-abuse` | 64 |
 | `litellm-abuse` | 40 |
-| `vllm-abuse` | 37 |
+| `vllm-abuse` | 38 |
 
 ### By protocol
 
 | protocol | events |
 |---|---|
 | `ssh` | 3836 |
-| `redis` | 1406 |
-| `mcp` | 810 |
-| `llamacpp` | 712 |
-| `vllm` | 540 |
-| `litellm` | 509 |
-| `docker` | 422 |
+| `redis` | 1413 |
+| `mcp` | 811 |
+| `llamacpp` | 714 |
+| `vllm` | 542 |
+| `litellm` | 510 |
+| `docker` | 423 |
 | `jupyter` | 369 |
 | `ollama` | 335 |
 | `hfhub` | 287 |
-| `php` | 228 |
+| `php` | 229 |
 | `ray` | 90 |
 
 ### Top usernames tried
@@ -101,9 +101,9 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `df` | 1227 |
 | `w` | 1226 |
 | `top` | 1225 |
-| `INFO` | 1015 |
-| `PING` | 826 |
-| `canary_env` | 683 |
+| `INFO` | 1021 |
+| `PING` | 833 |
+| `canary_env` | 685 |
 
 
 _Generated from first-party honeypot capture. CC BY 4.0._
