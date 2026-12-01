@@ -2,11 +2,11 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**6973 attackers** · **1,466,355 hostile actions** · covering 80 day(s) through 2026-12-01
+**6978 attackers** · **1,466,388 hostile actions** · covering 80 day(s) through 2026-12-01
 
 | signal | count |
 |---|---|
-| GPU / AI-hardware probing | 369 |
+| GPU / AI-hardware probing | 370 |
 | Used a planted canary credential | 300 |
 | Seen on more than one sensor | 557 |
 | Stage-2 hosts named in payloads | 78 |
@@ -18,13 +18,13 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `canary-aws-key` | 13683 |
 | `ssh-bruteforce` | 2145 |
 | `ssh-exploit` | 1506 |
-| `redis-exploit` | 1357 |
+| `redis-exploit` | 1358 |
 | `mcp-abuse` | 394 |
 | `llamacpp-abuse` | 272 |
 | `litellm-key-replay` | 268 |
-| `docker-abuse` | 250 |
-| `ollama-abuse` | 181 |
-| `jupyter-abuse` | 62 |
+| `docker-abuse` | 251 |
+| `ollama-abuse` | 182 |
+| `jupyter-abuse` | 63 |
 | `litellm-abuse` | 40 |
 | `vllm-abuse` | 36 |
 
@@ -33,17 +33,17 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | protocol | events |
 |---|---|
 | `ssh` | 3829 |
-| `redis` | 1392 |
-| `mcp` | 801 |
+| `redis` | 1393 |
+| `mcp` | 802 |
 | `llamacpp` | 703 |
-| `vllm` | 532 |
+| `vllm` | 535 |
 | `litellm` | 506 |
-| `docker` | 420 |
-| `jupyter` | 362 |
-| `ollama` | 330 |
+| `docker` | 421 |
+| `jupyter` | 365 |
+| `ollama` | 332 |
 | `hfhub` | 285 |
 | `php` | 227 |
-| `ray` | 87 |
+| `ray` | 89 |
 
 ### Top usernames tried
 
