@@ -2,13 +2,13 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7059 attackers** · **1,469,760 hostile actions** · covering 81 day(s) through 2026-12-02
+**7063 attackers** · **1,469,956 hostile actions** · covering 81 day(s) through 2026-12-02
 
 | signal | count |
 |---|---|
 | GPU / AI-hardware probing | 372 |
 | Used a planted canary credential | 325 |
-| Seen on more than one sensor | 563 |
+| Seen on more than one sensor | 564 |
 | Stage-2 hosts named in payloads | 79 |
 
 ### By category
@@ -16,11 +16,11 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | category | IPs |
 |---|---|
 | `canary-aws-key` | 13713 |
-| `ssh-bruteforce` | 2149 |
+| `ssh-bruteforce` | 2150 |
 | `ssh-exploit` | 1507 |
-| `redis-exploit` | 1384 |
+| `redis-exploit` | 1386 |
 | `mcp-abuse` | 395 |
-| `llamacpp-abuse` | 283 |
+| `llamacpp-abuse` | 284 |
 | `litellm-key-replay` | 272 |
 | `docker-abuse` | 254 |
 | `ollama-abuse` | 183 |
@@ -32,17 +32,17 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 3837 |
-| `redis` | 1420 |
-| `mcp` | 817 |
-| `llamacpp` | 719 |
-| `vllm` | 542 |
-| `litellm` | 512 |
+| `ssh` | 3838 |
+| `redis` | 1422 |
+| `mcp` | 818 |
+| `llamacpp` | 721 |
+| `vllm` | 543 |
+| `litellm` | 513 |
 | `docker` | 425 |
 | `jupyter` | 369 |
 | `ollama` | 335 |
 | `hfhub` | 287 |
-| `php` | 230 |
+| `php` | 231 |
 | `ray` | 90 |
 
 ### Top usernames tried
@@ -52,7 +52,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `root` | 2129 |
 | `345gs5662d34` | 1109 |
 | `admin` | 993 |
-| `ubuntu` | 443 |
+| `ubuntu` | 444 |
 | `guest` | 254 |
 | `ftpuser` | 249 |
 | `user` | 230 |
@@ -101,9 +101,9 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `df` | 1227 |
 | `w` | 1226 |
 | `top` | 1225 |
-| `INFO` | 1028 |
-| `PING` | 840 |
-| `canary_env` | 691 |
+| `INFO` | 1030 |
+| `PING` | 842 |
+| `canary_env` | 692 |
 
 
 _Generated from first-party honeypot capture. CC BY 4.0._
