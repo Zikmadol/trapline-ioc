@@ -2,13 +2,13 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7079 attackers** · **1,471,410 hostile actions** · covering 81 day(s) through 2026-12-02
+**7081 attackers** · **1,471,876 hostile actions** · covering 81 day(s) through 2026-12-02
 
 | signal | count |
 |---|---|
 | GPU / AI-hardware probing | 374 |
 | Used a planted canary credential | 325 |
-| Seen on more than one sensor | 565 |
+| Seen on more than one sensor | 566 |
 | Stage-2 hosts named in payloads | 79 |
 
 ### By category
@@ -20,8 +20,8 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `ssh-exploit` | 1507 |
 | `redis-exploit` | 1391 |
 | `mcp-abuse` | 397 |
-| `llamacpp-abuse` | 286 |
-| `litellm-key-replay` | 274 |
+| `llamacpp-abuse` | 287 |
+| `litellm-key-replay` | 275 |
 | `docker-abuse` | 255 |
 | `ollama-abuse` | 183 |
 | `jupyter-abuse` | 65 |
@@ -32,15 +32,15 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 3840 |
+| `ssh` | 3841 |
 | `redis` | 1427 |
-| `mcp` | 823 |
-| `llamacpp` | 726 |
-| `vllm` | 544 |
-| `litellm` | 516 |
+| `mcp` | 825 |
+| `llamacpp` | 727 |
+| `vllm` | 545 |
+| `litellm` | 517 |
 | `docker` | 426 |
-| `jupyter` | 371 |
-| `ollama` | 335 |
+| `jupyter` | 372 |
+| `ollama` | 336 |
 | `hfhub` | 291 |
 | `php` | 232 |
 | `ray` | 90 |
@@ -70,7 +70,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | password | tries |
 |---|---|
 | `345gs5662d34` | 1103 |
-| `123456` | 1098 |
+| `123456` | 1099 |
 | `3245gs5662d34` | 1097 |
 | `123` | 672 |
 | `1234` | 563 |
@@ -103,7 +103,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `top` | 1225 |
 | `INFO` | 1033 |
 | `PING` | 846 |
-| `canary_env` | 696 |
+| `canary_env` | 697 |
 
 
 _Generated from first-party honeypot capture. CC BY 4.0._
