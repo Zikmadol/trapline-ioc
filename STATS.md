@@ -2,7 +2,7 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7142 attackers** · **1,475,295 hostile actions** · covering 82 day(s) through 2026-12-03
+**7145 attackers** · **1,475,492 hostile actions** · covering 82 day(s) through 2026-12-03
 
 | signal | count |
 |---|---|
@@ -16,11 +16,11 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | category | IPs |
 |---|---|
 | `canary-aws-key` | 13721 |
-| `ssh-bruteforce` | 2159 |
+| `ssh-bruteforce` | 2160 |
 | `ssh-exploit` | 1509 |
-| `redis-exploit` | 1406 |
+| `redis-exploit` | 1407 |
 | `mcp-abuse` | 400 |
-| `llamacpp-abuse` | 301 |
+| `llamacpp-abuse` | 302 |
 | `litellm-key-replay` | 284 |
 | `docker-abuse` | 260 |
 | `ollama-abuse` | 186 |
@@ -32,10 +32,10 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 3851 |
-| `redis` | 1442 |
-| `mcp` | 853 |
-| `llamacpp` | 752 |
+| `ssh` | 3852 |
+| `redis` | 1443 |
+| `mcp` | 854 |
+| `llamacpp` | 753 |
 | `vllm` | 552 |
 | `litellm` | 531 |
 | `docker` | 432 |
@@ -51,7 +51,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 |---|---|
 | `root` | 2135 |
 | `345gs5662d34` | 1109 |
-| `admin` | 1000 |
+| `admin` | 1001 |
 | `ubuntu` | 444 |
 | `guest` | 256 |
 | `ftpuser` | 254 |
@@ -74,7 +74,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `3245gs5662d34` | 1097 |
 | `123` | 672 |
 | `1234` | 565 |
-| `admin` | 449 |
+| `admin` | 450 |
 | `12345678` | 432 |
 | `12345` | 379 |
 | `1` | 312 |
@@ -101,9 +101,9 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `df` | 1227 |
 | `w` | 1226 |
 | `top` | 1225 |
-| `INFO` | 1041 |
+| `INFO` | 1042 |
 | `PING` | 853 |
-| `canary_env` | 714 |
+| `canary_env` | 715 |
 
 
 _Generated from first-party honeypot capture. CC BY 4.0._
