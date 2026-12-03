@@ -2,7 +2,7 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7165 attackers** · **1,476,608 hostile actions** · covering 82 day(s) through 2026-12-03
+**7166 attackers** · **1,479,203 hostile actions** · covering 82 day(s) through 2026-12-03
 
 | signal | count |
 |---|---|
@@ -15,7 +15,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 13724 |
+| `canary-aws-key` | 13728 |
 | `ssh-bruteforce` | 2162 |
 | `ssh-exploit` | 1511 |
 | `redis-exploit` | 1413 |
@@ -23,7 +23,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `llamacpp-abuse` | 305 |
 | `litellm-key-replay` | 285 |
 | `docker-abuse` | 259 |
-| `ollama-abuse` | 189 |
+| `ollama-abuse` | 190 |
 | `jupyter-abuse` | 65 |
 | `vllm-abuse` | 40 |
 | `litellm-abuse` | 40 |
@@ -40,7 +40,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `litellm` | 533 |
 | `docker` | 435 |
 | `jupyter` | 378 |
-| `ollama` | 346 |
+| `ollama` | 347 |
 | `hfhub` | 297 |
 | `php` | 235 |
 | `ray` | 90 |
@@ -54,8 +54,8 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `admin` | 1002 |
 | `ubuntu` | 445 |
 | `guest` | 256 |
-| `ftpuser` | 256 |
-| `user` | 232 |
+| `ftpuser` | 255 |
+| `user` | 231 |
 | `test` | 180 |
 | `ftp` | 165 |
 | `config` | 150 |
@@ -69,20 +69,20 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | password | tries |
 |---|---|
-| `123456` | 1106 |
+| `123456` | 1105 |
 | `345gs5662d34` | 1103 |
 | `3245gs5662d34` | 1097 |
-| `123` | 673 |
+| `123` | 672 |
 | `1234` | 565 |
 | `admin` | 450 |
-| `12345678` | 433 |
+| `12345678` | 432 |
 | `12345` | 379 |
 | `1` | 313 |
 | `admin123` | 279 |
 | `P@ssw0rd` | 269 |
 | `password` | 180 |
-| `1111` | 170 |
-| `123456789` | 162 |
+| `1111` | 169 |
+| `123456789` | 161 |
 | `admin@123` | 156 |
 
 ### Top commands run
