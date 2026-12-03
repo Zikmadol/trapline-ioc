@@ -2,13 +2,13 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7118 attackers** · **1,474,657 hostile actions** · covering 82 day(s) through 2026-12-03
+**7119 attackers** · **1,474,775 hostile actions** · covering 82 day(s) through 2026-12-03
 
 | signal | count |
 |---|---|
 | GPU / AI-hardware probing | 375 |
 | Used a planted canary credential | 327 |
-| Seen on more than one sensor | 570 |
+| Seen on more than one sensor | 573 |
 | Stage-2 hosts named in payloads | 80 |
 
 ### By category
@@ -16,7 +16,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | category | IPs |
 |---|---|
 | `canary-aws-key` | 13720 |
-| `ssh-bruteforce` | 2155 |
+| `ssh-bruteforce` | 2156 |
 | `ssh-exploit` | 1507 |
 | `redis-exploit` | 1402 |
 | `mcp-abuse` | 399 |
@@ -32,14 +32,14 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 3845 |
+| `ssh` | 3846 |
 | `redis` | 1438 |
-| `mcp` | 837 |
-| `llamacpp` | 743 |
-| `vllm` | 548 |
+| `mcp` | 849 |
+| `llamacpp` | 746 |
+| `vllm` | 549 |
 | `litellm` | 527 |
 | `docker` | 430 |
-| `jupyter` | 373 |
+| `jupyter` | 376 |
 | `ollama` | 337 |
 | `hfhub` | 293 |
 | `php` | 234 |
@@ -51,39 +51,39 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 |---|---|
 | `root` | 2131 |
 | `345gs5662d34` | 1109 |
-| `admin` | 997 |
+| `admin` | 998 |
 | `ubuntu` | 443 |
-| `guest` | 255 |
-| `ftpuser` | 253 |
+| `guest` | 256 |
+| `ftpuser` | 254 |
 | `user` | 230 |
 | `test` | 180 |
-| `ftp` | 164 |
-| `config` | 149 |
+| `ftp` | 165 |
+| `config` | 150 |
 | `deploy` | 134 |
-| `george` | 132 |
-| `bin` | 131 |
+| `george` | 133 |
+| `bin` | 132 |
 | `git` | 129 |
-| `1234` | 128 |
+| `1234` | 129 |
 
 ### Top passwords tried
 
 | password | tries |
 |---|---|
 | `345gs5662d34` | 1103 |
-| `123456` | 1100 |
+| `123456` | 1101 |
 | `3245gs5662d34` | 1097 |
 | `123` | 672 |
-| `1234` | 564 |
-| `admin` | 447 |
-| `12345678` | 431 |
-| `12345` | 378 |
-| `1` | 310 |
-| `admin123` | 277 |
-| `P@ssw0rd` | 267 |
+| `1234` | 565 |
+| `admin` | 448 |
+| `12345678` | 432 |
+| `12345` | 379 |
+| `1` | 311 |
+| `admin123` | 278 |
+| `P@ssw0rd` | 268 |
 | `password` | 180 |
-| `1111` | 168 |
+| `1111` | 169 |
 | `123456789` | 161 |
-| `admin@123` | 155 |
+| `admin@123` | 156 |
 
 ### Top commands run
 
