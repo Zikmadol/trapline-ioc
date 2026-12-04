@@ -2,12 +2,12 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7193 attackers** · **1,482,921 hostile actions** · covering 83 day(s) through 2026-12-04
+**7194 attackers** · **1,483,077 hostile actions** · covering 83 day(s) through 2026-12-04
 
 | signal | count |
 |---|---|
 | GPU / AI-hardware probing | 379 |
-| Used a planted canary credential | 335 |
+| Used a planted canary credential | 336 |
 | Seen on more than one sensor | 582 |
 | Stage-2 hosts named in payloads | 80 |
 
@@ -15,13 +15,13 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 13740 |
+| `canary-aws-key` | 13746 |
 | `ssh-bruteforce` | 2164 |
 | `ssh-exploit` | 1511 |
 | `redis-exploit` | 1421 |
 | `mcp-abuse` | 402 |
 | `llamacpp-abuse` | 310 |
-| `litellm-key-replay` | 289 |
+| `litellm-key-replay` | 290 |
 | `docker-abuse` | 259 |
 | `ollama-abuse` | 191 |
 | `jupyter-abuse` | 65 |
@@ -37,12 +37,12 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `mcp` | 864 |
 | `llamacpp` | 766 |
 | `vllm` | 554 |
-| `litellm` | 538 |
+| `litellm` | 539 |
 | `docker` | 435 |
-| `jupyter` | 379 |
+| `jupyter` | 380 |
 | `ollama` | 348 |
 | `hfhub` | 297 |
-| `php` | 236 |
+| `php` | 237 |
 | `ray` | 90 |
 
 ### Top usernames tried
