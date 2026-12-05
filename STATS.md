@@ -2,46 +2,46 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7272 attackers** · **5,981,568 hostile actions** · covering 84 day(s) through 2026-12-05
+**7282 attackers** · **6,245,093 hostile actions** · covering 84 day(s) through 2026-12-05
 
 | signal | count |
 |---|---|
-| GPU / AI-hardware probing | 380 |
-| Used a planted canary credential | 346 |
-| Seen on more than one sensor | 588 |
+| GPU / AI-hardware probing | 381 |
+| Used a planted canary credential | 348 |
+| Seen on more than one sensor | 590 |
 | Stage-2 hosts named in payloads | 81 |
 
 ### By category
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 13787 |
-| `ssh-bruteforce` | 2173 |
-| `ssh-exploit` | 1512 |
-| `redis-exploit` | 1433 |
+| `canary-aws-key` | 13796 |
+| `ssh-bruteforce` | 2174 |
+| `ssh-exploit` | 1513 |
+| `redis-exploit` | 1436 |
 | `mcp-abuse` | 406 |
 | `llamacpp-abuse` | 326 |
-| `litellm-key-replay` | 302 |
+| `litellm-key-replay` | 304 |
 | `docker-abuse` | 265 |
-| `ollama-abuse` | 193 |
-| `jupyter-abuse` | 67 |
-| `litellm-abuse` | 43 |
-| `vllm-abuse` | 42 |
+| `ollama-abuse` | 194 |
+| `jupyter-abuse` | 66 |
+| `litellm-abuse` | 45 |
+| `vllm-abuse` | 41 |
 
 ### By protocol
 
 | protocol | events |
 |---|---|
-| `ssh` | 3875 |
-| `redis` | 1470 |
-| `mcp` | 893 |
-| `llamacpp` | 797 |
-| `vllm` | 570 |
-| `litellm` | 568 |
+| `ssh` | 3878 |
+| `redis` | 1473 |
+| `mcp` | 895 |
+| `llamacpp` | 799 |
+| `vllm` | 572 |
+| `litellm` | 572 |
 | `docker` | 444 |
-| `jupyter` | 398 |
-| `ollama` | 356 |
-| `hfhub` | 310 |
+| `jupyter` | 400 |
+| `ollama` | 357 |
+| `hfhub` | 311 |
 | `php` | 239 |
 | `ray` | 90 |
 
@@ -51,58 +51,58 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 |---|---|
 | `root` | 2144 |
 | `345gs5662d34` | 1109 |
-| `admin` | 1007 |
+| `admin` | 1009 |
 | `ubuntu` | 444 |
-| `guest` | 259 |
-| `ftpuser` | 259 |
-| `user` | 232 |
+| `guest` | 260 |
+| `ftpuser` | 260 |
+| `user` | 233 |
 | `test` | 181 |
-| `ftp` | 169 |
-| `config` | 153 |
+| `ftp` | 170 |
+| `config` | 154 |
+| `george` | 137 |
 | `deploy` | 136 |
-| `george` | 136 |
-| `bin` | 135 |
-| `1234` | 132 |
-| `anton` | 132 |
+| `bin` | 136 |
+| `1234` | 133 |
+| `anton` | 133 |
 
 ### Top passwords tried
 
 | password | tries |
 |---|---|
-| `123456` | 1110 |
+| `123456` | 1112 |
 | `345gs5662d34` | 1103 |
 | `3245gs5662d34` | 1097 |
-| `123` | 674 |
-| `1234` | 569 |
-| `admin` | 456 |
-| `12345678` | 436 |
-| `12345` | 384 |
-| `1` | 313 |
-| `admin123` | 282 |
-| `P@ssw0rd` | 271 |
+| `123` | 676 |
+| `1234` | 570 |
+| `admin` | 458 |
+| `12345678` | 437 |
+| `12345` | 385 |
+| `1` | 315 |
+| `admin123` | 283 |
+| `P@ssw0rd` | 272 |
 | `password` | 184 |
-| `1111` | 173 |
+| `1111` | 174 |
 | `123456789` | 162 |
-| `admin@123` | 159 |
+| `admin@123` | 160 |
 
 ### Top commands run
 
 | command | times |
 |---|---|
-| `uname` | 1669 |
+| `uname` | 1670 |
 | `cd` | 1438 |
 | `cat` | 1430 |
-| `echo` | 1414 |
-| `crontab` | 1358 |
-| `lscpu` | 1350 |
+| `echo` | 1415 |
+| `crontab` | 1359 |
+| `lscpu` | 1351 |
 | `ls` | 1238 |
 | `free` | 1231 |
 | `whoami` | 1229 |
 | `df` | 1227 |
 | `w` | 1226 |
 | `top` | 1225 |
-| `INFO` | 1056 |
-| `PING` | 869 |
+| `INFO` | 1058 |
+| `PING` | 871 |
 | `canary_env` | 751 |
 
 
