@@ -2,7 +2,7 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7333 attackers** · **6,284,818 hostile actions** · covering 85 day(s) through 2026-12-06
+**7338 attackers** · **6,286,474 hostile actions** · covering 85 day(s) through 2026-12-06
 
 | signal | count |
 |---|---|
@@ -15,29 +15,29 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 13863 |
+| `canary-aws-key` | 13866 |
 | `ssh-bruteforce` | 2180 |
 | `ssh-exploit` | 1514 |
-| `redis-exploit` | 1450 |
-| `mcp-abuse` | 409 |
-| `llamacpp-abuse` | 338 |
-| `litellm-key-replay` | 311 |
+| `redis-exploit` | 1451 |
+| `mcp-abuse` | 408 |
+| `llamacpp-abuse` | 339 |
+| `litellm-key-replay` | 312 |
 | `docker-abuse` | 265 |
 | `ollama-abuse` | 196 |
 | `jupyter-abuse` | 66 |
-| `litellm-abuse` | 47 |
-| `vllm-abuse` | 42 |
+| `litellm-abuse` | 48 |
+| `vllm-abuse` | 44 |
 
 ### By protocol
 
 | protocol | events |
 |---|---|
 | `ssh` | 3890 |
-| `redis` | 1488 |
-| `mcp` | 913 |
-| `llamacpp` | 821 |
-| `litellm` | 587 |
-| `vllm` | 582 |
+| `redis` | 1489 |
+| `mcp` | 914 |
+| `llamacpp` | 824 |
+| `litellm` | 588 |
+| `vllm` | 583 |
 | `docker` | 447 |
 | `jupyter` | 407 |
 | `ollama` | 361 |
@@ -79,7 +79,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `12345` | 389 |
 | `1` | 316 |
 | `admin123` | 285 |
-| `P@ssw0rd` | 276 |
+| `P@ssw0rd` | 277 |
 | `password` | 183 |
 | `1111` | 176 |
 | `123456789` | 164 |
@@ -101,9 +101,9 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `df` | 1227 |
 | `w` | 1226 |
 | `top` | 1225 |
-| `INFO` | 1067 |
-| `PING` | 877 |
-| `canary_env` | 770 |
+| `INFO` | 1068 |
+| `PING` | 878 |
+| `canary_env` | 772 |
 
 
 _Generated from first-party honeypot capture. CC BY 4.0._
