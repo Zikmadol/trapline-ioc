@@ -2,7 +2,7 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7427 attackers** · **6,328,942 hostile actions** · covering 86 day(s) through 2026-12-07
+**7429 attackers** · **6,330,331 hostile actions** · covering 86 day(s) through 2026-12-07
 
 | signal | count |
 |---|---|
@@ -15,15 +15,15 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 13954 |
-| `ssh-bruteforce` | 2193 |
+| `canary-aws-key` | 13956 |
+| `ssh-bruteforce` | 2194 |
 | `ssh-exploit` | 1516 |
 | `redis-exploit` | 1475 |
 | `mcp-abuse` | 411 |
 | `llamacpp-abuse` | 356 |
 | `litellm-key-replay` | 325 |
 | `docker-abuse` | 266 |
-| `ollama-abuse` | 198 |
+| `ollama-abuse` | 199 |
 | `jupyter-abuse` | 70 |
 | `litellm-abuse` | 46 |
 | `vllm-abuse` | 45 |
@@ -32,7 +32,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 3906 |
+| `ssh` | 3907 |
 | `redis` | 1514 |
 | `mcp` | 931 |
 | `llamacpp` | 855 |
@@ -40,16 +40,16 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `vllm` | 594 |
 | `docker` | 451 |
 | `jupyter` | 425 |
-| `ollama` | 364 |
+| `ollama` | 365 |
 | `hfhub` | 328 |
-| `php` | 245 |
+| `php` | 247 |
 | `ray` | 92 |
 
 ### Top usernames tried
 
 | username | tries |
 |---|---|
-| `root` | 2152 |
+| `root` | 2153 |
 | `345gs5662d34` | 1109 |
 | `admin` | 1020 |
 | `ubuntu` | 446 |
@@ -69,7 +69,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | password | tries |
 |---|---|
-| `123456` | 1121 |
+| `123456` | 1122 |
 | `345gs5662d34` | 1103 |
 | `3245gs5662d34` | 1097 |
 | `123` | 677 |
@@ -89,7 +89,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | command | times |
 |---|---|
-| `uname` | 1677 |
+| `uname` | 1678 |
 | `cd` | 1440 |
 | `cat` | 1432 |
 | `echo` | 1417 |
