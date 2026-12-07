@@ -2,7 +2,7 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7458 attackers** · **6,349,742 hostile actions** · covering 86 day(s) through 2026-12-07
+**7458 attackers** · **6,352,456 hostile actions** · covering 86 day(s) through 2026-12-07
 
 | signal | count |
 |---|---|
@@ -15,7 +15,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 13976 |
+| `canary-aws-key` | 13978 |
 | `ssh-bruteforce` | 2196 |
 | `ssh-exploit` | 1518 |
 | `redis-exploit` | 1484 |
@@ -32,7 +32,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 3911 |
+| `ssh` | 3912 |
 | `redis` | 1523 |
 | `mcp` | 932 |
 | `llamacpp` | 862 |
@@ -49,7 +49,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | username | tries |
 |---|---|
-| `root` | 2155 |
+| `root` | 2156 |
 | `345gs5662d34` | 1109 |
 | `admin` | 1022 |
 | `ubuntu` | 446 |
@@ -63,7 +63,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `bin` | 140 |
 | `1234` | 138 |
 | `anton` | 137 |
-| `guest1` | 137 |
+| `installer` | 137 |
 
 ### Top passwords tried
 
