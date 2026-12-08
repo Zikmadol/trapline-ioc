@@ -2,7 +2,7 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7484 attackers** · **6,363,868 hostile actions** · covering 87 day(s) through 2026-12-08
+**7485 attackers** · **6,365,786 hostile actions** · covering 87 day(s) through 2026-12-08
 
 | signal | count |
 |---|---|
@@ -15,8 +15,8 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 14015 |
-| `ssh-bruteforce` | 2199 |
+| `canary-aws-key` | 14018 |
+| `ssh-bruteforce` | 2200 |
 | `ssh-exploit` | 1519 |
 | `redis-exploit` | 1488 |
 | `mcp-abuse` | 413 |
@@ -32,12 +32,12 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 3917 |
+| `ssh` | 3918 |
 | `redis` | 1528 |
 | `mcp` | 935 |
 | `llamacpp` | 866 |
 | `litellm` | 617 |
-| `vllm` | 596 |
+| `vllm` | 597 |
 | `docker` | 461 |
 | `jupyter` | 427 |
 | `ollama` | 369 |
@@ -51,10 +51,10 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 |---|---|
 | `root` | 2157 |
 | `345gs5662d34` | 1109 |
-| `admin` | 1023 |
+| `admin` | 1025 |
 | `ubuntu` | 447 |
 | `guest` | 266 |
-| `ftpuser` | 266 |
+| `ftpuser` | 265 |
 | `user` | 231 |
 | `test` | 179 |
 | `ftp` | 175 |
@@ -74,7 +74,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `3245gs5662d34` | 1097 |
 | `123` | 679 |
 | `1234` | 577 |
-| `admin` | 469 |
+| `admin` | 470 |
 | `12345678` | 444 |
 | `12345` | 394 |
 | `1` | 317 |
