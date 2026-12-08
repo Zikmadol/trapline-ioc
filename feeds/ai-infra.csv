@@ -1,4 +1,5 @@
 ip,category,confidence,first_seen,last_seen,tags
+95.105.2.129,canary-aws-key,98,2026-12-08,2026-12-08,canary|cloud-abuse|credential-abuse|honeypot
 68.164.17.108,canary-aws-key,98,2026-12-08,2026-12-08,abuse|canary|cloud-abuse|credential-abuse|honeypot|litellm|vllm
 66.229.53.148,canary-aws-key,98,2026-12-08,2026-12-08,canary|cloud-abuse|credential-abuse|honeypot
 64.89.163.64,canary-aws-key,98,2026-12-05,2026-12-08,abuse|canary|cloud-abuse|credential-abuse|honeypot|llamacpp|ollama|prompt-abuse
@@ -7,11 +8,14 @@ ip,category,confidence,first_seen,last_seen,tags
 101.133.142.81,canary-aws-key,98,2026-12-04,2026-12-08,abuse|canary|cloud-abuse|credential-abuse|hfhub|honeypot|jupyter|litellm|llamacpp|mcp|vllm
 71.6.232.23,redis-exploit,95,2026-09-14,2026-12-08,exploit|honeypot|llamacpp|mcp|multi-sensor|php|redis
 71.6.167.142,redis-exploit,95,2026-10-25,2026-12-08,docker|exploit|honeypot|jupyter|llamacpp|multi-sensor|ollama|redis|ssh
+71.6.146.186,redis-exploit,95,2026-09-20,2026-12-08,exploit|honeypot|llamacpp|mcp|multi-sensor|ollama|php|redis|ssh|vllm
 71.6.146.185,redis-exploit,95,2026-10-17,2026-12-08,docker|exploit|hfhub|honeypot|jupyter|litellm|llamacpp|mcp|multi-sensor|redis|ssh|vllm
 69.5.20.202,llamacpp-abuse,95,2026-09-18,2026-12-08,abuse|honeypot|llamacpp|multi-sensor|prompt-abuse
 69.5.169.16,redis-exploit,95,2026-10-10,2026-12-08,exploit|hfhub|honeypot|multi-sensor|php|redis
 66.228.62.150,redis-exploit,95,2026-09-21,2026-12-08,docker|exploit|hfhub|honeypot|jupyter|litellm|llamacpp|mcp|multi-sensor|ollama|php|ray|redis|ssh|vllm
+66.228.53.46,redis-exploit,95,2026-09-16,2026-12-08,docker|exploit|hfhub|honeypot|jupyter|litellm|llamacpp|multi-sensor|redis|ssh|vllm
 66.228.40.100,redis-exploit,95,2026-09-16,2026-12-08,exploit|hfhub|honeypot|jupyter|llamacpp|multi-sensor|ray|redis|vllm
+66.132.195.82,redis-exploit,95,2026-10-02,2026-12-08,exploit|hfhub|honeypot|litellm|multi-sensor|php|redis
 66.132.172.216,redis-exploit,95,2026-09-14,2026-12-08,docker|exploit|honeypot|mcp|multi-sensor|redis|ssh|vllm
 65.49.1.80,redis-exploit,95,2026-09-22,2026-12-08,docker|exploit|hfhub|honeypot|jupyter|llamacpp|mcp|multi-sensor|ollama|php|redis|ssh
 65.49.1.192,redis-exploit,95,2026-09-15,2026-12-08,docker|exploit|hfhub|honeypot|jupyter|llamacpp|mcp|multi-sensor|ollama|php|redis|ssh|vllm
@@ -56,13 +60,17 @@ ip,category,confidence,first_seen,last_seen,tags
 108.165.95.35,docker-abuse,95,2026-12-03,2026-12-08,abuse|bruteforce|docker|exploit|gpu-probing|honeypot|multi-sensor|redis|ssh
 93.123.109.181,ssh-bruteforce,90,2026-11-29,2026-12-08,bruteforce|exploit|gpu-probing|honeypot|ssh
 92.118.39.50,ssh-exploit,90,2026-09-20,2026-12-08,bruteforce|exploit|gpu-probing|honeypot|ssh
+89.21.67.152,redis-exploit,90,2026-10-09,2026-12-08,exploit|honeypot|jupyter|litellm|llamacpp|mcp|redis|vllm
 87.192.41.180,litellm-abuse,90,2026-10-17,2026-12-08,abuse|hfhub|honeypot|jupyter|litellm|llamacpp|mcp|vllm
 8.210.217.178,litellm-key-replay,90,2026-12-07,2026-12-08,abuse|honeypot|key-replay|litellm
 8.159.155.137,jupyter-abuse,90,2026-12-04,2026-12-08,abuse|hfhub|honeypot|jupyter|litellm|llamacpp|mcp|vllm
 8.159.139.68,llamacpp-abuse,90,2026-12-05,2026-12-08,abuse|hfhub|honeypot|jupyter|litellm|llamacpp|mcp|vllm
+77.239.124.217,ssh-exploit,90,2026-12-08,2026-12-08,bruteforce|exploit|gpu-probing|honeypot|ssh
+77.239.124.209,ssh-exploit,90,2026-12-08,2026-12-08,bruteforce|exploit|gpu-probing|honeypot|ssh
 69.67.151.204,llamacpp-abuse,90,2026-12-08,2026-12-08,abuse|honeypot|llamacpp|prompt-abuse
 66.132.224.231,redis-exploit,90,2026-10-18,2026-12-08,exploit|hfhub|honeypot|jupyter|redis
 64.227.32.66,llamacpp-abuse,90,2026-10-15,2026-12-08,abuse|honeypot|llamacpp|vllm
+64.205.72.178,redis-exploit,90,2026-10-18,2026-12-08,exploit|honeypot|litellm|redis
 62.84.178.72,mcp-abuse,90,2026-11-21,2026-12-08,abuse|honeypot|mcp
 59.174.183.106,vllm-key-replay,90,2026-12-08,2026-12-08,honeypot|key-replay|vllm
 5.104.86.231,mcp-abuse,90,2026-12-08,2026-12-08,abuse|honeypot|mcp
@@ -88,6 +96,7 @@ ip,category,confidence,first_seen,last_seen,tags
 172.210.6.65,llamacpp-abuse,90,2026-12-08,2026-12-08,abuse|honeypot|llamacpp|prompt-abuse
 167.233.49.76,ollama-abuse,90,2026-12-08,2026-12-08,abuse|honeypot|ollama|prompt-abuse
 165.232.164.207,jupyter-abuse,90,2026-12-04,2026-12-08,abuse|hfhub|honeypot|jupyter|litellm|llamacpp|mcp|vllm
+158.69.219.21,mcp-abuse,90,2026-11-30,2026-12-08,abuse|honeypot|mcp
 158.101.37.97,mcp-abuse,90,2026-12-08,2026-12-08,abuse|honeypot|mcp
 156.202.193.211,ollama-abuse,90,2026-12-08,2026-12-08,abuse|honeypot|ollama|prompt-abuse
 154.39.81.39,ollama-abuse,90,2026-12-04,2026-12-08,abuse|honeypot|ollama|prompt-abuse
@@ -133,7 +142,6 @@ ip,category,confidence,first_seen,last_seen,tags
 89.248.172.11,redis-exploit,95,2026-09-19,2026-12-07,docker|exploit|honeypot|llamacpp|mcp|multi-sensor|php|redis
 71.6.232.29,redis-exploit,95,2026-09-21,2026-12-07,exploit|honeypot|llamacpp|mcp|multi-sensor|redis|ssh
 71.6.199.23,redis-exploit,95,2026-10-09,2026-12-07,docker|exploit|hfhub|honeypot|multi-sensor|redis|ssh
-66.228.53.46,redis-exploit,95,2026-09-16,2026-12-07,docker|exploit|hfhub|honeypot|jupyter|litellm|llamacpp|multi-sensor|redis|ssh|vllm
 66.175.213.4,redis-exploit,95,2026-09-19,2026-12-07,docker|exploit|hfhub|honeypot|jupyter|litellm|llamacpp|multi-sensor|redis|vllm
 66.132.172.197,redis-exploit,95,2026-10-22,2026-12-07,exploit|honeypot|llamacpp|multi-sensor|php|redis
 65.49.1.122,redis-exploit,95,2026-09-14,2026-12-07,docker|exploit|hfhub|honeypot|jupyter|llamacpp|mcp|multi-sensor|ollama|php|redis|ssh|vllm
@@ -221,7 +229,6 @@ ip,category,confidence,first_seen,last_seen,tags
 168.138.112.29,mcp-abuse,90,2026-10-18,2026-12-07,abuse|honeypot|mcp
 165.22.102.171,mcp-abuse,90,2026-12-07,2026-12-07,abuse|honeypot|mcp
 162.35.126.21,mcp-abuse,90,2026-09-28,2026-12-07,abuse|honeypot|mcp
-158.69.219.21,mcp-abuse,90,2026-11-30,2026-12-07,abuse|honeypot|mcp
 156.202.181.57,ollama-abuse,90,2026-12-07,2026-12-07,abuse|honeypot|ollama|prompt-abuse
 151.243.11.111,redis-exploit,90,2026-11-21,2026-12-07,exploit|honeypot|llamacpp|redis
 150.109.197.225,mcp-abuse,90,2026-10-21,2026-12-07,abuse|honeypot|mcp
@@ -246,7 +253,6 @@ ip,category,confidence,first_seen,last_seen,tags
 13.184.235.217,litellm-key-replay,97,2026-11-13,2026-12-06,abuse|canary|honeypot|key-replay|litellm|prompt-abuse
 86.54.31.34,redis-exploit,95,2026-09-21,2026-12-06,docker|exploit|honeypot|jupyter|litellm|mcp|multi-sensor|ollama|redis
 80.66.83.80,redis-exploit,95,2026-09-18,2026-12-06,exploit|hfhub|honeypot|jupyter|litellm|llamacpp|mcp|multi-sensor|redis|vllm
-71.6.146.186,redis-exploit,95,2026-09-20,2026-12-06,exploit|honeypot|llamacpp|mcp|multi-sensor|ollama|php|redis|ssh|vllm
 66.132.195.93,redis-exploit,95,2026-09-15,2026-12-06,exploit|honeypot|jupyter|mcp|multi-sensor|redis|ssh
 66.132.195.89,redis-exploit,95,2026-10-06,2026-12-06,exploit|honeypot|jupyter|multi-sensor|php|redis
 66.132.195.113,redis-exploit,95,2026-09-25,2026-12-06,docker|exploit|honeypot|litellm|multi-sensor|redis|vllm
@@ -2659,7 +2665,6 @@ ip,category,confidence,first_seen,last_seen,tags
 109.160.32.119,ssh-exploit,90,2026-09-19,2026-10-05,bruteforce|exploit|gpu-probing|honeypot|ssh
 85.11.187.35,hfhub-key-replay,95,2026-09-16,2026-10-04,hfhub|honeypot|key-replay|llamacpp|multi-sensor
 77.239.124.155,ssh-exploit,90,2026-10-04,2026-10-04,bruteforce|exploit|gpu-probing|honeypot|ssh
-66.132.195.82,redis-exploit,90,2026-10-02,2026-10-04,exploit|hfhub|honeypot|litellm|redis
 5.34.220.134,jupyter-abuse,90,2026-10-03,2026-10-04,abuse|exploit|honeypot|jupyter|redis
 46.164.168.130,ollama-abuse,90,2026-10-04,2026-10-04,abuse|honeypot|ollama|prompt-abuse
 45.134.225.16,mcp-abuse,90,2026-10-04,2026-10-04,abuse|hfhub|honeypot|jupyter|litellm|llamacpp|mcp|vllm
