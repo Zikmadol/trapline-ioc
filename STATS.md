@@ -2,7 +2,7 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7527 attackers** · **6,400,114 hostile actions** · covering 88 day(s) through 2026-12-09
+**7529 attackers** · **6,401,284 hostile actions** · covering 88 day(s) through 2026-12-09
 
 | signal | count |
 |---|---|
@@ -15,10 +15,10 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 14066 |
-| `ssh-bruteforce` | 2204 |
+| `canary-aws-key` | 14068 |
+| `ssh-bruteforce` | 2205 |
 | `ssh-exploit` | 1524 |
-| `redis-exploit` | 1495 |
+| `redis-exploit` | 1496 |
 | `mcp-abuse` | 416 |
 | `llamacpp-abuse` | 364 |
 | `litellm-key-replay` | 331 |
@@ -32,15 +32,15 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 3932 |
-| `redis` | 1535 |
-| `mcp` | 946 |
+| `ssh` | 3933 |
+| `redis` | 1537 |
+| `mcp` | 947 |
 | `llamacpp` | 874 |
-| `litellm` | 624 |
-| `vllm` | 611 |
+| `litellm` | 626 |
+| `vllm` | 612 |
 | `docker` | 473 |
-| `jupyter` | 435 |
-| `ollama` | 375 |
+| `jupyter` | 436 |
+| `ollama` | 376 |
 | `hfhub` | 336 |
 | `php` | 256 |
 | `ray` | 95 |
@@ -49,7 +49,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | username | tries |
 |---|---|
-| `root` | 2161 |
+| `root` | 2162 |
 | `345gs5662d34` | 1109 |
 | `admin` | 1029 |
 | `ubuntu` | 449 |
@@ -89,20 +89,20 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | command | times |
 |---|---|
-| `uname` | 1686 |
+| `uname` | 1687 |
 | `cd` | 1442 |
-| `cat` | 1436 |
-| `echo` | 1422 |
+| `cat` | 1437 |
+| `echo` | 1423 |
 | `crontab` | 1363 |
 | `lscpu` | 1355 |
-| `ls` | 1240 |
+| `ls` | 1241 |
 | `free` | 1232 |
 | `whoami` | 1231 |
 | `df` | 1228 |
 | `w` | 1226 |
 | `top` | 1225 |
-| `INFO` | 1096 |
-| `PING` | 902 |
+| `INFO` | 1098 |
+| `PING` | 904 |
 | `canary_env` | 806 |
 
 
