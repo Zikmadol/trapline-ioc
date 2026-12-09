@@ -2,12 +2,12 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7564 attackers** · **6,422,335 hostile actions** · covering 88 day(s) through 2026-12-09
+**7569 attackers** · **6,426,492 hostile actions** · covering 88 day(s) through 2026-12-09
 
 | signal | count |
 |---|---|
 | GPU / AI-hardware probing | 397 |
-| Used a planted canary credential | 368 |
+| Used a planted canary credential | 372 |
 | Seen on more than one sensor | 628 |
 | Stage-2 hosts named in payloads | 88 |
 
@@ -15,15 +15,15 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 14091 |
-| `ssh-bruteforce` | 2209 |
-| `ssh-exploit` | 1526 |
+| `canary-aws-key` | 14112 |
+| `ssh-bruteforce` | 2210 |
+| `ssh-exploit` | 1525 |
 | `redis-exploit` | 1508 |
 | `mcp-abuse` | 416 |
 | `llamacpp-abuse` | 367 |
 | `litellm-key-replay` | 333 |
 | `docker-abuse` | 288 |
-| `ollama-abuse` | 205 |
+| `ollama-abuse` | 206 |
 | `jupyter-abuse` | 70 |
 | `litellm-abuse` | 51 |
 | `vllm-abuse` | 47 |
@@ -35,15 +35,15 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `ssh` | 3943 |
 | `redis` | 1550 |
 | `mcp` | 956 |
-| `llamacpp` | 883 |
+| `llamacpp` | 884 |
 | `litellm` | 631 |
 | `vllm` | 617 |
 | `docker` | 477 |
 | `jupyter` | 440 |
-| `ollama` | 378 |
+| `ollama` | 379 |
 | `hfhub` | 343 |
 | `php` | 259 |
-| `ray` | 99 |
+| `ray` | 101 |
 
 ### Top usernames tried
 
@@ -72,16 +72,16 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `123456` | 1128 |
 | `345gs5662d34` | 1103 |
 | `3245gs5662d34` | 1097 |
-| `123` | 681 |
+| `123` | 680 |
 | `1234` | 579 |
 | `admin` | 475 |
 | `12345678` | 446 |
 | `12345` | 396 |
-| `1` | 318 |
+| `1` | 317 |
 | `admin123` | 295 |
 | `P@ssw0rd` | 284 |
 | `password` | 183 |
-| `1111` | 182 |
+| `1111` | 181 |
 | `admin@123` | 168 |
 | `123456789` | 164 |
 
