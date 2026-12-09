@@ -2,25 +2,25 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7577 attackers** · **6,429,053 hostile actions** · covering 88 day(s) through 2026-12-09
+**7585 attackers** · **6,431,861 hostile actions** · covering 88 day(s) through 2026-12-09
 
 | signal | count |
 |---|---|
 | GPU / AI-hardware probing | 397 |
-| Used a planted canary credential | 373 |
-| Seen on more than one sensor | 628 |
-| Stage-2 hosts named in payloads | 88 |
+| Used a planted canary credential | 375 |
+| Seen on more than one sensor | 630 |
+| Stage-2 hosts named in payloads | 90 |
 
 ### By category
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 14113 |
-| `ssh-bruteforce` | 2210 |
+| `canary-aws-key` | 14118 |
+| `ssh-bruteforce` | 2211 |
 | `ssh-exploit` | 1525 |
-| `redis-exploit` | 1512 |
-| `mcp-abuse` | 418 |
-| `llamacpp-abuse` | 368 |
+| `redis-exploit` | 1514 |
+| `mcp-abuse` | 417 |
+| `llamacpp-abuse` | 369 |
 | `litellm-key-replay` | 333 |
 | `docker-abuse` | 288 |
 | `ollama-abuse` | 206 |
@@ -32,24 +32,24 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 3943 |
-| `redis` | 1554 |
+| `ssh` | 3944 |
+| `redis` | 1556 |
 | `mcp` | 959 |
 | `llamacpp` | 886 |
-| `litellm` | 633 |
+| `litellm` | 634 |
 | `vllm` | 619 |
 | `docker` | 477 |
-| `jupyter` | 441 |
-| `ollama` | 379 |
-| `hfhub` | 345 |
-| `php` | 259 |
+| `jupyter` | 442 |
+| `ollama` | 380 |
+| `hfhub` | 346 |
+| `php` | 261 |
 | `ray` | 103 |
 
 ### Top usernames tried
 
 | username | tries |
 |---|---|
-| `root` | 2165 |
+| `root` | 2166 |
 | `345gs5662d34` | 1109 |
 | `admin` | 1034 |
 | `ubuntu` | 450 |
@@ -101,8 +101,8 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `df` | 1228 |
 | `w` | 1226 |
 | `top` | 1225 |
-| `INFO` | 1107 |
-| `PING` | 911 |
+| `INFO` | 1109 |
+| `PING` | 912 |
 | `canary_env` | 812 |
 
 
