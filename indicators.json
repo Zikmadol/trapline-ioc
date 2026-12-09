@@ -1,9 +1,9 @@
 {
   "feed": "trapline-ioc",
-  "generated": "2026-12-09T14:22:29+00:00",
-  "count": 7561,
+  "generated": "2026-12-09T15:22:34+00:00",
+  "count": 7566,
   "days": {
-    "2026-12-09": 106,
+    "2026-12-09": 115,
     "2026-12-08": 153,
     "2026-12-07": 179,
     "2026-12-06": 172,
@@ -127,10 +127,12 @@
         "canary",
         "cloud-abuse",
         "credential-abuse",
+        "exploit",
         "honeypot",
         "llamacpp",
         "ollama",
-        "prompt-abuse"
+        "prompt-abuse",
+        "redis"
       ]
     },
     {
@@ -172,6 +174,22 @@
         "llamacpp",
         "mcp",
         "vllm"
+      ]
+    },
+    {
+      "ip": "139.177.154.64",
+      "category": "canary-aws-key",
+      "categories": [
+        "canary-aws-key"
+      ],
+      "confidence": 98,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "tags": [
+        "canary",
+        "cloud-abuse",
+        "credential-abuse",
+        "honeypot"
       ]
     },
     {
@@ -944,6 +962,22 @@
       ]
     },
     {
+      "ip": "157.173.111.223",
+      "category": "mcp-abuse",
+      "categories": [
+        "mcp-abuse"
+      ],
+      "confidence": 95,
+      "first_seen": "2026-09-19",
+      "last_seen": "2026-12-09",
+      "tags": [
+        "abuse",
+        "honeypot",
+        "mcp",
+        "multi-sensor"
+      ]
+    },
+    {
       "ip": "13.140.75.72",
       "category": "docker-abuse",
       "categories": [
@@ -1155,8 +1189,9 @@
     },
     {
       "ip": "8.138.83.128",
-      "category": "llamacpp-abuse",
+      "category": "litellm-abuse",
       "categories": [
+        "litellm-abuse",
         "llamacpp-abuse"
       ],
       "confidence": 90,
@@ -1164,7 +1199,9 @@
       "last_seen": "2026-12-09",
       "tags": [
         "abuse",
+        "hfhub",
         "honeypot",
+        "jupyter",
         "litellm",
         "llamacpp",
         "mcp",
@@ -1219,6 +1256,23 @@
       "last_seen": "2026-12-09",
       "tags": [
         "bruteforce",
+        "honeypot",
+        "ssh"
+      ]
+    },
+    {
+      "ip": "77.239.124.214",
+      "category": "ssh-exploit",
+      "categories": [
+        "ssh-exploit"
+      ],
+      "confidence": 90,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "tags": [
+        "bruteforce",
+        "exploit",
+        "gpu-probing",
         "honeypot",
         "ssh"
       ]
@@ -1369,6 +1423,26 @@
       ]
     },
     {
+      "ip": "46.101.229.199",
+      "category": "vllm-abuse",
+      "categories": [
+        "vllm-abuse"
+      ],
+      "confidence": 90,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-09",
+      "tags": [
+        "abuse",
+        "hfhub",
+        "honeypot",
+        "jupyter",
+        "litellm",
+        "llamacpp",
+        "mcp",
+        "vllm"
+      ]
+    },
+    {
       "ip": "45.61.187.99",
       "category": "ollama-abuse",
       "categories": [
@@ -1420,6 +1494,21 @@
         "ollama",
         "prompt-abuse",
         "vllm"
+      ]
+    },
+    {
+      "ip": "43.153.189.253",
+      "category": "litellm-key-replay",
+      "categories": [
+        "litellm-key-replay"
+      ],
+      "confidence": 90,
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-09",
+      "tags": [
+        "honeypot",
+        "key-replay",
+        "litellm"
       ]
     },
     {
@@ -1615,6 +1704,21 @@
         "gpu-probing",
         "honeypot",
         "ssh"
+      ]
+    },
+    {
+      "ip": "200.141.10.33",
+      "category": "mcp-abuse",
+      "categories": [
+        "mcp-abuse"
+      ],
+      "confidence": 90,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
+      "tags": [
+        "abuse",
+        "honeypot",
+        "mcp"
       ]
     },
     {
@@ -2023,6 +2127,21 @@
       ]
     },
     {
+      "ip": "161.35.51.246",
+      "category": "redis-exploit",
+      "categories": [
+        "redis-exploit"
+      ],
+      "confidence": 90,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "tags": [
+        "exploit",
+        "honeypot",
+        "redis"
+      ]
+    },
+    {
       "ip": "161.118.233.184",
       "category": "mcp-abuse",
       "categories": [
@@ -2050,6 +2169,21 @@
         "bruteforce",
         "honeypot",
         "ssh"
+      ]
+    },
+    {
+      "ip": "157.230.184.81",
+      "category": "redis-exploit",
+      "categories": [
+        "redis-exploit"
+      ],
+      "confidence": 90,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "tags": [
+        "exploit",
+        "honeypot",
+        "redis"
       ]
     },
     {
@@ -4211,27 +4345,6 @@
       ]
     },
     {
-      "ip": "46.101.229.199",
-      "category": "mcp-abuse",
-      "categories": [
-        "mcp-abuse",
-        "vllm-abuse"
-      ],
-      "confidence": 90,
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-08",
-      "tags": [
-        "abuse",
-        "hfhub",
-        "honeypot",
-        "jupyter",
-        "litellm",
-        "llamacpp",
-        "mcp",
-        "vllm"
-      ]
-    },
-    {
       "ip": "45.87.233.111",
       "category": "ssh-bruteforce",
       "categories": [
@@ -4549,21 +4662,6 @@
       ],
       "confidence": 90,
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-08",
-      "tags": [
-        "abuse",
-        "honeypot",
-        "mcp"
-      ]
-    },
-    {
-      "ip": "200.141.10.33",
-      "category": "mcp-abuse",
-      "categories": [
-        "mcp-abuse"
-      ],
-      "confidence": 90,
-      "first_seen": "2026-12-08",
       "last_seen": "2026-12-08",
       "tags": [
         "abuse",
@@ -16285,22 +16383,6 @@
         "php",
         "php2shell",
         "vllm"
-      ]
-    },
-    {
-      "ip": "157.173.111.223",
-      "category": "mcp-abuse",
-      "categories": [
-        "mcp-abuse"
-      ],
-      "confidence": 95,
-      "first_seen": "2026-09-19",
-      "last_seen": "2026-12-01",
-      "tags": [
-        "abuse",
-        "honeypot",
-        "mcp",
-        "multi-sensor"
       ]
     },
     {
