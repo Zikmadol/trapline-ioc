@@ -2,14 +2,20 @@
 #
 # These organisations scan the whole internet for defensive/security research. Our decoy
 # parser already ignores bare recon (a connect or a banner-grab GET), so a scanner only
-# risks the feed if it trips an "abuse" path (e.g. fetches /.env during broad scanning).
-# This is the safety net for that case: any IP in these ranges is suppressed with reason
-# "benign-scanner" and never published. One CIDR (or IP) per line; `#` comments.
+# risks the feed if it trips an "abuse" path (e.g. fetches /.env during broad scanning,
+# or sends a CVE check). This is the safety net for that case: any IP in these ranges is
+# suppressed with reason "benign-scanner" and never published. One CIDR per line (a single
+# address as /32); `#` comments, also inline.
 #
 # Curated and conservative — dedicated scanner infrastructure only, each with attribution.
+# A range is listed only when ownership is verified passively: the registrant (RDAP) is
+# the vendor, or every reverse-DNS name in the range is the vendor's own and forward-
+# confirms (FCrDNS). Where a /24 is shared with other tenants, only the vendor's own
+# addresses are listed. Last verified 2026-12-10 (full PTR sweep + behaviour check: no
+# logins, no command beyond protocol probes, no planted-key use from any listed range).
 # To propose an addition/removal, open an issue on the public feed.
 
-# ── Censys (censys.io) ──
+# ── Censys (censys.io) — every address PTRs to *.censys-scanner.com ──
 162.142.125.0/24
 167.94.138.0/24
 167.94.145.0/24
@@ -18,28 +24,85 @@
 199.45.154.0/24
 199.45.155.0/24
 206.168.34.0/23
+66.132.148.0/24
+66.132.153.0/24
+66.132.159.0/24
+66.132.172.0/24
+66.132.180.0/24
+66.132.186.0/24
+66.132.195.0/24
+66.132.198.0/24
+66.132.209.0/24
+66.132.224.0/24
+66.132.228.0/24
+66.132.233.0/24
+66.132.237.0/24
+66.132.245.0/24
+66.132.255.0/24
 
-# ── Shadowserver Foundation (shadowserver.org) ──
+# ── Shadowserver Foundation (shadowserver.org) — scan-*.shadowserver.io ──
 184.105.247.0/24
 216.218.206.0/24
 74.82.47.0/24
 65.49.20.0/24
+65.49.1.0/24
+199.165.159.0/24
+64.62.197.0/24
+# 184.105.139.0/24 is shared with other Hurricane Electric customers: Shadowserver's
+# addresses only (.64, .66–.126)
+184.105.139.64/32
+184.105.139.66/31
+184.105.139.68/30
+184.105.139.72/29
+184.105.139.80/28
+184.105.139.96/28
+184.105.139.112/29
+184.105.139.120/30
+184.105.139.124/31
+184.105.139.126/32
 
-# ── Palo Alto Networks / Cortex Xpanse (self-identifies in scans) ──
+# ── Palo Alto Networks / Cortex Xpanse — RDAP registrant Palo Alto Networks (PAN-22) ──
 205.210.31.0/24
 198.235.24.0/24
+147.185.132.0/22
+147.185.136.0/22
+216.25.88.0/21
 
-# ── Shodan (shodan.io census infrastructure) ──
-80.82.77.0/24
-82.221.105.0/24
-185.163.109.0/24
-198.20.69.0/24
-198.20.70.0/24
+# ── Shodan (shodan.io) — only the addresses that still forward-confirm ──
+# The former 80.82.77.0/24, 82.221.105.0/24, 185.163.109.0/24, 198.20.69.0/24 and
+# 198.20.70.0/24 entries were mostly other hosting tenants by 2026-12 (mail senders, a
+# corporate firewall, web hosts); the rest no longer forward-confirm.
+80.82.77.33/32
+80.82.77.139/32
 
-# ── BinaryEdge (binaryedge.io) ──
-5.180.148.0/24
+# ── Driftnet / internet-measurement.com — *.monitoring.internet-measurement.com ──
+87.236.176.0/24
+185.247.137.0/24
+195.96.139.0/24
 
-# Deliberately NOT allowlisted without per-range verification: Rapid7 Sonar and Onyphe
-# (their scans originate from mixed provider ranges — e.g. Hetzner — that also host real
-# attackers, so a broad allowlist there would hide threats). Add specific verified CIDRs
-# via the false-positive issue process.
+# ── Modat (modat.io) — *.scanner.modat.io, no other tenants ──
+85.217.140.0/24
+85.217.149.0/24
+
+# ── Bitsight internet census (internet-census.org) — *.internet-census.org, no other
+# tenants. Sends self-labelled, non-destructive checks (e.g. Redis `ACL DRYRUN … bitsight`,
+# POST /bitsight/internet_census/probe). ──
+45.156.128.0/24
+45.156.129.0/24
+109.105.209.0/24
+109.105.210.0/24
+185.180.141.0/24
+185.226.196.0/24
+185.226.197.0/24
+
+# Deliberately NOT allowlisted:
+# - BinaryEdge: its former 5.180.148.0/24 is now ordinary Contabo customer hosting.
+# - LeakIX: its scan.leakix.org hosts sit on shared DigitalOcean space, so no range can
+#   be verified as dedicated.
+# - Rapid7 Sonar, Onyphe, Odin, FOFA, and scanners that only claim a name in the
+#   User-Agent: mixed cloud/provider ranges that also host real attackers (some IPs
+#   claiming a scanner's name behaved as attackers). A User-Agent is not proof of
+#   ownership.
+# - Criminal IP (45.140.222.0/24): reverse DNS does not forward-confirm.
+# - 64.62.156.0/24: Shadowserver User-Agent but no reverse DNS — unverified.
+# Add specific verified CIDRs via the false-positive issue process.
