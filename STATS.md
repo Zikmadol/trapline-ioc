@@ -2,44 +2,44 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7560 attackers** · **6,510,553 hostile actions** · covering 89 day(s) through 2026-12-10
+**7563 attackers** · **6,514,348 hostile actions** · covering 89 day(s) through 2026-12-10
 
 | signal | count |
 |---|---|
 | GPU / AI-hardware probing | 402 |
 | Used a planted canary credential | 387 |
-| Seen on more than one sensor | 499 |
+| Seen on more than one sensor | 500 |
 | Stage-2 hosts named in payloads | 92 |
 
 ### By category
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 14190 |
+| `canary-aws-key` | 14193 |
 | `ssh-bruteforce` | 2353 |
-| `ssh-exploit` | 1527 |
+| `ssh-exploit` | 1529 |
 | `redis-exploit` | 1334 |
 | `mcp-abuse` | 421 |
-| `llamacpp-abuse` | 371 |
+| `llamacpp-abuse` | 372 |
 | `litellm-key-replay` | 334 |
-| `docker-abuse` | 292 |
+| `docker-abuse` | 293 |
 | `ollama-abuse` | 210 |
-| `jupyter-abuse` | 73 |
-| `litellm-abuse` | 51 |
-| `vllm-abuse` | 48 |
+| `jupyter-abuse` | 72 |
+| `litellm-abuse` | 50 |
+| `vllm-abuse` | 49 |
 
 ### By protocol
 
 | protocol | events |
 |---|---|
-| `ssh` | 4027 |
+| `ssh` | 4029 |
 | `redis` | 1377 |
 | `mcp` | 919 |
 | `llamacpp` | 837 |
 | `litellm` | 621 |
 | `vllm` | 566 |
-| `docker` | 444 |
-| `jupyter` | 392 |
+| `docker` | 445 |
+| `jupyter` | 393 |
 | `ollama` | 361 |
 | `hfhub` | 282 |
 | `php` | 173 |
@@ -49,7 +49,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | username | tries |
 |---|---|
-| `root` | 2182 |
+| `root` | 2184 |
 | `345gs5662d34` | 1109 |
 | `admin` | 1042 |
 | `ubuntu` | 460 |
@@ -89,13 +89,13 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | command | times |
 |---|---|
-| `uname` | 1693 |
+| `uname` | 1694 |
 | `cd` | 1443 |
-| `cat` | 1439 |
-| `echo` | 1427 |
+| `cat` | 1440 |
+| `echo` | 1428 |
 | `crontab` | 1365 |
 | `lscpu` | 1357 |
-| `ls` | 1242 |
+| `ls` | 1243 |
 | `free` | 1232 |
 | `whoami` | 1231 |
 | `df` | 1228 |
