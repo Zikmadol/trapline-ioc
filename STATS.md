@@ -2,11 +2,11 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7581 attackers** · **6,523,973 hostile actions** · covering 90 day(s) through 2026-12-11
+**7584 attackers** · **6,526,217 hostile actions** · covering 90 day(s) through 2026-12-11
 
 | signal | count |
 |---|---|
-| GPU / AI-hardware probing | 403 |
+| GPU / AI-hardware probing | 404 |
 | Used a planted canary credential | 403 |
 | Seen on more than one sensor | 501 |
 | Stage-2 hosts named in payloads | 92 |
@@ -15,15 +15,15 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 14223 |
+| `canary-aws-key` | 14224 |
 | `ssh-bruteforce` | 2353 |
 | `ssh-exploit` | 1529 |
 | `redis-exploit` | 1334 |
-| `mcp-abuse` | 423 |
+| `mcp-abuse` | 424 |
 | `llamacpp-abuse` | 372 |
 | `litellm-key-replay` | 335 |
-| `docker-abuse` | 293 |
-| `ollama-abuse` | 210 |
+| `docker-abuse` | 295 |
+| `ollama-abuse` | 209 |
 | `jupyter-abuse` | 73 |
 | `litellm-abuse` | 50 |
 | `vllm-abuse` | 48 |
@@ -34,11 +34,11 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 |---|---|
 | `ssh` | 4029 |
 | `redis` | 1377 |
-| `mcp` | 920 |
+| `mcp` | 921 |
 | `llamacpp` | 838 |
 | `litellm` | 622 |
 | `vllm` | 566 |
-| `docker` | 446 |
+| `docker` | 448 |
 | `jupyter` | 393 |
 | `ollama` | 362 |
 | `hfhub` | 282 |
@@ -72,7 +72,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `123456` | 1146 |
 | `345gs5662d34` | 1103 |
 | `3245gs5662d34` | 1097 |
-| `123` | 695 |
+| `123` | 696 |
 | `1234` | 583 |
 | `admin` | 483 |
 | `12345678` | 449 |
@@ -102,7 +102,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `w` | 1226 |
 | `top` | 1225 |
 | `INFO` | 933 |
-| `canary_env` | 821 |
+| `canary_env` | 822 |
 | `PING` | 801 |
 
 
