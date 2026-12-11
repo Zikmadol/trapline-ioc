@@ -2,13 +2,13 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7647 attackers** · **6,581,253 hostile actions** · covering 90 day(s) through 2026-12-11
+**7650 attackers** · **6,581,321 hostile actions** · covering 90 day(s) through 2026-12-11
 
 | signal | count |
 |---|---|
 | GPU / AI-hardware probing | 404 |
 | Used a planted canary credential | 419 |
-| Seen on more than one sensor | 506 |
+| Seen on more than one sensor | 507 |
 | Stage-2 hosts named in payloads | 95 |
 
 ### By category
@@ -16,11 +16,11 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | category | IPs |
 |---|---|
 | `canary-aws-key` | 14363 |
-| `ssh-bruteforce` | 2363 |
+| `ssh-bruteforce` | 2364 |
 | `ssh-exploit` | 1530 |
-| `redis-exploit` | 1344 |
+| `redis-exploit` | 1345 |
 | `mcp-abuse` | 426 |
-| `llamacpp-abuse` | 379 |
+| `llamacpp-abuse` | 380 |
 | `litellm-key-replay` | 336 |
 | `docker-abuse` | 297 |
 | `ollama-abuse` | 212 |
@@ -32,24 +32,24 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 4040 |
-| `redis` | 1389 |
-| `mcp` | 933 |
-| `llamacpp` | 853 |
+| `ssh` | 4042 |
+| `redis` | 1390 |
+| `mcp` | 934 |
+| `llamacpp` | 855 |
 | `litellm` | 627 |
 | `vllm` | 572 |
 | `docker` | 453 |
 | `jupyter` | 399 |
 | `ollama` | 368 |
-| `hfhub` | 287 |
+| `hfhub` | 288 |
 | `php` | 177 |
-| `ray` | 113 |
+| `ray` | 114 |
 
 ### Top usernames tried
 
 | username | tries |
 |---|---|
-| `root` | 2189 |
+| `root` | 2190 |
 | `345gs5662d34` | 1109 |
 | `admin` | 1047 |
 | `ubuntu` | 461 |
@@ -102,8 +102,8 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `w` | 1226 |
 | `top` | 1225 |
 | `INFO` | 942 |
-| `canary_env` | 834 |
-| `PING` | 807 |
+| `canary_env` | 835 |
+| `PING` | 808 |
 
 
 _Generated from first-party honeypot capture. CC BY 4.0._
