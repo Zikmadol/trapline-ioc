@@ -2,25 +2,25 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7734 attackers** · **6,586,619 hostile actions** · covering 91 day(s) through 2026-12-12
+**7738 attackers** · **6,587,984 hostile actions** · covering 91 day(s) through 2026-12-12
 
 | signal | count |
 |---|---|
 | GPU / AI-hardware probing | 408 |
-| Used a planted canary credential | 437 |
-| Seen on more than one sensor | 518 |
+| Used a planted canary credential | 438 |
+| Seen on more than one sensor | 519 |
 | Stage-2 hosts named in payloads | 97 |
 
 ### By category
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 14390 |
+| `canary-aws-key` | 14391 |
 | `ssh-bruteforce` | 2373 |
-| `ssh-exploit` | 1533 |
+| `ssh-exploit` | 1534 |
 | `redis-exploit` | 1360 |
 | `mcp-abuse` | 428 |
-| `llamacpp-abuse` | 386 |
+| `llamacpp-abuse` | 387 |
 | `litellm-key-replay` | 342 |
 | `docker-abuse` | 301 |
 | `ollama-abuse` | 215 |
@@ -32,24 +32,24 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 4058 |
+| `ssh` | 4059 |
 | `redis` | 1406 |
 | `mcp` | 944 |
-| `llamacpp` | 870 |
+| `llamacpp` | 871 |
 | `litellm` | 636 |
 | `vllm` | 575 |
-| `docker` | 462 |
+| `docker` | 463 |
 | `jupyter` | 404 |
 | `ollama` | 372 |
 | `hfhub` | 290 |
-| `php` | 193 |
+| `php` | 194 |
 | `ray` | 117 |
 
 ### Top usernames tried
 
 | username | tries |
 |---|---|
-| `root` | 2198 |
+| `root` | 2199 |
 | `345gs5662d34` | 1109 |
 | `admin` | 1051 |
 | `ubuntu` | 462 |
@@ -69,7 +69,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | password | tries |
 |---|---|
-| `123456` | 1153 |
+| `123456` | 1154 |
 | `345gs5662d34` | 1103 |
 | `3245gs5662d34` | 1097 |
 | `123` | 699 |
@@ -89,13 +89,13 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | command | times |
 |---|---|
-| `uname` | 1697 |
+| `uname` | 1698 |
 | `cd` | 1444 |
-| `cat` | 1441 |
+| `cat` | 1442 |
 | `echo` | 1428 |
 | `crontab` | 1365 |
 | `lscpu` | 1358 |
-| `ls` | 1245 |
+| `ls` | 1246 |
 | `free` | 1233 |
 | `whoami` | 1231 |
 | `df` | 1228 |
