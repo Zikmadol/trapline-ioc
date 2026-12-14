@@ -2,7 +2,7 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**6653 attackers** · **1,853,780 hostile actions** · covering 93 day(s) through 2026-12-14
+**6654 attackers** · **1,853,965 hostile actions** · covering 93 day(s) through 2026-12-14
 
 | signal | count |
 |---|---|
@@ -15,8 +15,8 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 14443 |
-| `ssh-bruteforce` | 2401 |
+| `canary-aws-key` | 14477 |
+| `ssh-bruteforce` | 2402 |
 | `ssh-exploit` | 1539 |
 | `mcp-abuse` | 435 |
 | `llamacpp-abuse` | 398 |
@@ -32,7 +32,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 3992 |
+| `ssh` | 3993 |
 | `mcp` | 816 |
 | `llamacpp` | 714 |
 | `litellm` | 528 |
@@ -51,39 +51,39 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 |---|---|
 | `root` | 2208 |
 | `345gs5662d34` | 1109 |
-| `admin` | 1059 |
+| `admin` | 1060 |
 | `ubuntu` | 466 |
-| `guest` | 285 |
-| `ftpuser` | 281 |
+| `guest` | 286 |
+| `ftpuser` | 282 |
 | `user` | 234 |
-| `ftp` | 192 |
+| `ftp` | 193 |
 | `test` | 181 |
-| `config` | 176 |
-| `george` | 157 |
-| `bin` | 156 |
-| `1234` | 154 |
-| `anton` | 153 |
-| `installer` | 153 |
+| `config` | 177 |
+| `george` | 158 |
+| `bin` | 157 |
+| `1234` | 155 |
+| `anton` | 154 |
+| `installer` | 154 |
 
 ### Top passwords tried
 
 | password | tries |
 |---|---|
-| `123456` | 1162 |
+| `123456` | 1163 |
 | `345gs5662d34` | 1103 |
 | `3245gs5662d34` | 1097 |
 | `123` | 700 |
-| `1234` | 595 |
-| `admin` | 499 |
-| `12345678` | 458 |
-| `12345` | 412 |
-| `1` | 321 |
-| `admin123` | 309 |
-| `P@ssw0rd` | 296 |
-| `1111` | 194 |
+| `1234` | 596 |
+| `admin` | 500 |
+| `12345678` | 459 |
+| `12345` | 413 |
+| `1` | 322 |
+| `admin123` | 310 |
+| `P@ssw0rd` | 297 |
+| `1111` | 195 |
 | `password` | 184 |
-| `admin@123` | 181 |
-| `abcd1234` | 177 |
+| `admin@123` | 182 |
+| `abcd1234` | 178 |
 
 ### Top commands run
 
