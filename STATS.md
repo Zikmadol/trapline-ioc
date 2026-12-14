@@ -2,26 +2,26 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**6622 attackers** · **1,844,956 hostile actions** · covering 93 day(s) through 2026-12-14
+**6626 attackers** · **1,845,298 hostile actions** · covering 93 day(s) through 2026-12-14
 
 | signal | count |
 |---|---|
 | GPU / AI-hardware probing | 414 |
 | Used a planted canary credential | 443 |
 | Seen on more than one sensor | 328 |
-| Stage-2 hosts named in payloads | 61 |
+| Stage-2 hosts named in payloads | 62 |
 
 ### By category
 
 | category | IPs |
 |---|---|
 | `canary-aws-key` | 14417 |
-| `ssh-bruteforce` | 2399 |
+| `ssh-bruteforce` | 2400 |
 | `ssh-exploit` | 1538 |
 | `mcp-abuse` | 434 |
 | `llamacpp-abuse` | 396 |
-| `litellm-key-replay` | 349 |
-| `docker-abuse` | 318 |
+| `litellm-key-replay` | 350 |
+| `docker-abuse` | 319 |
 | `ollama-abuse` | 220 |
 | `redis-exploit` | 172 |
 | `jupyter-abuse` | 78 |
@@ -32,12 +32,12 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 3987 |
+| `ssh` | 3988 |
 | `mcp` | 814 |
 | `llamacpp` | 711 |
-| `litellm` | 523 |
+| `litellm` | 524 |
 | `vllm` | 434 |
-| `docker` | 414 |
+| `docker` | 415 |
 | `ollama` | 337 |
 | `jupyter` | 240 |
 | `redis` | 180 |
@@ -52,7 +52,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `root` | 2207 |
 | `345gs5662d34` | 1109 |
 | `admin` | 1058 |
-| `ubuntu` | 465 |
+| `ubuntu` | 466 |
 | `guest` | 284 |
 | `ftpuser` | 279 |
 | `user` | 233 |
@@ -101,9 +101,9 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `df` | 1228 |
 | `w` | 1226 |
 | `top` | 1225 |
-| `canary_env` | 857 |
+| `canary_env` | 858 |
 | `chat` | 316 |
-| `container_create` | 276 |
+| `container_create` | 277 |
 
 
 _Generated from first-party honeypot capture. CC BY 4.0._
