@@ -2,7 +2,7 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**6755 attackers** · **1,874,245 hostile actions** · covering 94 day(s) through 2026-12-15
+**6759 attackers** · **1,874,339 hostile actions** · covering 94 day(s) through 2026-12-15
 
 | signal | count |
 |---|---|
@@ -17,13 +17,13 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 |---|---|
 | `canary-aws-key` | 14544 |
 | `ssh-bruteforce` | 2410 |
-| `ssh-exploit` | 1539 |
+| `ssh-exploit` | 1540 |
 | `mcp-abuse` | 462 |
 | `llamacpp-abuse` | 401 |
 | `litellm-key-replay` | 353 |
 | `docker-abuse` | 326 |
 | `ollama-abuse` | 229 |
-| `redis-exploit` | 198 |
+| `redis-exploit` | 200 |
 | `jupyter-abuse` | 77 |
 | `litellm-abuse` | 55 |
 | `vllm-abuse` | 49 |
@@ -32,7 +32,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 4003 |
+| `ssh` | 4004 |
 | `mcp` | 848 |
 | `llamacpp` | 722 |
 | `litellm` | 531 |
@@ -40,16 +40,16 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `docker` | 426 |
 | `ollama` | 351 |
 | `jupyter` | 245 |
-| `redis` | 209 |
+| `redis` | 211 |
 | `hfhub` | 160 |
-| `php` | 145 |
-| `ray` | 102 |
+| `php` | 146 |
+| `ray` | 103 |
 
 ### Top usernames tried
 
 | username | tries |
 |---|---|
-| `root` | 2212 |
+| `root` | 2213 |
 | `345gs5662d34` | 1109 |
 | `admin` | 1063 |
 | `ubuntu` | 466 |
@@ -89,13 +89,13 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | command | times |
 |---|---|
-| `uname` | 1701 |
-| `cat` | 1446 |
+| `uname` | 1702 |
+| `cat` | 1447 |
 | `cd` | 1445 |
-| `echo` | 1434 |
+| `echo` | 1435 |
 | `crontab` | 1366 |
 | `lscpu` | 1359 |
-| `ls` | 1250 |
+| `ls` | 1251 |
 | `free` | 1233 |
 | `whoami` | 1231 |
 | `df` | 1228 |
