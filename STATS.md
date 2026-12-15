@@ -2,12 +2,12 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**6734 attackers** · **1,873,779 hostile actions** · covering 94 day(s) through 2026-12-15
+**6737 attackers** · **1,873,848 hostile actions** · covering 94 day(s) through 2026-12-15
 
 | signal | count |
 |---|---|
 | GPU / AI-hardware probing | 414 |
-| Used a planted canary credential | 460 |
+| Used a planted canary credential | 462 |
 | Seen on more than one sensor | 340 |
 | Stage-2 hosts named in payloads | 63 |
 
@@ -15,7 +15,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 14539 |
+| `canary-aws-key` | 14542 |
 | `ssh-bruteforce` | 2407 |
 | `ssh-exploit` | 1539 |
 | `mcp-abuse` | 462 |
@@ -23,7 +23,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `litellm-key-replay` | 353 |
 | `docker-abuse` | 324 |
 | `ollama-abuse` | 227 |
-| `redis-exploit` | 191 |
+| `redis-exploit` | 192 |
 | `jupyter-abuse` | 78 |
 | `litellm-abuse` | 55 |
 | `vllm-abuse` | 49 |
@@ -33,17 +33,17 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | protocol | events |
 |---|---|
 | `ssh` | 4000 |
-| `mcp` | 846 |
+| `mcp` | 847 |
 | `llamacpp` | 718 |
-| `litellm` | 529 |
-| `vllm` | 437 |
+| `litellm` | 530 |
+| `vllm` | 438 |
 | `docker` | 424 |
-| `ollama` | 348 |
-| `jupyter` | 243 |
-| `redis` | 202 |
+| `ollama` | 349 |
+| `jupyter` | 244 |
+| `redis` | 203 |
 | `hfhub` | 157 |
 | `php` | 142 |
-| `ray` | 101 |
+| `ray` | 102 |
 
 ### Top usernames tried
 
@@ -72,7 +72,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `123456` | 1164 |
 | `345gs5662d34` | 1103 |
 | `3245gs5662d34` | 1097 |
-| `123` | 701 |
+| `123` | 702 |
 | `1234` | 596 |
 | `admin` | 502 |
 | `12345678` | 459 |
