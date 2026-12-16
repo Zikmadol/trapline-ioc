@@ -2,13 +2,13 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**6778 attackers** · **1,874,973 hostile actions** · covering 94 day(s) through 2026-12-15
+**6781 attackers** · **1,875,117 hostile actions** · covering 95 day(s) through 2026-12-16
 
 | signal | count |
 |---|---|
 | GPU / AI-hardware probing | 414 |
 | Used a planted canary credential | 465 |
-| Seen on more than one sensor | 344 |
+| Seen on more than one sensor | 345 |
 | Stage-2 hosts named in payloads | 64 |
 
 ### By category
@@ -16,14 +16,14 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | category | IPs |
 |---|---|
 | `canary-aws-key` | 14548 |
-| `ssh-bruteforce` | 2413 |
+| `ssh-bruteforce` | 2414 |
 | `ssh-exploit` | 1541 |
 | `mcp-abuse` | 463 |
 | `llamacpp-abuse` | 402 |
 | `litellm-key-replay` | 353 |
 | `docker-abuse` | 328 |
 | `ollama-abuse` | 230 |
-| `redis-exploit` | 203 |
+| `redis-exploit` | 204 |
 | `jupyter-abuse` | 77 |
 | `litellm-abuse` | 56 |
 | `vllm-abuse` | 51 |
@@ -32,24 +32,24 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 4009 |
-| `mcp` | 851 |
-| `llamacpp` | 725 |
+| `ssh` | 4011 |
+| `mcp` | 852 |
+| `llamacpp` | 726 |
 | `litellm` | 534 |
-| `vllm` | 445 |
-| `docker` | 428 |
-| `ollama` | 354 |
-| `jupyter` | 246 |
-| `redis` | 215 |
-| `hfhub` | 162 |
-| `php` | 148 |
-| `ray` | 104 |
+| `vllm` | 446 |
+| `docker` | 429 |
+| `ollama` | 355 |
+| `jupyter` | 247 |
+| `redis` | 216 |
+| `hfhub` | 163 |
+| `php` | 150 |
+| `ray` | 105 |
 
 ### Top usernames tried
 
 | username | tries |
 |---|---|
-| `root` | 2216 |
+| `root` | 2217 |
 | `345gs5662d34` | 1109 |
 | `admin` | 1063 |
 | `ubuntu` | 467 |
@@ -74,7 +74,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `3245gs5662d34` | 1097 |
 | `123` | 702 |
 | `1234` | 597 |
-| `admin` | 504 |
+| `admin` | 505 |
 | `12345678` | 460 |
 | `12345` | 414 |
 | `1` | 322 |
