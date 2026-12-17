@@ -1,9 +1,9 @@
 {
   "feed": "trapline-ioc",
-  "generated": "2026-12-17T19:21:31+00:00",
-  "count": 8289,
+  "generated": "2026-12-17T20:21:48+00:00",
+  "count": 8292,
   "days": {
-    "2026-12-17": 144,
+    "2026-12-17": 148,
     "2026-12-16": 135,
     "2026-12-15": 169,
     "2026-12-14": 175,
@@ -875,8 +875,9 @@
     },
     {
       "ip": "35.212.155.0",
-      "category": "llamacpp-key-replay",
+      "category": "docker-abuse",
       "categories": [
+        "docker-abuse",
         "llamacpp-key-replay"
       ],
       "confidence": 95,
@@ -1149,6 +1150,7 @@
         "exploit",
         "hfhub",
         "honeypot",
+        "iis",
         "jupyter",
         "litellm",
         "llamacpp",
@@ -1262,6 +1264,23 @@
       "evidence": [
         "gpu-probing:gpu-recon-command"
       ]
+    },
+    {
+      "ip": "164.132.195.45",
+      "category": "mcp-abuse",
+      "categories": [
+        "mcp-abuse"
+      ],
+      "confidence": 95,
+      "first_seen": "2026-09-19",
+      "last_seen": "2026-12-17",
+      "tags": [
+        "abuse",
+        "honeypot",
+        "mcp",
+        "multi-sensor"
+      ],
+      "evidence": []
     },
     {
       "ip": "154.31.159.91",
@@ -2374,6 +2393,22 @@
       "evidence": []
     },
     {
+      "ip": "183.198.82.232",
+      "category": "vllm-key-replay",
+      "categories": [
+        "vllm-key-replay"
+      ],
+      "confidence": 90,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "tags": [
+        "honeypot",
+        "key-replay",
+        "vllm"
+      ],
+      "evidence": []
+    },
+    {
       "ip": "180.116.197.222",
       "category": "vllm-key-replay",
       "categories": [
@@ -2424,6 +2459,24 @@
         "litellm"
       ],
       "evidence": []
+    },
+    {
+      "ip": "173.249.52.247",
+      "category": "iis-nemesiis",
+      "categories": [
+        "iis-nemesiis"
+      ],
+      "confidence": 90,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "tags": [
+        "honeypot",
+        "iis",
+        "nemesiis"
+      ],
+      "evidence": [
+        "nemesiis:injection-request"
+      ]
     },
     {
       "ip": "171.231.180.140",
@@ -2961,6 +3014,22 @@
         "abuse",
         "honeypot",
         "mcp"
+      ],
+      "evidence": []
+    },
+    {
+      "ip": "108.171.195.163",
+      "category": "litellm-key-replay",
+      "categories": [
+        "litellm-key-replay"
+      ],
+      "confidence": 90,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "tags": [
+        "honeypot",
+        "key-replay",
+        "litellm"
       ],
       "evidence": []
     },
@@ -6111,23 +6180,6 @@
         "multi-sensor",
         "ray",
         "redis"
-      ],
-      "evidence": []
-    },
-    {
-      "ip": "164.132.195.45",
-      "category": "mcp-abuse",
-      "categories": [
-        "mcp-abuse"
-      ],
-      "confidence": 95,
-      "first_seen": "2026-09-19",
-      "last_seen": "2026-12-15",
-      "tags": [
-        "abuse",
-        "honeypot",
-        "mcp",
-        "multi-sensor"
       ],
       "evidence": []
     },
