@@ -2,7 +2,7 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**6895 attackers** · **1,890,226 hostile actions** · covering 96 day(s) through 2026-12-17
+**6897 attackers** · **1,890,781 hostile actions** · covering 96 day(s) through 2026-12-17
 
 | signal | count |
 |---|---|
@@ -23,8 +23,8 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `litellm-key-replay` | 359 |
 | `docker-abuse` | 333 |
 | `ollama-abuse` | 236 |
-| `redis-exploit` | 228 |
-| `jupyter-abuse` | 79 |
+| `redis-exploit` | 229 |
+| `jupyter-abuse` | 80 |
 | `litellm-abuse` | 57 |
 | `vllm-abuse` | 51 |
 
@@ -39,8 +39,8 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `vllm` | 459 |
 | `docker` | 443 |
 | `ollama` | 369 |
-| `jupyter` | 258 |
-| `redis` | 241 |
+| `jupyter` | 259 |
+| `redis` | 242 |
 | `hfhub` | 173 |
 | `php` | 154 |
 | `ray` | 109 |
