@@ -2,20 +2,20 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**6937 attackers** · **1,892,532 hostile actions** · covering 96 day(s) through 2026-12-17
+**6941 attackers** · **1,892,680 hostile actions** · covering 96 day(s) through 2026-12-17
 
 | signal | count |
 |---|---|
 | GPU / AI-hardware probing | 421 |
 | Used a planted canary credential | 497 |
-| Seen on more than one sensor | 364 |
+| Seen on more than one sensor | 365 |
 | Stage-2 hosts named in payloads | 70 |
 
 ### By category
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 14606 |
+| `canary-aws-key` | 14609 |
 | `ssh-bruteforce` | 2434 |
 | `ssh-exploit` | 1545 |
 | `mcp-abuse` | 471 |
@@ -23,7 +23,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `litellm-key-replay` | 362 |
 | `docker-abuse` | 334 |
 | `ollama-abuse` | 237 |
-| `redis-exploit` | 234 |
+| `redis-exploit` | 236 |
 | `jupyter-abuse` | 80 |
 | `litellm-abuse` | 56 |
 | `vllm-abuse` | 51 |
@@ -32,7 +32,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 4039 |
+| `ssh` | 4040 |
 | `mcp` | 876 |
 | `llamacpp` | 754 |
 | `litellm` | 558 |
@@ -40,9 +40,9 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `docker` | 449 |
 | `ollama` | 374 |
 | `jupyter` | 266 |
-| `redis` | 248 |
+| `redis` | 250 |
 | `hfhub` | 179 |
-| `php` | 159 |
+| `php` | 162 |
 | `ray` | 113 |
 | `iis` | 28 |
 
@@ -50,7 +50,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | username | tries |
 |---|---|
-| `root` | 2228 |
+| `root` | 2229 |
 | `345gs5662d34` | 1109 |
 | `admin` | 1076 |
 | `ubuntu` | 468 |
@@ -103,7 +103,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `w` | 1226 |
 | `top` | 1225 |
 | `canary_env` | 880 |
-| `chat` | 342 |
+| `chat` | 343 |
 | `container_create` | 289 |
 
 
