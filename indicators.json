@@ -1,9 +1,9 @@
 {
   "feed": "trapline-ioc",
-  "generated": "2026-12-17T18:21:39+00:00",
-  "count": 8283,
+  "generated": "2026-12-17T19:21:31+00:00",
+  "count": 8289,
   "days": {
-    "2026-12-17": 138,
+    "2026-12-17": 144,
     "2026-12-16": 135,
     "2026-12-15": 169,
     "2026-12-14": 175,
@@ -146,6 +146,25 @@
     },
     {
       "ip": "86.80.25.115",
+      "category": "canary-aws-key",
+      "categories": [
+        "canary-aws-key"
+      ],
+      "confidence": 98,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "tags": [
+        "canary",
+        "cloud-abuse",
+        "credential-abuse",
+        "honeypot"
+      ],
+      "evidence": [
+        "canary:planted-key-used"
+      ]
+    },
+    {
+      "ip": "82.39.234.103",
       "category": "canary-aws-key",
       "categories": [
         "canary-aws-key"
@@ -431,6 +450,25 @@
     },
     {
       "ip": "120.23.132.78",
+      "category": "canary-aws-key",
+      "categories": [
+        "canary-aws-key"
+      ],
+      "confidence": 98,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "tags": [
+        "canary",
+        "cloud-abuse",
+        "credential-abuse",
+        "honeypot"
+      ],
+      "evidence": [
+        "canary:planted-key-used"
+      ]
+    },
+    {
+      "ip": "108.234.82.54",
       "category": "canary-aws-key",
       "categories": [
         "canary-aws-key"
@@ -1042,6 +1080,33 @@
       ]
     },
     {
+      "ip": "185.191.236.38",
+      "category": "redis-exploit",
+      "categories": [
+        "redis-exploit"
+      ],
+      "confidence": 95,
+      "first_seen": "2026-10-06",
+      "last_seen": "2026-12-17",
+      "tags": [
+        "docker",
+        "exploit",
+        "hfhub",
+        "honeypot",
+        "jupyter",
+        "llamacpp",
+        "mcp",
+        "multi-sensor",
+        "ollama",
+        "php",
+        "ray",
+        "redis",
+        "ssh",
+        "vllm"
+      ],
+      "evidence": []
+    },
+    {
       "ip": "18.218.118.203",
       "category": "redis-exploit",
       "categories": [
@@ -1193,6 +1258,33 @@
         "multi-sensor",
         "ollama",
         "ray"
+      ],
+      "evidence": [
+        "gpu-probing:gpu-recon-command"
+      ]
+    },
+    {
+      "ip": "154.31.159.91",
+      "category": "mcp-abuse",
+      "categories": [
+        "mcp-abuse"
+      ],
+      "confidence": 95,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "tags": [
+        "abuse",
+        "docker",
+        "gpu-probing",
+        "hfhub",
+        "honeypot",
+        "iis",
+        "jupyter",
+        "llamacpp",
+        "mcp",
+        "multi-sensor",
+        "ollama",
+        "vllm"
       ],
       "evidence": [
         "gpu-probing:gpu-recon-command"
@@ -1726,6 +1818,31 @@
       "evidence": []
     },
     {
+      "ip": "40.71.197.214",
+      "category": "iis-nemesiis",
+      "categories": [
+        "iis-nemesiis"
+      ],
+      "confidence": 90,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "tags": [
+        "exploit",
+        "hfhub",
+        "honeypot",
+        "iis",
+        "jupyter",
+        "llamacpp",
+        "nemesiis",
+        "nemesiis-exploit",
+        "vllm"
+      ],
+      "evidence": [
+        "nemesiis:injection-request",
+        "nemesiis:exploit-payload"
+      ]
+    },
+    {
       "ip": "4.232.72.64",
       "category": "redis-exploit",
       "categories": [
@@ -1843,6 +1960,22 @@
       "tags": [
         "bruteforce",
         "exploit",
+        "honeypot",
+        "ssh"
+      ],
+      "evidence": []
+    },
+    {
+      "ip": "223.104.82.192",
+      "category": "ssh-bruteforce",
+      "categories": [
+        "ssh-bruteforce"
+      ],
+      "confidence": 90,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-17",
+      "tags": [
+        "bruteforce",
         "honeypot",
         "ssh"
       ],
@@ -2398,6 +2531,23 @@
       "evidence": [
         "prompt-abuse:prompt-sent"
       ]
+    },
+    {
+      "ip": "152.32.240.77",
+      "category": "iis-key-replay",
+      "categories": [
+        "iis-key-replay"
+      ],
+      "confidence": 90,
+      "first_seen": "2026-11-07",
+      "last_seen": "2026-12-17",
+      "tags": [
+        "honeypot",
+        "iis",
+        "key-replay",
+        "mcp"
+      ],
+      "evidence": []
     },
     {
       "ip": "147.15.117.206",
@@ -3059,6 +3209,24 @@
       ]
     },
     {
+      "ip": "146.88.26.114",
+      "category": "payload-host",
+      "categories": [
+        "payload-host"
+      ],
+      "confidence": 75,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "tags": [
+        "derived",
+        "honeypot",
+        "stage2"
+      ],
+      "evidence": [
+        "payload-host:named-in-payload"
+      ]
+    },
+    {
       "ip": "91.192.240.125",
       "category": "canary-aws-key",
       "categories": [
@@ -3612,33 +3780,6 @@
       ]
     },
     {
-      "ip": "185.191.236.38",
-      "category": "redis-exploit",
-      "categories": [
-        "redis-exploit"
-      ],
-      "confidence": 95,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-12-16",
-      "tags": [
-        "docker",
-        "exploit",
-        "hfhub",
-        "honeypot",
-        "jupyter",
-        "llamacpp",
-        "mcp",
-        "multi-sensor",
-        "ollama",
-        "php",
-        "ray",
-        "redis",
-        "ssh",
-        "vllm"
-      ],
-      "evidence": []
-    },
-    {
       "ip": "143.203.219.34",
       "category": "litellm-abuse",
       "categories": [
@@ -4121,22 +4262,6 @@
         "exploit",
         "honeypot",
         "redis"
-      ],
-      "evidence": []
-    },
-    {
-      "ip": "223.104.82.192",
-      "category": "ssh-bruteforce",
-      "categories": [
-        "ssh-bruteforce"
-      ],
-      "confidence": 90,
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-16",
-      "tags": [
-        "bruteforce",
-        "honeypot",
-        "ssh"
       ],
       "evidence": []
     },
