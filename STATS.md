@@ -2,7 +2,7 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**6941 attackers** · **1,892,680 hostile actions** · covering 96 day(s) through 2026-12-17
+**6949 attackers** · **1,894,267 hostile actions** · covering 96 day(s) through 2026-12-17
 
 | signal | count |
 |---|---|
@@ -15,8 +15,8 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 14609 |
-| `ssh-bruteforce` | 2434 |
+| `canary-aws-key` | 14610 |
+| `ssh-bruteforce` | 2435 |
 | `ssh-exploit` | 1545 |
 | `mcp-abuse` | 471 |
 | `llamacpp-abuse` | 408 |
@@ -24,7 +24,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `docker-abuse` | 334 |
 | `ollama-abuse` | 237 |
 | `redis-exploit` | 236 |
-| `jupyter-abuse` | 80 |
+| `jupyter-abuse` | 81 |
 | `litellm-abuse` | 56 |
 | `vllm-abuse` | 51 |
 
@@ -32,25 +32,25 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 4040 |
-| `mcp` | 876 |
-| `llamacpp` | 754 |
-| `litellm` | 558 |
-| `vllm` | 467 |
+| `ssh` | 4041 |
+| `mcp` | 878 |
+| `llamacpp` | 757 |
+| `litellm` | 560 |
+| `vllm` | 471 |
 | `docker` | 449 |
-| `ollama` | 374 |
-| `jupyter` | 266 |
+| `ollama` | 378 |
+| `jupyter` | 267 |
 | `redis` | 250 |
-| `hfhub` | 179 |
+| `hfhub` | 181 |
 | `php` | 162 |
-| `ray` | 113 |
+| `ray` | 114 |
 | `iis` | 28 |
 
 ### Top usernames tried
 
 | username | tries |
 |---|---|
-| `root` | 2229 |
+| `root` | 2230 |
 | `345gs5662d34` | 1109 |
 | `admin` | 1076 |
 | `ubuntu` | 468 |
@@ -75,7 +75,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `3245gs5662d34` | 1097 |
 | `123` | 702 |
 | `1234` | 603 |
-| `admin` | 517 |
+| `admin` | 518 |
 | `12345678` | 466 |
 | `12345` | 419 |
 | `1` | 323 |
