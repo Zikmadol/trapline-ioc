@@ -29,7 +29,7 @@ sensors and canaries confirmed, first-hand.
 
 ## AI-infrastructure threat feeds
 
-The reason this project exists. Most blocklists lump every attacker together; these four
+The reason this project exists. Most blocklists lump every attacker together; these
 carve out the AI-targeting activity our decoys and canaries catch first-hand. Each is a
 plain one-IP-per-line list (with a `.csv` where noted), all-time cumulative, regenerated
 hourly under [`feeds/`](feeds).
@@ -40,6 +40,7 @@ hourly under [`feeds/`](feeds).
 | [`feeds/gpu-probing.txt`](feeds/gpu-probing.txt) | IPs running GPU/AI-hardware reconnaissance (`nvidia-smi`, `lspci \| grep nvidia`) — hunting for compute, not generic servers. | — |
 | [`feeds/prompt-abuse.txt`](feeds/prompt-abuse.txt) | IPs that sent an exposed LLM endpoint an **actual prompt** — a `chat`, `generate` or `completion` call against Ollama/llama.cpp/vLLM/LiteLLM. Trying to run a model on someone else's hardware, not just scanning for one. | [`.csv`](feeds/prompt-abuse.csv) |
 | [`feeds/llmjacking.txt`](feeds/llmjacking.txt) | **LLMjacking**: IPs that *used* a cloud key we planted in an AI server's `.env`. Canary-confirmed, zero ambiguity (confidence 98). | [`.csv`](feeds/llmjacking.csv) |
+| [`feeds/artex.txt`](feeds/artex.txt) | IPs whose traffic carried **ARTEX**, the open-source agentic attack framework. The `.csv`'s `artex_grade` says how sure: `code` = text from ARTEX's own source reached us (its planner prompt, its built-in user agent); `claimed` = the client only *named itself* ARTEX, which anyone can do. | [`.csv`](feeds/artex.csv) |
 
 ```
 curl -s https://raw.githubusercontent.com/Zikmadol/trapline-ioc/main/feeds/ai-infra.txt
@@ -56,7 +57,8 @@ them against us — first-hand, before anyone else has a list.
 
 | Feed | What's in it | Context |
 |---|---|---|
-| [`feeds/php2shell.txt`](feeds/php2shell.txt) | IPs that sent the **php2shell** PHP-core RCE trigger (CVE-2026-109618 / CVE-2026-109619) — the Session Upload Progress field — to an exposed PHP/Apache decoy. The decoy runs no PHP, so nothing is exploitable; the attempt is the signal. | [`.csv`](feeds/php2shell.csv) |
+| [`feeds/php2shell.txt`](feeds/php2shell.txt) | IPs that sent the **php2shell** PHP-core RCE trigger (CVE-2026-109618 / CVE-2026-109619) — the Session Upload Progress field — to an exposed PHP/Apache decoy. The decoy runs no PHP, so nothing is exploitable; the attempt is the signal. An IP that also included the session file the field writes is running the years-old LFI chain instead: it is tagged `php-session-lfi` and left out. | [`.csv`](feeds/php2shell.csv) |
+| [`feeds/nemesiis.txt`](feeds/nemesiis.txt) | IPs that sent the **NemesIIS** IIS/ASP.NET code-injection request (CVE-2026-142748) to any of our HTTP ports. Checks and exploits alike; `nemesiis:exploit-payload` in the evidence marks a payload that did more than print a marker. | [`.csv`](feeds/nemesiis.csv) |
 
 No public IP list for php2shell exists elsewhere yet — these are first-party captures, not
 an aggregation.
@@ -85,8 +87,15 @@ curl -s https://raw.githubusercontent.com/Zikmadol/trapline-ioc/main/ips.txt
 ```
 
 Need context? [`indicators.csv`](indicators.csv) and [`indicators.json`](indicators.json)
-carry the category, confidence, and first/last-seen dates for each IP. See
+carry the category, confidence, first/last-seen dates and evidence for each IP. See
 [SCHEMA.md](SCHEMA.md).
+
+**Every name comes with its evidence.** When we put a name on an IP — a CVE, a tool, a
+technique, a scanner organisation — the `evidence` column says what we actually saw behind
+it, e.g. `canary:planted-key-used`, `php2shell:upload-progress-field`,
+`artex:self-named`. Some names are proven (a planted key was used), some are only the
+client's own claim (it called itself ARTEX); the code tells you which. The full list is in
+[SCHEMA.md](SCHEMA.md#evidence).
 
 Want just what's new? The [`daily/`](daily) folder has one file per day —
 `daily/YYYY-MM-DD.txt` and `.csv` — holding the IPs first seen that day. Pull only the
@@ -107,6 +116,7 @@ Curious what the attackers actually do? [STATS.md](STATS.md) is a sanitised, agg
 | `confidence` | 90 = direct observation on our decoys. 98 = used a credential we planted (unambiguous). |
 | `first_seen` / `last_seen` | UTC dates we observed it. |
 | `tags` | Coarse labels: protocol, `bruteforce`/`exploit`/`abuse`, `prompt-abuse`, `key-replay`, `canary`, `cloud-abuse`, `gpu-probing`, `stage2`. |
+| `evidence` | What we saw behind each name on the IP, as `name:what-we-saw` ([list](SCHEMA.md#evidence)). Empty when no name is attached. |
 
 Confidence is deliberately high because there are no bystanders here. An IP that
 brute-forced an SSH decoy, drove a fake AI endpoint, or used a leaked canary key is not a

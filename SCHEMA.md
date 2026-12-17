@@ -4,7 +4,8 @@ Several views of the same data, regenerated together and append-only.
 
 ## `daily/`
 One pair of files per day, named by date (UTC): `daily/YYYY-MM-DD.txt` (plain IP list) and
-`daily/YYYY-MM-DD.csv` (same columns as `indicators.csv`). Each holds the IPs **first seen**
+`daily/YYYY-MM-DD.csv` (the first six columns of `indicators.csv`, without `evidence`,
+which can be derived from `tags`). Each holds the IPs **first seen**
 that day. Files are append-only: a past day never changes once written, so you can fetch a
 date once and cache it. `manifest.json` lists the covered range (`first_day`, `last_day`).
 
@@ -36,6 +37,7 @@ Header row, then one row per IP:
 | `first_seen` | date | `YYYY-MM-DD` UTC, or empty. |
 | `last_seen` | date | `YYYY-MM-DD` UTC, or empty. |
 | `tags` | string | `|`-separated coarse labels. |
+| `evidence` | string | `|`-separated `name:what-we-saw` codes, one or more per name on the IP; see [Evidence](#evidence). Empty when no name is attached. Added 2026-12-17. |
 
 ## `indicators.json`
 ```json
@@ -53,7 +55,8 @@ Header row, then one row per IP:
       "confidence": 98,
       "first_seen": "2026-09-15",
       "last_seen": "2026-09-15",
-      "tags": ["canary", "cloud-abuse", "credential-abuse", "honeypot"]
+      "tags": ["canary", "cloud-abuse", "credential-abuse", "honeypot"],
+      "evidence": ["canary:planted-key-used"]
     }
   ]
 }
@@ -70,7 +73,9 @@ top-level files, filtered to the AI-targeting activity that is this feed's reaso
 | `feeds/llmjacking.txt` / `.csv` | Used a cloud credential planted in an AI server's `.env` — canary-confirmed (confidence 98). |
 
 The `.txt` files are one IP per line with `#` comment headers; the `.csv` files use the
-same columns as `indicators.csv`.
+same columns as `indicators.csv`. `feeds/artex.csv` adds one: `artex_grade`, `code` when
+text from ARTEX's own source reached us (`artex:prompt`, `artex:default-ua`), otherwise
+`claimed`.
 
 ## `manifest.json`
 Build metadata: `feed`, `generated`, `count`, `days`, `first_day`, `last_day`, `license`,
@@ -89,3 +94,28 @@ object. Poll this to detect updates cheaply.
 | `payload-host` | A stage-2 host named inside a captured attack payload. |
 
 Notable tags: **`gpu-probing`** — the source ran GPU / AI-hardware reconnaissance (e.g. `lspci | grep nvidia`, `nvidia-smi`), hunting for AI infrastructure. **`canary`** — used one of our planted canary credentials.
+
+## Evidence
+
+Every name the feed puts on an IP is a claim. `evidence` says what we saw behind it, as
+`name:what-we-saw`. Codes only: no payloads, credentials or detection details. The codes
+are derived from `tags`, so a record tagged before a code existed shows only what its other
+tags prove, never more.
+
+| Code | What we saw |
+|---|---|
+| `canary:planted-key-used` | A credential we planted, which nobody legitimate holds, was used at the real provider (a canary alert). The strongest evidence we have. |
+| `canary:planted-key-replayed` | A credential we planted was sent back to one of our decoys. |
+| `nemesiis:injection-request` | The NemesIIS code-injection request itself (CVE-2026-142748). |
+| `nemesiis:exploit-payload` | Its injected command did more than print a check marker. |
+| `php2shell:upload-progress-field` | The Session Upload Progress field php2shell needs (CVE-2026-109618 / 109619). This field is the whole public signature, and it is older than the CVE. |
+| `php-session-lfi:upload-field+session-include` | The same field, then an include of the session file it writes (`?page=/tmp/sess_<id>`): the years-old LFI chain. Not counted as php2shell. |
+| `artex:prompt` | ARTEX's own goal-decomposer prompt or worker variables, sent to one of our models. Proof the client runs ARTEX code. |
+| `artex:default-ua` | A user agent ARTEX's own code sets (`artex-enrich/`, `norma/`). |
+| `artex:self-named` | A user agent naming ARTEX that no ARTEX version sets. A claim, not proof. |
+| `artex:named-artifact` | Something it created on a decoy and named after ARTEX (a container, a file, a nonce). A claim. |
+| `artex:unrecorded` | Tagged ARTEX before evidence was recorded. Treat as a claim. |
+| `prompt-abuse:prompt-sent` | Sent a real prompt to one of our model endpoints. |
+| `gpu-probing:gpu-recon-command` | Ran a GPU / AI-hardware command (`nvidia-smi`, `lspci \| grep nvidia`, …). |
+| `research-scanner:published-range` | The address is in a scanner organisation's published range ([`allowlist.txt`](allowlist.txt)). |
+| `payload-host:named-in-payload` | Named inside a captured attack payload (a download host); never seen connecting to us. |
