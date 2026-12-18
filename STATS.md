@@ -2,7 +2,7 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7001 attackers** · **1,895,320 hostile actions** · covering 97 day(s) through 2026-12-18
+**7008 attackers** · **1,895,500 hostile actions** · covering 97 day(s) through 2026-12-18
 
 | signal | count |
 |---|---|
@@ -15,34 +15,34 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 14638 |
-| `ssh-bruteforce` | 2439 |
+| `canary-aws-key` | 14639 |
+| `ssh-bruteforce` | 2440 |
 | `ssh-exploit` | 1545 |
-| `mcp-abuse` | 473 |
+| `mcp-abuse` | 477 |
 | `llamacpp-abuse` | 414 |
-| `litellm-key-replay` | 363 |
+| `litellm-key-replay` | 364 |
 | `docker-abuse` | 337 |
 | `redis-exploit` | 246 |
 | `ollama-abuse` | 237 |
 | `jupyter-abuse` | 82 |
 | `litellm-abuse` | 56 |
-| `php-nemesiis` | 53 |
+| `php-nemesiis` | 54 |
 
 ### By protocol
 
 | protocol | events |
 |---|---|
-| `ssh` | 4047 |
-| `mcp` | 883 |
+| `ssh` | 4048 |
+| `mcp` | 887 |
 | `llamacpp` | 769 |
-| `litellm` | 565 |
+| `litellm` | 566 |
 | `vllm` | 475 |
 | `docker` | 454 |
 | `ollama` | 382 |
 | `jupyter` | 270 |
 | `redis` | 260 |
 | `hfhub` | 182 |
-| `php` | 169 |
+| `php` | 170 |
 | `ray` | 117 |
 | `iis` | 34 |
 
@@ -52,39 +52,39 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 |---|---|
 | `root` | 2231 |
 | `345gs5662d34` | 1109 |
-| `admin` | 1078 |
+| `admin` | 1079 |
 | `ubuntu` | 468 |
-| `guest` | 293 |
-| `ftpuser` | 289 |
+| `guest` | 294 |
+| `ftpuser` | 290 |
 | `user` | 234 |
-| `ftp` | 201 |
-| `config` | 185 |
+| `ftp` | 202 |
+| `config` | 186 |
 | `test` | 181 |
-| `george` | 165 |
-| `bin` | 164 |
-| `1234` | 162 |
-| `anton` | 161 |
-| `installer` | 161 |
+| `george` | 166 |
+| `bin` | 165 |
+| `1234` | 163 |
+| `anton` | 162 |
+| `installer` | 162 |
 
 ### Top passwords tried
 
 | password | tries |
 |---|---|
-| `123456` | 1174 |
+| `123456` | 1175 |
 | `345gs5662d34` | 1103 |
 | `3245gs5662d34` | 1097 |
 | `123` | 702 |
-| `1234` | 604 |
-| `admin` | 521 |
-| `12345678` | 467 |
-| `12345` | 420 |
+| `1234` | 605 |
+| `admin` | 522 |
+| `12345678` | 468 |
+| `12345` | 421 |
 | `1` | 323 |
-| `admin123` | 320 |
-| `P@ssw0rd` | 304 |
-| `1111` | 202 |
-| `admin@123` | 189 |
+| `admin123` | 321 |
+| `P@ssw0rd` | 305 |
+| `1111` | 203 |
+| `admin@123` | 190 |
 | `password` | 188 |
-| `abc123` | 185 |
+| `abc123` | 186 |
 
 ### Top commands run
 
