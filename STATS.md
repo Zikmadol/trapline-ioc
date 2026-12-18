@@ -2,27 +2,27 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**6976 attackers** · **1,895,008 hostile actions** · covering 97 day(s) through 2026-12-18
+**6981 attackers** · **1,895,047 hostile actions** · covering 97 day(s) through 2026-12-18
 
 | signal | count |
 |---|---|
 | GPU / AI-hardware probing | 422 |
 | Used a planted canary credential | 506 |
-| Seen on more than one sensor | 366 |
+| Seen on more than one sensor | 367 |
 | Stage-2 hosts named in payloads | 70 |
 
 ### By category
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 14626 |
-| `ssh-bruteforce` | 2437 |
+| `canary-aws-key` | 14627 |
+| `ssh-bruteforce` | 2438 |
 | `ssh-exploit` | 1545 |
 | `mcp-abuse` | 473 |
 | `llamacpp-abuse` | 411 |
 | `litellm-key-replay` | 363 |
 | `docker-abuse` | 335 |
-| `redis-exploit` | 241 |
+| `redis-exploit` | 244 |
 | `ollama-abuse` | 237 |
 | `jupyter-abuse` | 82 |
 | `litellm-abuse` | 56 |
@@ -32,15 +32,15 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 4044 |
+| `ssh` | 4045 |
 | `mcp` | 881 |
-| `llamacpp` | 763 |
+| `llamacpp` | 764 |
 | `litellm` | 564 |
-| `vllm` | 473 |
-| `docker` | 450 |
+| `vllm` | 474 |
+| `docker` | 451 |
 | `ollama` | 380 |
 | `jupyter` | 269 |
-| `redis` | 255 |
+| `redis` | 258 |
 | `hfhub` | 182 |
 | `php` | 166 |
 | `ray` | 116 |
@@ -52,7 +52,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 |---|---|
 | `root` | 2230 |
 | `345gs5662d34` | 1109 |
-| `admin` | 1077 |
+| `admin` | 1078 |
 | `ubuntu` | 468 |
 | `guest` | 293 |
 | `ftpuser` | 289 |
@@ -75,7 +75,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `3245gs5662d34` | 1097 |
 | `123` | 702 |
 | `1234` | 604 |
-| `admin` | 520 |
+| `admin` | 521 |
 | `12345678` | 467 |
 | `12345` | 420 |
 | `1` | 323 |
