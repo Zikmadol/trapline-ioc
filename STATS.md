@@ -2,12 +2,12 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7101 attackers** · **1,898,945 hostile actions** · covering 98 day(s) through 2026-12-19
+**7104 attackers** · **1,898,988 hostile actions** · covering 98 day(s) through 2026-12-19
 
 | signal | count |
 |---|---|
 | GPU / AI-hardware probing | 425 |
-| Used a planted canary credential | 525 |
+| Used a planted canary credential | 527 |
 | Seen on more than one sensor | 375 |
 | Stage-2 hosts named in payloads | 77 |
 
@@ -15,7 +15,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 14682 |
+| `canary-aws-key` | 14685 |
 | `ssh-bruteforce` | 2447 |
 | `ssh-exploit` | 1546 |
 | `mcp-abuse` | 485 |
@@ -44,7 +44,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `hfhub` | 196 |
 | `php` | 182 |
 | `ray` | 132 |
-| `iis` | 68 |
+| `iis` | 69 |
 
 ### Top usernames tried
 
