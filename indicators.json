@@ -1,9 +1,9 @@
 {
   "feed": "trapline-ioc",
-  "generated": "2026-12-19T15:21:40+00:00",
-  "count": 8531,
+  "generated": "2026-12-19T16:21:50+00:00",
+  "count": 8532,
   "days": {
-    "2026-12-19": 170,
+    "2026-12-19": 174,
     "2026-12-18": 188,
     "2026-12-17": 181,
     "2026-12-16": 135,
@@ -258,6 +258,25 @@
       ]
     },
     {
+      "ip": "151.246.1.29",
+      "category": "canary-aws-key",
+      "categories": [
+        "canary-aws-key"
+      ],
+      "confidence": 98,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "tags": [
+        "canary",
+        "cloud-abuse",
+        "credential-abuse",
+        "honeypot"
+      ],
+      "evidence": [
+        "canary:planted-key-used"
+      ]
+    },
+    {
       "ip": "109.202.228.222",
       "category": "canary-aws-key",
       "categories": [
@@ -364,6 +383,24 @@
         "ray",
         "redis",
         "vllm"
+      ],
+      "evidence": []
+    },
+    {
+      "ip": "47.103.36.53",
+      "category": "redis-exploit",
+      "categories": [
+        "redis-exploit"
+      ],
+      "confidence": 95,
+      "first_seen": "2026-09-24",
+      "last_seen": "2026-12-19",
+      "tags": [
+        "exploit",
+        "honeypot",
+        "multi-sensor",
+        "redis",
+        "ssh"
       ],
       "evidence": []
     },
@@ -2494,6 +2531,26 @@
       "evidence": []
     },
     {
+      "ip": "195.178.110.232",
+      "category": "ssh-exploit",
+      "categories": [
+        "ssh-exploit"
+      ],
+      "confidence": 90,
+      "first_seen": "2026-09-16",
+      "last_seen": "2026-12-19",
+      "tags": [
+        "bruteforce",
+        "exploit",
+        "gpu-probing",
+        "honeypot",
+        "ssh"
+      ],
+      "evidence": [
+        "gpu-probing:gpu-recon-command"
+      ]
+    },
+    {
       "ip": "195.178.110.228",
       "category": "ssh-bruteforce",
       "categories": [
@@ -3213,6 +3270,25 @@
         "honeypot",
         "key-replay",
         "ollama",
+        "prompt-abuse"
+      ],
+      "evidence": [
+        "prompt-abuse:prompt-sent"
+      ]
+    },
+    {
+      "ip": "176.65.132.66",
+      "category": "llamacpp-abuse",
+      "categories": [
+        "llamacpp-abuse"
+      ],
+      "confidence": 90,
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
+      "tags": [
+        "abuse",
+        "honeypot",
+        "llamacpp",
         "prompt-abuse"
       ],
       "evidence": [
@@ -5737,26 +5813,6 @@
       "evidence": []
     },
     {
-      "ip": "195.178.110.232",
-      "category": "ssh-exploit",
-      "categories": [
-        "ssh-exploit"
-      ],
-      "confidence": 90,
-      "first_seen": "2026-09-16",
-      "last_seen": "2026-12-18",
-      "tags": [
-        "bruteforce",
-        "exploit",
-        "gpu-probing",
-        "honeypot",
-        "ssh"
-      ],
-      "evidence": [
-        "gpu-probing:gpu-recon-command"
-      ]
-    },
-    {
       "ip": "193.32.162.84",
       "category": "ssh-exploit",
       "categories": [
@@ -5951,25 +6007,6 @@
         "honeypot",
         "llamacpp",
         "ollama",
-        "prompt-abuse"
-      ],
-      "evidence": [
-        "prompt-abuse:prompt-sent"
-      ]
-    },
-    {
-      "ip": "176.65.132.66",
-      "category": "llamacpp-abuse",
-      "categories": [
-        "llamacpp-abuse"
-      ],
-      "confidence": 90,
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "tags": [
-        "abuse",
-        "honeypot",
-        "llamacpp",
         "prompt-abuse"
       ],
       "evidence": [
@@ -7512,24 +7549,6 @@
         "redis",
         "ssh",
         "vllm"
-      ],
-      "evidence": []
-    },
-    {
-      "ip": "47.103.36.53",
-      "category": "redis-exploit",
-      "categories": [
-        "redis-exploit"
-      ],
-      "confidence": 95,
-      "first_seen": "2026-09-24",
-      "last_seen": "2026-12-17",
-      "tags": [
-        "exploit",
-        "honeypot",
-        "multi-sensor",
-        "redis",
-        "ssh"
       ],
       "evidence": []
     },
