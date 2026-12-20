@@ -2,13 +2,13 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7282 attackers** · **1,906,305 hostile actions** · covering 99 day(s) through 2026-12-20
+**7285 attackers** · **1,906,800 hostile actions** · covering 99 day(s) through 2026-12-20
 
 | signal | count |
 |---|---|
 | GPU / AI-hardware probing | 426 |
 | Used a planted canary credential | 549 |
-| Seen on more than one sensor | 392 |
+| Seen on more than one sensor | 393 |
 | Stage-2 hosts named in payloads | 84 |
 
 ### By category
@@ -16,12 +16,12 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | category | IPs |
 |---|---|
 | `canary-aws-key` | 14713 |
-| `ssh-bruteforce` | 2460 |
-| `ssh-exploit` | 1548 |
+| `ssh-bruteforce` | 2463 |
+| `ssh-exploit` | 1547 |
 | `mcp-abuse` | 486 |
 | `llamacpp-abuse` | 425 |
 | `litellm-key-replay` | 379 |
-| `docker-abuse` | 344 |
+| `docker-abuse` | 345 |
 | `redis-exploit` | 285 |
 | `ollama-abuse` | 248 |
 | `jupyter-abuse` | 88 |
@@ -32,13 +32,13 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 4082 |
+| `ssh` | 4084 |
 | `mcp` | 930 |
 | `llamacpp` | 821 |
 | `litellm` | 601 |
 | `vllm` | 514 |
-| `docker` | 467 |
-| `ollama` | 465 |
+| `docker` | 468 |
+| `ollama` | 466 |
 | `redis` | 302 |
 | `jupyter` | 300 |
 | `php` | 208 |
@@ -50,7 +50,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | username | tries |
 |---|---|
-| `root` | 2248 |
+| `root` | 2250 |
 | `345gs5662d34` | 1109 |
 | `admin` | 1084 |
 | `ubuntu` | 468 |
@@ -104,7 +104,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `top` | 1225 |
 | `canary_env` | 909 |
 | `chat` | 405 |
-| `container_create` | 301 |
+| `container_create` | 302 |
 
 
 _Generated from first-party honeypot capture. CC BY 4.0._
