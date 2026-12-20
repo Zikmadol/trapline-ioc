@@ -2,29 +2,29 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7305 attackers** · **1,908,367 hostile actions** · covering 99 day(s) through 2026-12-20
+**7309 attackers** · **1,908,892 hostile actions** · covering 99 day(s) through 2026-12-20
 
 | signal | count |
 |---|---|
-| GPU / AI-hardware probing | 427 |
-| Used a planted canary credential | 551 |
-| Seen on more than one sensor | 393 |
+| GPU / AI-hardware probing | 428 |
+| Used a planted canary credential | 553 |
+| Seen on more than one sensor | 394 |
 | Stage-2 hosts named in payloads | 84 |
 
 ### By category
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 14719 |
-| `ssh-bruteforce` | 2471 |
-| `ssh-exploit` | 1548 |
+| `canary-aws-key` | 14721 |
+| `ssh-bruteforce` | 2473 |
+| `ssh-exploit` | 1547 |
 | `mcp-abuse` | 486 |
 | `llamacpp-abuse` | 425 |
 | `litellm-key-replay` | 379 |
-| `docker-abuse` | 346 |
+| `docker-abuse` | 348 |
 | `redis-exploit` | 287 |
 | `ollama-abuse` | 249 |
-| `jupyter-abuse` | 89 |
+| `jupyter-abuse` | 88 |
 | `php-nemesiis` | 84 |
 | `ollama-key-replay` | 73 |
 
@@ -32,27 +32,27 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 4093 |
+| `ssh` | 4094 |
 | `mcp` | 931 |
 | `llamacpp` | 822 |
 | `litellm` | 602 |
 | `vllm` | 516 |
-| `docker` | 469 |
+| `docker` | 471 |
 | `ollama` | 468 |
 | `redis` | 305 |
 | `jupyter` | 302 |
 | `php` | 210 |
 | `hfhub` | 204 |
-| `ray` | 139 |
+| `ray` | 140 |
 | `iis` | 92 |
 
 ### Top usernames tried
 
 | username | tries |
 |---|---|
-| `root` | 2260 |
+| `root` | 2261 |
 | `345gs5662d34` | 1109 |
-| `admin` | 1083 |
+| `admin` | 1084 |
 | `ubuntu` | 468 |
 | `guest` | 298 |
 | `ftpuser` | 294 |
@@ -104,7 +104,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `top` | 1225 |
 | `canary_env` | 909 |
 | `chat` | 407 |
-| `container_create` | 303 |
+| `container_create` | 305 |
 
 
 _Generated from first-party honeypot capture. CC BY 4.0._
