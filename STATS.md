@@ -2,13 +2,13 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7227 attackers** · **1,903,810 hostile actions** · covering 99 day(s) through 2026-12-20
+**7230 attackers** · **1,904,019 hostile actions** · covering 99 day(s) through 2026-12-20
 
 | signal | count |
 |---|---|
 | GPU / AI-hardware probing | 426 |
 | Used a planted canary credential | 539 |
-| Seen on more than one sensor | 385 |
+| Seen on more than one sensor | 386 |
 | Stage-2 hosts named in payloads | 78 |
 
 ### By category
@@ -16,7 +16,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | category | IPs |
 |---|---|
 | `canary-aws-key` | 14703 |
-| `ssh-bruteforce` | 2452 |
+| `ssh-bruteforce` | 2454 |
 | `ssh-exploit` | 1548 |
 | `mcp-abuse` | 486 |
 | `llamacpp-abuse` | 423 |
@@ -25,26 +25,26 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `redis-exploit` | 276 |
 | `ollama-abuse` | 246 |
 | `jupyter-abuse` | 88 |
-| `php-nemesiis` | 75 |
+| `php-nemesiis` | 76 |
 | `ollama-key-replay` | 72 |
 
 ### By protocol
 
 | protocol | events |
 |---|---|
-| `ssh` | 4073 |
+| `ssh` | 4075 |
 | `mcp` | 926 |
 | `llamacpp` | 815 |
 | `litellm` | 594 |
-| `vllm` | 509 |
+| `vllm` | 510 |
 | `ollama` | 463 |
 | `docker` | 463 |
 | `jupyter` | 298 |
 | `redis` | 293 |
 | `hfhub` | 202 |
-| `php` | 199 |
+| `php` | 201 |
 | `ray` | 135 |
-| `iis` | 82 |
+| `iis` | 83 |
 
 ### Top usernames tried
 
@@ -52,39 +52,39 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 |---|---|
 | `root` | 2243 |
 | `345gs5662d34` | 1109 |
-| `admin` | 1080 |
+| `admin` | 1083 |
 | `ubuntu` | 468 |
-| `guest` | 296 |
-| `ftpuser` | 292 |
+| `guest` | 297 |
+| `ftpuser` | 293 |
 | `user` | 234 |
-| `ftp` | 204 |
-| `config` | 188 |
+| `ftp` | 205 |
+| `config` | 189 |
 | `test` | 180 |
-| `george` | 168 |
-| `bin` | 167 |
-| `1234` | 165 |
-| `anton` | 164 |
-| `installer` | 164 |
+| `george` | 169 |
+| `bin` | 168 |
+| `1234` | 166 |
+| `anton` | 165 |
+| `installer` | 165 |
 
 ### Top passwords tried
 
 | password | tries |
 |---|---|
-| `123456` | 1181 |
+| `123456` | 1182 |
 | `345gs5662d34` | 1103 |
 | `3245gs5662d34` | 1097 |
 | `123` | 702 |
-| `1234` | 608 |
-| `admin` | 528 |
-| `12345678` | 471 |
-| `12345` | 423 |
+| `1234` | 609 |
+| `admin` | 530 |
+| `12345678` | 472 |
+| `12345` | 424 |
 | `1` | 325 |
-| `admin123` | 323 |
-| `P@ssw0rd` | 307 |
-| `1111` | 207 |
-| `admin@123` | 192 |
-| `password` | 188 |
-| `abc123` | 188 |
+| `admin123` | 324 |
+| `P@ssw0rd` | 308 |
+| `1111` | 208 |
+| `admin@123` | 193 |
+| `abc123` | 189 |
+| `abcd1234` | 189 |
 
 ### Top commands run
 
