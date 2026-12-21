@@ -2,7 +2,7 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7340 attackers** · **1,911,921 hostile actions** · covering 100 day(s) through 2026-12-21
+**7345 attackers** · **1,912,142 hostile actions** · covering 100 day(s) through 2026-12-21
 
 | signal | count |
 |---|---|
@@ -16,12 +16,12 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | category | IPs |
 |---|---|
 | `canary-aws-key` | 14728 |
-| `ssh-bruteforce` | 2482 |
-| `ssh-exploit` | 1544 |
-| `mcp-abuse` | 487 |
+| `ssh-bruteforce` | 2483 |
+| `ssh-exploit` | 1546 |
+| `mcp-abuse` | 488 |
 | `llamacpp-abuse` | 426 |
 | `litellm-key-replay` | 380 |
-| `docker-abuse` | 353 |
+| `docker-abuse` | 354 |
 | `redis-exploit` | 293 |
 | `ollama-abuse` | 251 |
 | `php-nemesiis` | 90 |
@@ -32,12 +32,12 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 4102 |
-| `mcp` | 934 |
+| `ssh` | 4105 |
+| `mcp` | 935 |
 | `llamacpp` | 827 |
 | `litellm` | 604 |
 | `vllm` | 518 |
-| `docker` | 477 |
+| `docker` | 480 |
 | `ollama` | 469 |
 | `redis` | 311 |
 | `jupyter` | 303 |
@@ -50,7 +50,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | username | tries |
 |---|---|
-| `root` | 2270 |
+| `root` | 2273 |
 | `345gs5662d34` | 1109 |
 | `admin` | 1090 |
 | `ubuntu` | 469 |
@@ -90,21 +90,21 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | command | times |
 |---|---|
-| `uname` | 1717 |
-| `cat` | 1454 |
-| `echo` | 1448 |
+| `uname` | 1718 |
+| `cat` | 1455 |
+| `echo` | 1449 |
 | `cd` | 1446 |
 | `crontab` | 1370 |
 | `lscpu` | 1363 |
-| `ls` | 1255 |
+| `ls` | 1256 |
 | `free` | 1233 |
 | `whoami` | 1231 |
 | `df` | 1228 |
 | `w` | 1226 |
 | `top` | 1225 |
-| `canary_env` | 914 |
+| `canary_env` | 915 |
 | `chat` | 409 |
-| `container_create` | 311 |
+| `container_create` | 312 |
 
 
 _Generated from first-party honeypot capture. CC BY 4.0._
