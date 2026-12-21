@@ -2,7 +2,7 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7336 attackers** · **1,911,459 hostile actions** · covering 100 day(s) through 2026-12-21
+**7340 attackers** · **1,911,921 hostile actions** · covering 100 day(s) through 2026-12-21
 
 | signal | count |
 |---|---|
@@ -16,15 +16,15 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | category | IPs |
 |---|---|
 | `canary-aws-key` | 14728 |
-| `ssh-bruteforce` | 2483 |
+| `ssh-bruteforce` | 2482 |
 | `ssh-exploit` | 1544 |
 | `mcp-abuse` | 487 |
 | `llamacpp-abuse` | 426 |
 | `litellm-key-replay` | 380 |
-| `docker-abuse` | 351 |
-| `redis-exploit` | 292 |
-| `ollama-abuse` | 249 |
-| `php-nemesiis` | 89 |
+| `docker-abuse` | 353 |
+| `redis-exploit` | 293 |
+| `ollama-abuse` | 251 |
+| `php-nemesiis` | 90 |
 | `jupyter-abuse` | 88 |
 | `ollama-key-replay` | 73 |
 
@@ -34,16 +34,16 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 |---|---|
 | `ssh` | 4102 |
 | `mcp` | 934 |
-| `llamacpp` | 826 |
+| `llamacpp` | 827 |
 | `litellm` | 604 |
 | `vllm` | 518 |
-| `docker` | 475 |
-| `ollama` | 468 |
+| `docker` | 477 |
+| `ollama` | 469 |
 | `redis` | 311 |
 | `jupyter` | 303 |
-| `php` | 216 |
+| `php` | 217 |
 | `hfhub` | 204 |
-| `ray` | 142 |
+| `ray` | 143 |
 | `iis` | 95 |
 
 ### Top usernames tried
@@ -56,7 +56,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `ubuntu` | 469 |
 | `guest` | 299 |
 | `ftpuser` | 295 |
-| `user` | 235 |
+| `user` | 236 |
 | `ftp` | 207 |
 | `config` | 191 |
 | `test` | 180 |
@@ -102,9 +102,9 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `df` | 1228 |
 | `w` | 1226 |
 | `top` | 1225 |
-| `canary_env` | 913 |
+| `canary_env` | 914 |
 | `chat` | 409 |
-| `container_create` | 309 |
+| `container_create` | 311 |
 
 
 _Generated from first-party honeypot capture. CC BY 4.0._
