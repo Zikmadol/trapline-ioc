@@ -2,21 +2,21 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7452 attackers** · **1,921,343 hostile actions** · covering 101 day(s) through 2026-12-22
+**7457 attackers** · **1,921,855 hostile actions** · covering 101 day(s) through 2026-12-22
 
 | signal | count |
 |---|---|
-| GPU / AI-hardware probing | 430 |
-| Used a planted canary credential | 561 |
-| Seen on more than one sensor | 407 |
+| GPU / AI-hardware probing | 431 |
+| Used a planted canary credential | 564 |
+| Seen on more than one sensor | 409 |
 | Stage-2 hosts named in payloads | 90 |
 
 ### By category
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 14754 |
-| `ssh-bruteforce` | 2528 |
+| `canary-aws-key` | 14757 |
+| `ssh-bruteforce` | 2529 |
 | `ssh-exploit` | 1541 |
 | `mcp-abuse` | 490 |
 | `llamacpp-abuse` | 432 |
@@ -32,8 +32,8 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 4155 |
-| `mcp` | 943 |
+| `ssh` | 4156 |
+| `mcp` | 944 |
 | `llamacpp` | 839 |
 | `litellm` | 613 |
 | `vllm` | 525 |
@@ -43,8 +43,8 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `jupyter` | 311 |
 | `php` | 242 |
 | `hfhub` | 208 |
-| `ray` | 144 |
-| `iis` | 103 |
+| `ray` | 145 |
+| `iis` | 104 |
 
 ### Top usernames tried
 
@@ -52,7 +52,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 |---|---|
 | `root` | 2312 |
 | `345gs5662d34` | 1109 |
-| `admin` | 1104 |
+| `admin` | 1105 |
 | `ubuntu` | 470 |
 | `guest` | 301 |
 | `ftpuser` | 297 |
@@ -75,7 +75,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `3245gs5662d34` | 1096 |
 | `123` | 703 |
 | `1234` | 613 |
-| `admin` | 536 |
+| `admin` | 537 |
 | `12345678` | 478 |
 | `12345` | 428 |
 | `admin123` | 328 |
