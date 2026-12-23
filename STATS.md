@@ -2,14 +2,14 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7651 attackers** · **1,935,574 hostile actions** · covering 102 day(s) through 2026-12-23
+**7658 attackers** · **1,935,828 hostile actions** · covering 102 day(s) through 2026-12-23
 
 | signal | count |
 |---|---|
-| GPU / AI-hardware probing | 453 |
+| GPU / AI-hardware probing | 454 |
 | Used a planted canary credential | 590 |
-| Seen on more than one sensor | 420 |
-| Stage-2 hosts named in payloads | 93 |
+| Seen on more than one sensor | 421 |
+| Stage-2 hosts named in payloads | 92 |
 
 ### By category
 
@@ -19,32 +19,32 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `ssh-bruteforce` | 2591 |
 | `ssh-exploit` | 1547 |
 | `mcp-abuse` | 492 |
-| `llamacpp-abuse` | 438 |
+| `llamacpp-abuse` | 439 |
 | `litellm-key-replay` | 389 |
 | `docker-abuse` | 382 |
-| `redis-exploit` | 331 |
+| `redis-exploit` | 333 |
 | `ollama-abuse` | 256 |
 | `php-nemesiis` | 107 |
-| `jupyter-abuse` | 88 |
+| `jupyter-abuse` | 91 |
 | `ollama-key-replay` | 75 |
 
 ### By protocol
 
 | protocol | events |
 |---|---|
-| `ssh` | 4234 |
-| `mcp` | 956 |
-| `llamacpp` | 855 |
-| `litellm` | 627 |
-| `vllm` | 537 |
+| `ssh` | 4235 |
+| `mcp` | 959 |
+| `llamacpp` | 857 |
+| `litellm` | 629 |
+| `vllm` | 539 |
 | `docker` | 522 |
-| `ollama` | 481 |
-| `redis` | 349 |
-| `jupyter` | 316 |
-| `php` | 261 |
-| `hfhub` | 214 |
+| `ollama` | 482 |
+| `redis` | 351 |
+| `jupyter` | 321 |
+| `php` | 263 |
+| `hfhub` | 216 |
 | `ray` | 146 |
-| `iis` | 139 |
+| `iis` | 140 |
 
 ### Top usernames tried
 
@@ -71,8 +71,8 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | password | tries |
 |---|---|
 | `123456` | 1223 |
-| `345gs5662d34` | 1102 |
-| `3245gs5662d34` | 1095 |
+| `345gs5662d34` | 1101 |
+| `3245gs5662d34` | 1094 |
 | `123` | 726 |
 | `1234` | 642 |
 | `admin` | 542 |
