@@ -2,7 +2,7 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7596 attackers** · **1,930,710 hostile actions** · covering 102 day(s) through 2026-12-23
+**7601 attackers** · **1,931,058 hostile actions** · covering 102 day(s) through 2026-12-23
 
 | signal | count |
 |---|---|
@@ -16,7 +16,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | category | IPs |
 |---|---|
 | `canary-aws-key` | 14788 |
-| `ssh-bruteforce` | 2573 |
+| `ssh-bruteforce` | 2575 |
 | `ssh-exploit` | 1550 |
 | `mcp-abuse` | 491 |
 | `llamacpp-abuse` | 435 |
@@ -32,11 +32,11 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 4217 |
+| `ssh` | 4219 |
 | `mcp` | 952 |
 | `llamacpp` | 849 |
 | `litellm` | 623 |
-| `vllm` | 534 |
+| `vllm` | 535 |
 | `docker` | 519 |
 | `ollama` | 480 |
 | `redis` | 343 |
@@ -44,13 +44,13 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `php` | 258 |
 | `hfhub` | 210 |
 | `ray` | 146 |
-| `iis` | 117 |
+| `iis` | 119 |
 
 ### Top usernames tried
 
 | username | tries |
 |---|---|
-| `root` | 2359 |
+| `root` | 2362 |
 | `admin` | 1110 |
 | `345gs5662d34` | 1110 |
 | `ubuntu` | 472 |
@@ -70,7 +70,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | password | tries |
 |---|---|
-| `123456` | 1221 |
+| `123456` | 1222 |
 | `345gs5662d34` | 1102 |
 | `3245gs5662d34` | 1095 |
 | `123` | 726 |
@@ -80,7 +80,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `12345` | 430 |
 | `admin123` | 331 |
 | `1` | 328 |
-| `P@ssw0rd` | 311 |
+| `P@ssw0rd` | 314 |
 | `1111` | 215 |
 | `admin@123` | 199 |
 | `abc123` | 195 |
@@ -92,7 +92,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 |---|---|
 | `uname` | 1728 |
 | `cat` | 1463 |
-| `echo` | 1457 |
+| `echo` | 1458 |
 | `cd` | 1447 |
 | `crontab` | 1371 |
 | `lscpu` | 1364 |
