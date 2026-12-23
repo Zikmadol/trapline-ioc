@@ -2,12 +2,12 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7567 attackers** · **1,928,768 hostile actions** · covering 101 day(s) through 2026-12-22
+**7572 attackers** · **1,929,039 hostile actions** · covering 102 day(s) through 2026-12-23
 
 | signal | count |
 |---|---|
 | GPU / AI-hardware probing | 448 |
-| Used a planted canary credential | 584 |
+| Used a planted canary credential | 586 |
 | Seen on more than one sensor | 414 |
 | Stage-2 hosts named in payloads | 91 |
 
@@ -15,12 +15,12 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 14784 |
-| `ssh-bruteforce` | 2562 |
-| `ssh-exploit` | 1547 |
+| `canary-aws-key` | 14786 |
+| `ssh-bruteforce` | 2565 |
+| `ssh-exploit` | 1548 |
 | `mcp-abuse` | 490 |
 | `llamacpp-abuse` | 435 |
-| `litellm-key-replay` | 388 |
+| `litellm-key-replay` | 389 |
 | `docker-abuse` | 378 |
 | `redis-exploit` | 320 |
 | `ollama-abuse` | 256 |
@@ -32,16 +32,16 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 4198 |
+| `ssh` | 4202 |
 | `mcp` | 949 |
 | `llamacpp` | 848 |
-| `litellm` | 621 |
+| `litellm` | 622 |
 | `vllm` | 533 |
 | `docker` | 516 |
 | `ollama` | 480 |
 | `redis` | 338 |
 | `jupyter` | 313 |
-| `php` | 254 |
+| `php` | 256 |
 | `hfhub` | 209 |
 | `ray` | 146 |
 | `iis` | 114 |
@@ -50,7 +50,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | username | tries |
 |---|---|
-| `root` | 2344 |
+| `root` | 2348 |
 | `345gs5662d34` | 1109 |
 | `admin` | 1106 |
 | `ubuntu` | 470 |
@@ -70,13 +70,13 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | password | tries |
 |---|---|
-| `123456` | 1210 |
+| `123456` | 1215 |
 | `345gs5662d34` | 1101 |
 | `3245gs5662d34` | 1095 |
-| `123` | 719 |
-| `1234` | 632 |
+| `123` | 722 |
+| `1234` | 635 |
 | `admin` | 538 |
-| `12345678` | 499 |
+| `12345678` | 501 |
 | `12345` | 429 |
 | `admin123` | 330 |
 | `1` | 328 |
