@@ -2,7 +2,7 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7640 attackers** · **1,934,994 hostile actions** · covering 102 day(s) through 2026-12-23
+**7648 attackers** · **1,935,362 hostile actions** · covering 102 day(s) through 2026-12-23
 
 | signal | count |
 |---|---|
@@ -15,16 +15,16 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 14791 |
-| `ssh-bruteforce` | 2586 |
-| `ssh-exploit` | 1548 |
+| `canary-aws-key` | 14794 |
+| `ssh-bruteforce` | 2592 |
+| `ssh-exploit` | 1547 |
 | `mcp-abuse` | 492 |
 | `llamacpp-abuse` | 437 |
-| `litellm-key-replay` | 388 |
+| `litellm-key-replay` | 389 |
 | `docker-abuse` | 381 |
-| `redis-exploit` | 329 |
+| `redis-exploit` | 330 |
 | `ollama-abuse` | 256 |
-| `php-nemesiis` | 106 |
+| `php-nemesiis` | 107 |
 | `jupyter-abuse` | 88 |
 | `ollama-key-replay` | 75 |
 
@@ -32,16 +32,16 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 4229 |
+| `ssh` | 4234 |
 | `mcp` | 956 |
 | `llamacpp` | 854 |
-| `litellm` | 626 |
+| `litellm` | 627 |
 | `vllm` | 537 |
 | `docker` | 521 |
 | `ollama` | 481 |
-| `redis` | 347 |
+| `redis` | 348 |
 | `jupyter` | 316 |
-| `php` | 260 |
+| `php` | 261 |
 | `hfhub` | 214 |
 | `ray` | 146 |
 | `iis` | 139 |
@@ -50,7 +50,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | username | tries |
 |---|---|
-| `root` | 2369 |
+| `root` | 2377 |
 | `admin` | 1111 |
 | `345gs5662d34` | 1110 |
 | `ubuntu` | 472 |
@@ -92,7 +92,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 |---|---|
 | `uname` | 1729 |
 | `cat` | 1464 |
-| `echo` | 1458 |
+| `echo` | 1459 |
 | `cd` | 1447 |
 | `crontab` | 1371 |
 | `lscpu` | 1364 |
