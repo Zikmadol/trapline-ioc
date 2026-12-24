@@ -2,12 +2,12 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7850 attackers** · **1,953,682 hostile actions** · covering 103 day(s) through 2026-12-24
+**7854 attackers** · **1,955,893 hostile actions** · covering 103 day(s) through 2026-12-24
 
 | signal | count |
 |---|---|
-| GPU / AI-hardware probing | 459 |
-| Used a planted canary credential | 609 |
+| GPU / AI-hardware probing | 460 |
+| Used a planted canary credential | 610 |
 | Seen on more than one sensor | 429 |
 | Stage-2 hosts named in payloads | 95 |
 
@@ -15,15 +15,15 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 14822 |
+| `canary-aws-key` | 14823 |
 | `ssh-bruteforce` | 2647 |
 | `ssh-exploit` | 1537 |
 | `mcp-abuse` | 495 |
 | `llamacpp-abuse` | 444 |
 | `litellm-key-replay` | 434 |
-| `docker-abuse` | 392 |
-| `redis-exploit` | 344 |
-| `ollama-abuse` | 258 |
+| `docker-abuse` | 393 |
+| `redis-exploit` | 345 |
+| `ollama-abuse` | 259 |
 | `php-nemesiis` | 111 |
 | `jupyter-abuse` | 92 |
 | `iis-nemesiis` | 78 |
@@ -36,14 +36,14 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `mcp` | 968 |
 | `llamacpp` | 869 |
 | `litellm` | 677 |
-| `docker` | 566 |
+| `docker` | 567 |
 | `vllm` | 547 |
-| `ollama` | 487 |
-| `redis` | 362 |
+| `ollama` | 488 |
+| `redis` | 363 |
 | `jupyter` | 328 |
 | `php` | 269 |
 | `hfhub` | 220 |
-| `iis` | 160 |
+| `iis` | 161 |
 | `ray` | 148 |
 
 ### Top usernames tried
@@ -102,9 +102,9 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `df` | 1230 |
 | `w` | 1227 |
 | `top` | 1226 |
-| `canary_env` | 936 |
+| `canary_env` | 937 |
 | `chat` | 430 |
-| `container_create` | 352 |
+| `container_create` | 353 |
 
 
 _Generated from first-party honeypot capture. CC BY 4.0._
