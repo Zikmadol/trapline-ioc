@@ -2,7 +2,7 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7699 attackers** · **1,946,519 hostile actions** · covering 103 day(s) through 2026-12-24
+**7713 attackers** · **1,946,898 hostile actions** · covering 103 day(s) through 2026-12-24
 
 | signal | count |
 |---|---|
@@ -21,9 +21,9 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `mcp-abuse` | 494 |
 | `llamacpp-abuse` | 440 |
 | `litellm-key-replay` | 390 |
-| `docker-abuse` | 387 |
+| `docker-abuse` | 388 |
 | `redis-exploit` | 334 |
-| `ollama-abuse` | 257 |
+| `ollama-abuse` | 258 |
 | `php-nemesiis` | 108 |
 | `jupyter-abuse` | 92 |
 | `ollama-key-replay` | 75 |
@@ -36,9 +36,9 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `mcp` | 963 |
 | `llamacpp` | 861 |
 | `litellm` | 631 |
+| `docker` | 550 |
 | `vllm` | 541 |
-| `docker` | 537 |
-| `ollama` | 483 |
+| `ollama` | 484 |
 | `redis` | 352 |
 | `jupyter` | 323 |
 | `php` | 264 |
@@ -51,7 +51,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | username | tries |
 |---|---|
 | `root` | 2387 |
-| `admin` | 1123 |
+| `admin` | 1135 |
 | `345gs5662d34` | 1110 |
 | `ubuntu` | 472 |
 | `guest` | 306 |
@@ -74,7 +74,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `345gs5662d34` | 1100 |
 | `3245gs5662d34` | 1093 |
 | `123` | 726 |
-| `1234` | 654 |
+| `1234` | 666 |
 | `admin` | 543 |
 | `12345678` | 511 |
 | `12345` | 432 |
@@ -103,8 +103,8 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `w` | 1227 |
 | `top` | 1226 |
 | `canary_env` | 933 |
-| `chat` | 428 |
-| `container_create` | 346 |
+| `chat` | 429 |
+| `container_create` | 347 |
 
 
 _Generated from first-party honeypot capture. CC BY 4.0._
