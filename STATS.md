@@ -2,11 +2,11 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7870 attackers** · **1,957,444 hostile actions** · covering 103 day(s) through 2026-12-24
+**7872 attackers** · **1,957,733 hostile actions** · covering 103 day(s) through 2026-12-24
 
 | signal | count |
 |---|---|
-| GPU / AI-hardware probing | 463 |
+| GPU / AI-hardware probing | 464 |
 | Used a planted canary credential | 611 |
 | Seen on more than one sensor | 431 |
 | Stage-2 hosts named in payloads | 95 |
@@ -15,13 +15,13 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 14823 |
-| `ssh-bruteforce` | 2657 |
-| `ssh-exploit` | 1536 |
+| `canary-aws-key` | 14824 |
+| `ssh-bruteforce` | 2658 |
+| `ssh-exploit` | 1535 |
 | `mcp-abuse` | 495 |
 | `llamacpp-abuse` | 444 |
 | `litellm-key-replay` | 436 |
-| `docker-abuse` | 396 |
+| `docker-abuse` | 397 |
 | `redis-exploit` | 347 |
 | `ollama-abuse` | 258 |
 | `php-nemesiis` | 112 |
@@ -36,8 +36,8 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `mcp` | 968 |
 | `llamacpp` | 870 |
 | `litellm` | 679 |
-| `docker` | 570 |
-| `vllm` | 548 |
+| `docker` | 571 |
+| `vllm` | 549 |
 | `ollama` | 488 |
 | `redis` | 365 |
 | `jupyter` | 330 |
@@ -80,7 +80,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `12345` | 433 |
 | `admin123` | 334 |
 | `1` | 331 |
-| `P@ssw0rd` | 317 |
+| `P@ssw0rd` | 316 |
 | `1111` | 218 |
 | `admin@123` | 202 |
 | `abc123` | 198 |
@@ -102,9 +102,9 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `df` | 1230 |
 | `w` | 1227 |
 | `top` | 1226 |
-| `canary_env` | 937 |
-| `chat` | 431 |
-| `container_create` | 356 |
+| `canary_env` | 938 |
+| `chat` | 432 |
+| `container_create` | 357 |
 
 
 _Generated from first-party honeypot capture. CC BY 4.0._
