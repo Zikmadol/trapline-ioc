@@ -2,55 +2,55 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7822 attackers** · **1,952,169 hostile actions** · covering 103 day(s) through 2026-12-24
+**7825 attackers** · **1,952,459 hostile actions** · covering 103 day(s) through 2026-12-24
 
 | signal | count |
 |---|---|
 | GPU / AI-hardware probing | 458 |
-| Used a planted canary credential | 594 |
-| Seen on more than one sensor | 427 |
+| Used a planted canary credential | 596 |
+| Seen on more than one sensor | 428 |
 | Stage-2 hosts named in payloads | 95 |
 
 ### By category
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 14800 |
-| `ssh-bruteforce` | 2636 |
-| `ssh-exploit` | 1539 |
+| `canary-aws-key` | 14804 |
+| `ssh-bruteforce` | 2638 |
+| `ssh-exploit` | 1538 |
 | `mcp-abuse` | 494 |
 | `llamacpp-abuse` | 444 |
 | `litellm-key-replay` | 434 |
 | `docker-abuse` | 391 |
-| `redis-exploit` | 342 |
+| `redis-exploit` | 343 |
 | `ollama-abuse` | 258 |
 | `php-nemesiis` | 110 |
 | `jupyter-abuse` | 92 |
-| `iis-nemesiis` | 77 |
+| `iis-nemesiis` | 78 |
 
 ### By protocol
 
 | protocol | events |
 |---|---|
-| `ssh` | 4274 |
-| `mcp` | 966 |
-| `llamacpp` | 868 |
+| `ssh` | 4276 |
+| `mcp` | 967 |
+| `llamacpp` | 869 |
 | `litellm` | 676 |
-| `docker` | 564 |
-| `vllm` | 545 |
-| `ollama` | 485 |
-| `redis` | 360 |
-| `jupyter` | 326 |
-| `php` | 267 |
-| `hfhub` | 219 |
-| `iis` | 159 |
-| `ray` | 147 |
+| `docker` | 565 |
+| `vllm` | 546 |
+| `ollama` | 486 |
+| `redis` | 361 |
+| `jupyter` | 327 |
+| `php` | 268 |
+| `hfhub` | 220 |
+| `iis` | 160 |
+| `ray` | 148 |
 
 ### Top usernames tried
 
 | username | tries |
 |---|---|
-| `root` | 2413 |
+| `root` | 2414 |
 | `admin` | 1144 |
 | `345gs5662d34` | 1110 |
 | `ubuntu` | 473 |
@@ -71,11 +71,11 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | password | tries |
 |---|---|
 | `123456` | 1227 |
-| `345gs5662d34` | 1099 |
-| `3245gs5662d34` | 1092 |
+| `345gs5662d34` | 1098 |
+| `3245gs5662d34` | 1091 |
 | `123` | 727 |
 | `1234` | 674 |
-| `admin` | 545 |
+| `admin` | 546 |
 | `12345678` | 512 |
 | `12345` | 433 |
 | `admin123` | 334 |
