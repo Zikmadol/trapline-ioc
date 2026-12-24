@@ -2,55 +2,55 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7872 attackers** · **1,957,733 hostile actions** · covering 103 day(s) through 2026-12-24
+**7881 attackers** · **1,958,440 hostile actions** · covering 103 day(s) through 2026-12-24
 
 | signal | count |
 |---|---|
 | GPU / AI-hardware probing | 464 |
 | Used a planted canary credential | 611 |
-| Seen on more than one sensor | 431 |
+| Seen on more than one sensor | 433 |
 | Stage-2 hosts named in payloads | 95 |
 
 ### By category
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 14824 |
-| `ssh-bruteforce` | 2658 |
+| `canary-aws-key` | 14825 |
+| `ssh-bruteforce` | 2661 |
 | `ssh-exploit` | 1535 |
 | `mcp-abuse` | 495 |
 | `llamacpp-abuse` | 444 |
 | `litellm-key-replay` | 436 |
 | `docker-abuse` | 397 |
-| `redis-exploit` | 347 |
-| `ollama-abuse` | 258 |
-| `php-nemesiis` | 112 |
+| `redis-exploit` | 349 |
+| `ollama-abuse` | 259 |
+| `php-nemesiis` | 114 |
 | `jupyter-abuse` | 92 |
-| `iis-nemesiis` | 78 |
+| `iis-nemesiis` | 79 |
 
 ### By protocol
 
 | protocol | events |
 |---|---|
-| `ssh` | 4294 |
+| `ssh` | 4298 |
 | `mcp` | 968 |
 | `llamacpp` | 870 |
-| `litellm` | 679 |
+| `litellm` | 680 |
 | `docker` | 571 |
-| `vllm` | 549 |
-| `ollama` | 488 |
-| `redis` | 365 |
-| `jupyter` | 330 |
-| `php` | 271 |
+| `vllm` | 550 |
+| `ollama` | 489 |
+| `redis` | 367 |
+| `jupyter` | 331 |
+| `php` | 273 |
 | `hfhub` | 221 |
-| `iis` | 161 |
+| `iis` | 163 |
 | `ray` | 148 |
 
 ### Top usernames tried
 
 | username | tries |
 |---|---|
-| `root` | 2431 |
+| `root` | 2434 |
 | `admin` | 1144 |
 | `345gs5662d34` | 1110 |
 | `ubuntu` | 473 |
@@ -103,7 +103,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `w` | 1227 |
 | `top` | 1226 |
 | `canary_env` | 938 |
-| `chat` | 432 |
+| `chat` | 433 |
 | `container_create` | 357 |
 
 
