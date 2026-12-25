@@ -1,9 +1,9 @@
 {
   "feed": "trapline-ioc",
-  "generated": "2026-12-25T19:21:29+00:00",
-  "count": 9322,
+  "generated": "2026-12-25T20:21:14+00:00",
+  "count": 9323,
   "days": {
-    "2026-12-25": 208,
+    "2026-12-25": 211,
     "2026-12-24": 294,
     "2026-12-23": 228,
     "2026-12-22": 228,
@@ -692,6 +692,25 @@
       "evidence": []
     },
     {
+      "ip": "37.120.161.64",
+      "category": "litellm-key-replay",
+      "categories": [
+        "litellm-key-replay"
+      ],
+      "confidence": 95,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-25",
+      "tags": [
+        "abuse",
+        "docker",
+        "honeypot",
+        "key-replay",
+        "litellm",
+        "multi-sensor"
+      ],
+      "evidence": []
+    },
+    {
       "ip": "35.210.45.240",
       "category": "ssh-bruteforce",
       "categories": [
@@ -803,6 +822,29 @@
         "vllm"
       ],
       "evidence": []
+    },
+    {
+      "ip": "192.42.116.67",
+      "category": "docker-abuse",
+      "categories": [
+        "docker-abuse"
+      ],
+      "confidence": 95,
+      "first_seen": "2026-10-28",
+      "last_seen": "2026-12-25",
+      "tags": [
+        "abuse",
+        "docker",
+        "gpu-probing",
+        "honeypot",
+        "mcp",
+        "multi-sensor",
+        "ollama",
+        "ray"
+      ],
+      "evidence": [
+        "gpu-probing:gpu-recon-command"
+      ]
     },
     {
       "ip": "192.42.116.57",
@@ -1626,6 +1668,26 @@
         "ssh"
       ],
       "evidence": []
+    },
+    {
+      "ip": "77.239.124.234",
+      "category": "ssh-exploit",
+      "categories": [
+        "ssh-exploit"
+      ],
+      "confidence": 90,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "tags": [
+        "bruteforce",
+        "exploit",
+        "gpu-probing",
+        "honeypot",
+        "ssh"
+      ],
+      "evidence": [
+        "gpu-probing:gpu-recon-command"
+      ]
     },
     {
       "ip": "77.239.124.209",
@@ -6677,22 +6739,6 @@
       ],
       "confidence": 90,
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "tags": [
-        "honeypot",
-        "key-replay",
-        "litellm"
-      ],
-      "evidence": []
-    },
-    {
-      "ip": "37.120.161.64",
-      "category": "litellm-key-replay",
-      "categories": [
-        "litellm-key-replay"
-      ],
-      "confidence": 90,
-      "first_seen": "2026-12-23",
       "last_seen": "2026-12-24",
       "tags": [
         "honeypot",
@@ -13327,29 +13373,6 @@
         "ray"
       ],
       "evidence": []
-    },
-    {
-      "ip": "192.42.116.67",
-      "category": "docker-abuse",
-      "categories": [
-        "docker-abuse"
-      ],
-      "confidence": 95,
-      "first_seen": "2026-10-28",
-      "last_seen": "2026-12-22",
-      "tags": [
-        "abuse",
-        "docker",
-        "gpu-probing",
-        "honeypot",
-        "mcp",
-        "multi-sensor",
-        "ollama",
-        "ray"
-      ],
-      "evidence": [
-        "gpu-probing:gpu-recon-command"
-      ]
     },
     {
       "ip": "192.42.116.66",
