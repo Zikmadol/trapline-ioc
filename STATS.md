@@ -2,11 +2,11 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**7933 attackers** · **1,966,518 hostile actions** · covering 104 day(s) through 2026-12-25
+**7937 attackers** · **1,966,811 hostile actions** · covering 104 day(s) through 2026-12-25
 
 | signal | count |
 |---|---|
-| GPU / AI-hardware probing | 472 |
+| GPU / AI-hardware probing | 473 |
 | Used a planted canary credential | 615 |
 | Seen on more than one sensor | 441 |
 | Stage-2 hosts named in payloads | 99 |
@@ -16,15 +16,15 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | category | IPs |
 |---|---|
 | `canary-aws-key` | 14829 |
-| `ssh-bruteforce` | 2675 |
+| `ssh-bruteforce` | 2676 |
 | `ssh-exploit` | 1532 |
 | `mcp-abuse` | 495 |
-| `llamacpp-abuse` | 446 |
+| `llamacpp-abuse` | 447 |
 | `litellm-key-replay` | 438 |
-| `docker-abuse` | 407 |
+| `docker-abuse` | 408 |
 | `redis-exploit` | 362 |
 | `ollama-abuse` | 261 |
-| `php-nemesiis` | 118 |
+| `php-nemesiis` | 119 |
 | `jupyter-abuse` | 92 |
 | `iis-nemesiis` | 80 |
 
@@ -32,25 +32,25 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 4311 |
+| `ssh` | 4312 |
 | `mcp` | 969 |
-| `llamacpp` | 876 |
+| `llamacpp` | 877 |
 | `litellm` | 685 |
 | `docker` | 583 |
 | `vllm` | 557 |
 | `ollama` | 495 |
 | `redis` | 382 |
 | `jupyter` | 336 |
-| `php` | 279 |
+| `php` | 280 |
 | `hfhub` | 224 |
 | `iis` | 166 |
-| `ray` | 148 |
+| `ray` | 149 |
 
 ### Top usernames tried
 
 | username | tries |
 |---|---|
-| `root` | 2445 |
+| `root` | 2446 |
 | `admin` | 1146 |
 | `345gs5662d34` | 1110 |
 | `ubuntu` | 473 |
@@ -103,7 +103,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `w` | 1227 |
 | `top` | 1226 |
 | `canary_env` | 941 |
-| `chat` | 436 |
+| `chat` | 438 |
 | `container_create` | 367 |
 
 
