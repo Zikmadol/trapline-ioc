@@ -1,9 +1,9 @@
 {
   "feed": "trapline-ioc",
-  "generated": "2026-12-26T12:21:26+00:00",
-  "count": 9407,
+  "generated": "2026-12-26T13:21:39+00:00",
+  "count": 9411,
   "days": {
-    "2026-12-26": 150,
+    "2026-12-26": 157,
     "2026-12-25": 249,
     "2026-12-24": 294,
     "2026-12-23": 228,
@@ -228,6 +228,25 @@
     },
     {
       "ip": "154.16.137.209",
+      "category": "canary-aws-key",
+      "categories": [
+        "canary-aws-key"
+      ],
+      "confidence": 98,
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "tags": [
+        "canary",
+        "cloud-abuse",
+        "credential-abuse",
+        "honeypot"
+      ],
+      "evidence": [
+        "canary:planted-key-used"
+      ]
+    },
+    {
+      "ip": "135.136.55.54",
       "category": "canary-aws-key",
       "categories": [
         "canary-aws-key"
@@ -931,6 +950,27 @@
       "evidence": []
     },
     {
+      "ip": "179.167.57.199",
+      "category": "docker-abuse",
+      "categories": [
+        "docker-abuse"
+      ],
+      "confidence": 95,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-26",
+      "tags": [
+        "abuse",
+        "docker",
+        "gpu-probing",
+        "honeypot",
+        "multi-sensor",
+        "ray"
+      ],
+      "evidence": [
+        "gpu-probing:gpu-recon-command"
+      ]
+    },
+    {
       "ip": "176.32.193.16",
       "category": "redis-exploit",
       "categories": [
@@ -965,6 +1005,32 @@
       "first_seen": "2026-09-19",
       "last_seen": "2026-12-26",
       "tags": [
+        "exploit",
+        "hfhub",
+        "honeypot",
+        "iis",
+        "jupyter",
+        "litellm",
+        "llamacpp",
+        "mcp",
+        "multi-sensor",
+        "php",
+        "redis",
+        "vllm"
+      ],
+      "evidence": []
+    },
+    {
+      "ip": "172.104.11.34",
+      "category": "redis-exploit",
+      "categories": [
+        "redis-exploit"
+      ],
+      "confidence": 95,
+      "first_seen": "2026-10-01",
+      "last_seen": "2026-12-26",
+      "tags": [
+        "docker",
         "exploit",
         "hfhub",
         "honeypot",
@@ -2034,6 +2100,24 @@
       "evidence": []
     },
     {
+      "ip": "212.67.220.142",
+      "category": "php-nemesiis",
+      "categories": [
+        "php-nemesiis"
+      ],
+      "confidence": 90,
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "tags": [
+        "honeypot",
+        "nemesiis",
+        "php"
+      ],
+      "evidence": [
+        "nemesiis:injection-request"
+      ]
+    },
+    {
       "ip": "212.132.77.152",
       "category": "llamacpp-abuse",
       "categories": [
@@ -2065,6 +2149,23 @@
       ],
       "confidence": 90,
       "first_seen": "2026-09-20",
+      "last_seen": "2026-12-26",
+      "tags": [
+        "bruteforce",
+        "exploit",
+        "honeypot",
+        "ssh"
+      ],
+      "evidence": []
+    },
+    {
+      "ip": "200.195.169.237",
+      "category": "ssh-bruteforce",
+      "categories": [
+        "ssh-bruteforce"
+      ],
+      "confidence": 90,
+      "first_seen": "2026-12-26",
       "last_seen": "2026-12-26",
       "tags": [
         "bruteforce",
@@ -2760,6 +2861,24 @@
       "evidence": []
     },
     {
+      "ip": "154.40.137.66",
+      "category": "litellm-key-replay",
+      "categories": [
+        "litellm-key-replay"
+      ],
+      "confidence": 90,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-26",
+      "tags": [
+        "abuse",
+        "bruteforce",
+        "honeypot",
+        "key-replay",
+        "litellm"
+      ],
+      "evidence": []
+    },
+    {
       "ip": "152.53.127.209",
       "category": "ollama-abuse",
       "categories": [
@@ -3208,6 +3327,24 @@
       "evidence": []
     },
     {
+      "ip": "117.72.223.125",
+      "category": "ssh-bruteforce",
+      "categories": [
+        "ssh-bruteforce",
+        "ssh-exploit"
+      ],
+      "confidence": 90,
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-26",
+      "tags": [
+        "bruteforce",
+        "exploit",
+        "honeypot",
+        "ssh"
+      ],
+      "evidence": []
+    },
+    {
       "ip": "117.50.46.117",
       "category": "ssh-bruteforce",
       "categories": [
@@ -3473,6 +3610,24 @@
       "evidence": [
         "nemesiis:injection-request",
         "nemesiis:exploit-payload"
+      ]
+    },
+    {
+      "ip": "103.127.30.251",
+      "category": "php-nemesiis",
+      "categories": [
+        "php-nemesiis"
+      ],
+      "confidence": 90,
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "tags": [
+        "honeypot",
+        "nemesiis",
+        "php"
+      ],
+      "evidence": [
+        "nemesiis:injection-request"
       ]
     },
     {
@@ -6354,25 +6509,6 @@
       ]
     },
     {
-      "ip": "179.167.57.199",
-      "category": "docker-abuse",
-      "categories": [
-        "docker-abuse"
-      ],
-      "confidence": 90,
-      "first_seen": "2026-12-22",
-      "last_seen": "2026-12-25",
-      "tags": [
-        "abuse",
-        "docker",
-        "gpu-probing",
-        "honeypot"
-      ],
-      "evidence": [
-        "gpu-probing:gpu-recon-command"
-      ]
-    },
-    {
       "ip": "178.105.191.27",
       "category": "ssh-bruteforce",
       "categories": [
@@ -6682,24 +6818,6 @@
       "evidence": [
         "prompt-abuse:prompt-sent"
       ]
-    },
-    {
-      "ip": "154.40.137.66",
-      "category": "litellm-key-replay",
-      "categories": [
-        "litellm-key-replay"
-      ],
-      "confidence": 90,
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
-      "tags": [
-        "abuse",
-        "bruteforce",
-        "honeypot",
-        "key-replay",
-        "litellm"
-      ],
-      "evidence": []
     },
     {
       "ip": "154.124.47.40",
@@ -15099,24 +15217,6 @@
       ],
       "confidence": 90,
       "first_seen": "2026-09-30",
-      "last_seen": "2026-12-23",
-      "tags": [
-        "bruteforce",
-        "exploit",
-        "honeypot",
-        "ssh"
-      ],
-      "evidence": []
-    },
-    {
-      "ip": "117.72.223.125",
-      "category": "ssh-bruteforce",
-      "categories": [
-        "ssh-bruteforce",
-        "ssh-exploit"
-      ],
-      "confidence": 90,
-      "first_seen": "2026-12-23",
       "last_seen": "2026-12-23",
       "tags": [
         "bruteforce",
@@ -62763,30 +62863,6 @@
         "php",
         "redis",
         "ssh",
-        "vllm"
-      ],
-      "evidence": []
-    },
-    {
-      "ip": "172.104.11.34",
-      "category": "redis-exploit",
-      "categories": [
-        "redis-exploit"
-      ],
-      "confidence": 95,
-      "first_seen": "2026-10-01",
-      "last_seen": "2026-11-28",
-      "tags": [
-        "docker",
-        "exploit",
-        "hfhub",
-        "honeypot",
-        "jupyter",
-        "litellm",
-        "llamacpp",
-        "multi-sensor",
-        "php",
-        "redis",
         "vllm"
       ],
       "evidence": []

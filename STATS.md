@@ -2,29 +2,29 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**8086 attackers** · **1,981,619 hostile actions** · covering 105 day(s) through 2026-12-26
+**8091 attackers** · **1,982,022 hostile actions** · covering 105 day(s) through 2026-12-26
 
 | signal | count |
 |---|---|
 | GPU / AI-hardware probing | 489 |
-| Used a planted canary credential | 629 |
-| Seen on more than one sensor | 453 |
+| Used a planted canary credential | 630 |
+| Seen on more than one sensor | 455 |
 | Stage-2 hosts named in payloads | 99 |
 
 ### By category
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 14856 |
-| `ssh-bruteforce` | 2722 |
+| `canary-aws-key` | 14858 |
+| `ssh-bruteforce` | 2723 |
 | `ssh-exploit` | 1534 |
 | `mcp-abuse` | 498 |
 | `llamacpp-abuse` | 451 |
 | `litellm-key-replay` | 435 |
 | `docker-abuse` | 427 |
-| `redis-exploit` | 389 |
+| `redis-exploit` | 390 |
 | `ollama-abuse` | 268 |
-| `php-nemesiis` | 129 |
+| `php-nemesiis` | 131 |
 | `jupyter-abuse` | 100 |
 | `iis-nemesiis` | 86 |
 
@@ -32,19 +32,19 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 4364 |
-| `mcp` | 990 |
-| `llamacpp` | 904 |
-| `litellm` | 693 |
-| `docker` | 602 |
-| `vllm` | 578 |
+| `ssh` | 4365 |
+| `mcp` | 991 |
+| `llamacpp` | 905 |
+| `litellm` | 694 |
+| `docker` | 603 |
+| `vllm` | 579 |
 | `ollama` | 509 |
-| `redis` | 409 |
-| `jupyter` | 353 |
-| `php` | 296 |
-| `hfhub` | 233 |
-| `iis` | 192 |
-| `ray` | 153 |
+| `redis` | 410 |
+| `jupyter` | 354 |
+| `php` | 299 |
+| `hfhub` | 234 |
+| `iis` | 193 |
+| `ray` | 154 |
 
 ### Top usernames tried
 
@@ -90,7 +90,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | command | times |
 |---|---|
-| `uname` | 1742 |
+| `uname` | 1743 |
 | `cat` | 1476 |
 | `echo` | 1473 |
 | `cd` | 1449 |
