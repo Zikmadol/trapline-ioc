@@ -2,11 +2,11 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**8208 attackers** · **1,989,968 hostile actions** · covering 106 day(s) through 2026-12-27
+**8213 attackers** · **1,990,264 hostile actions** · covering 106 day(s) through 2026-12-27
 
 | signal | count |
 |---|---|
-| GPU / AI-hardware probing | 502 |
+| GPU / AI-hardware probing | 503 |
 | Used a planted canary credential | 632 |
 | Seen on more than one sensor | 466 |
 | Stage-2 hosts named in payloads | 99 |
@@ -16,15 +16,15 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | category | IPs |
 |---|---|
 | `canary-aws-key` | 14873 |
-| `ssh-bruteforce` | 2749 |
-| `ssh-exploit` | 1536 |
+| `ssh-bruteforce` | 2750 |
+| `ssh-exploit` | 1537 |
 | `mcp-abuse` | 503 |
 | `llamacpp-abuse` | 455 |
 | `litellm-key-replay` | 438 |
 | `docker-abuse` | 438 |
 | `redis-exploit` | 407 |
 | `ollama-abuse` | 279 |
-| `php-nemesiis` | 148 |
+| `php-nemesiis` | 149 |
 | `jupyter-abuse` | 107 |
 | `iis-nemesiis` | 91 |
 
@@ -32,19 +32,19 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 4396 |
+| `ssh` | 4398 |
 | `mcp` | 1009 |
 | `llamacpp` | 928 |
-| `litellm` | 711 |
+| `litellm` | 712 |
 | `docker` | 615 |
 | `vllm` | 591 |
 | `ollama` | 523 |
 | `redis` | 427 |
 | `jupyter` | 371 |
-| `php` | 320 |
+| `php` | 321 |
 | `hfhub` | 240 |
 | `iis` | 214 |
-| `ray` | 156 |
+| `ray` | 157 |
 
 ### Top usernames tried
 
@@ -70,11 +70,11 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | password | tries |
 |---|---|
-| `123456` | 1296 |
+| `123456` | 1298 |
 | `345gs5662d34` | 1099 |
 | `3245gs5662d34` | 1092 |
 | `123` | 773 |
-| `1234` | 686 |
+| `1234` | 687 |
 | `admin` | 558 |
 | `12345678` | 526 |
 | `12345` | 443 |
@@ -90,9 +90,9 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | command | times |
 |---|---|
-| `uname` | 1749 |
-| `cat` | 1481 |
-| `echo` | 1478 |
+| `uname` | 1750 |
+| `cat` | 1482 |
+| `echo` | 1479 |
 | `cd` | 1449 |
 | `crontab` | 1373 |
 | `lscpu` | 1366 |
@@ -102,7 +102,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `df` | 1231 |
 | `top` | 1229 |
 | `w` | 1228 |
-| `canary_env` | 975 |
+| `canary_env` | 976 |
 | `chat` | 461 |
 | `container_create` | 399 |
 
