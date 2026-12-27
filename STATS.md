@@ -2,7 +2,7 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**8203 attackers** · **1,989,542 hostile actions** · covering 106 day(s) through 2026-12-27
+**8204 attackers** · **1,989,639 hostile actions** · covering 106 day(s) through 2026-12-27
 
 | signal | count |
 |---|---|
@@ -23,9 +23,9 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `litellm-key-replay` | 439 |
 | `docker-abuse` | 438 |
 | `redis-exploit` | 407 |
-| `ollama-abuse` | 279 |
+| `ollama-abuse` | 278 |
 | `php-nemesiis` | 147 |
-| `jupyter-abuse` | 106 |
+| `jupyter-abuse` | 107 |
 | `iis-nemesiis` | 90 |
 
 ### By protocol
@@ -33,17 +33,17 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | protocol | events |
 |---|---|
 | `ssh` | 4394 |
-| `mcp` | 1008 |
-| `llamacpp` | 927 |
+| `mcp` | 1009 |
+| `llamacpp` | 928 |
 | `litellm` | 711 |
 | `docker` | 615 |
-| `vllm` | 590 |
+| `vllm` | 591 |
 | `ollama` | 522 |
 | `redis` | 427 |
-| `jupyter` | 370 |
+| `jupyter` | 371 |
 | `php` | 319 |
 | `hfhub` | 240 |
-| `iis` | 211 |
+| `iis` | 212 |
 | `ray` | 156 |
 
 ### Top usernames tried
@@ -53,7 +53,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `root` | 2447 |
 | `admin` | 1165 |
 | `345gs5662d34` | 1112 |
-| `ubuntu` | 470 |
+| `ubuntu` | 471 |
 | `guest` | 313 |
 | `ftpuser` | 311 |
 | `user` | 237 |
@@ -70,7 +70,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | password | tries |
 |---|---|
-| `123456` | 1294 |
+| `123456` | 1295 |
 | `345gs5662d34` | 1099 |
 | `3245gs5662d34` | 1092 |
 | `123` | 773 |
@@ -102,7 +102,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `df` | 1231 |
 | `top` | 1229 |
 | `w` | 1228 |
-| `canary_env` | 974 |
+| `canary_env` | 975 |
 | `chat` | 461 |
 | `container_create` | 399 |
 
