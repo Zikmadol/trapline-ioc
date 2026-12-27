@@ -2,13 +2,13 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**8134 attackers** · **1,985,590 hostile actions** · covering 106 day(s) through 2026-12-27
+**8137 attackers** · **1,985,876 hostile actions** · covering 106 day(s) through 2026-12-27
 
 | signal | count |
 |---|---|
 | GPU / AI-hardware probing | 499 |
 | Used a planted canary credential | 630 |
-| Seen on more than one sensor | 459 |
+| Seen on more than one sensor | 460 |
 | Stage-2 hosts named in payloads | 99 |
 
 ### By category
@@ -16,15 +16,15 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | category | IPs |
 |---|---|
 | `canary-aws-key` | 14863 |
-| `ssh-bruteforce` | 2734 |
+| `ssh-bruteforce` | 2735 |
 | `ssh-exploit` | 1532 |
 | `mcp-abuse` | 500 |
 | `llamacpp-abuse` | 451 |
 | `litellm-key-replay` | 436 |
 | `docker-abuse` | 435 |
-| `redis-exploit` | 397 |
+| `redis-exploit` | 398 |
 | `ollama-abuse` | 272 |
-| `php-nemesiis` | 139 |
+| `php-nemesiis` | 140 |
 | `jupyter-abuse` | 102 |
 | `iis-nemesiis` | 87 |
 
@@ -32,16 +32,16 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 4376 |
+| `ssh` | 4377 |
 | `mcp` | 1001 |
 | `llamacpp` | 913 |
 | `litellm` | 697 |
-| `docker` | 609 |
+| `docker` | 610 |
 | `vllm` | 585 |
 | `ollama` | 516 |
-| `redis` | 417 |
+| `redis` | 418 |
 | `jupyter` | 362 |
-| `php` | 308 |
+| `php` | 309 |
 | `hfhub` | 235 |
 | `iis` | 201 |
 | `ray` | 154 |
@@ -51,40 +51,40 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | username | tries |
 |---|---|
 | `root` | 2450 |
-| `admin` | 1159 |
+| `admin` | 1160 |
 | `345gs5662d34` | 1112 |
 | `ubuntu` | 471 |
-| `guest` | 312 |
-| `ftpuser` | 308 |
+| `guest` | 313 |
+| `ftpuser` | 310 |
 | `user` | 234 |
-| `ftp` | 219 |
-| `config` | 203 |
-| `george` | 184 |
-| `bin` | 182 |
+| `ftp` | 220 |
+| `config` | 204 |
+| `george` | 185 |
+| `bin` | 183 |
+| `1234` | 181 |
+| `anton` | 181 |
 | `test` | 180 |
-| `1234` | 180 |
-| `anton` | 180 |
-| `guest1` | 179 |
+| `guest1` | 180 |
 
 ### Top passwords tried
 
 | password | tries |
 |---|---|
-| `123456` | 1279 |
+| `123456` | 1280 |
 | `345gs5662d34` | 1099 |
 | `3245gs5662d34` | 1092 |
-| `123` | 765 |
-| `1234` | 679 |
-| `admin` | 555 |
-| `12345678` | 522 |
-| `12345` | 438 |
-| `admin123` | 339 |
+| `123` | 766 |
+| `1234` | 681 |
+| `admin` | 556 |
+| `12345678` | 523 |
+| `12345` | 439 |
+| `admin123` | 340 |
 | `1` | 332 |
-| `P@ssw0rd` | 323 |
-| `1111` | 223 |
-| `admin@123` | 207 |
-| `abc123` | 203 |
-| `abcd1234` | 202 |
+| `P@ssw0rd` | 324 |
+| `1111` | 224 |
+| `admin@123` | 208 |
+| `abc123` | 204 |
+| `abcd1234` | 203 |
 
 ### Top commands run
 
