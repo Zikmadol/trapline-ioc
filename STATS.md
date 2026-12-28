@@ -2,7 +2,7 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**8416 attackers** · **2,014,503 hostile actions** · covering 107 day(s) through 2026-12-28
+**8420 attackers** · **2,014,744 hostile actions** · covering 107 day(s) through 2026-12-28
 
 | signal | count |
 |---|---|
@@ -16,7 +16,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | category | IPs |
 |---|---|
 | `canary-aws-key` | 14892 |
-| `ssh-bruteforce` | 2832 |
+| `ssh-bruteforce` | 2834 |
 | `ssh-exploit` | 1537 |
 | `mcp-abuse` | 507 |
 | `llamacpp-abuse` | 465 |
@@ -24,7 +24,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `litellm-key-replay` | 446 |
 | `redis-exploit` | 439 |
 | `ollama-abuse` | 287 |
-| `php-nemesiis` | 161 |
+| `php-nemesiis` | 162 |
 | `jupyter-abuse` | 106 |
 | `iis-nemesiis` | 101 |
 
@@ -32,7 +32,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 4483 |
+| `ssh` | 4485 |
 | `mcp` | 1021 |
 | `llamacpp` | 949 |
 | `litellm` | 728 |
@@ -41,20 +41,20 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `ollama` | 537 |
 | `redis` | 461 |
 | `jupyter` | 378 |
-| `php` | 343 |
+| `php` | 344 |
 | `hfhub` | 250 |
 | `iis` | 232 |
-| `ray` | 162 |
+| `ray` | 163 |
 
 ### Top usernames tried
 
 | username | tries |
 |---|---|
-| `root` | 2491 |
-| `admin` | 1212 |
+| `root` | 2490 |
+| `admin` | 1213 |
 | `345gs5662d34` | 1112 |
 | `ubuntu` | 486 |
-| `ftpuser` | 325 |
+| `ftpuser` | 326 |
 | `guest` | 319 |
 | `user` | 241 |
 | `ftp` | 224 |
@@ -70,7 +70,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | password | tries |
 |---|---|
-| `123456` | 1349 |
+| `123456` | 1350 |
 | `345gs5662d34` | 1099 |
 | `3245gs5662d34` | 1092 |
 | `123` | 804 |
