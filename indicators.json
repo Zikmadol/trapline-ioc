@@ -1,9 +1,9 @@
 {
   "feed": "trapline-ioc",
-  "generated": "2026-12-29T01:21:54+00:00",
-  "count": 9742,
+  "generated": "2026-12-29T02:21:48+00:00",
+  "count": 9745,
   "days": {
-    "2026-12-29": 31,
+    "2026-12-29": 42,
     "2026-12-28": 255,
     "2026-12-27": 290,
     "2026-12-26": 235,
@@ -116,6 +116,33 @@
   "description": "Attacker IPs confirmed by first-party honeypot and canary observation. Each IP took a hostile action against our decoys. Research scanners are excluded from this curated view.",
   "indicators": [
     {
+      "ip": "176.79.190.100",
+      "category": "canary-aws-key",
+      "categories": [
+        "canary-aws-key",
+        "jupyter-abuse",
+        "mcp-abuse"
+      ],
+      "confidence": 98,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-29",
+      "tags": [
+        "abuse",
+        "canary",
+        "cloud-abuse",
+        "credential-abuse",
+        "honeypot",
+        "iis",
+        "jupyter",
+        "llamacpp",
+        "mcp",
+        "vllm"
+      ],
+      "evidence": [
+        "canary:planted-key-used"
+      ]
+    },
+    {
       "ip": "152.53.108.232",
       "category": "llamacpp-abuse",
       "categories": [
@@ -172,6 +199,113 @@
       ]
     },
     {
+      "ip": "71.6.146.186",
+      "category": "redis-exploit",
+      "categories": [
+        "redis-exploit"
+      ],
+      "confidence": 95,
+      "first_seen": "2026-09-20",
+      "last_seen": "2026-12-29",
+      "tags": [
+        "docker",
+        "exploit",
+        "honeypot",
+        "jupyter",
+        "litellm",
+        "llamacpp",
+        "mcp",
+        "multi-sensor",
+        "ollama",
+        "php",
+        "redis",
+        "ssh",
+        "vllm"
+      ],
+      "evidence": []
+    },
+    {
+      "ip": "66.228.62.150",
+      "category": "redis-exploit",
+      "categories": [
+        "redis-exploit"
+      ],
+      "confidence": 95,
+      "first_seen": "2026-09-21",
+      "last_seen": "2026-12-29",
+      "tags": [
+        "docker",
+        "exploit",
+        "hfhub",
+        "honeypot",
+        "iis",
+        "jupyter",
+        "litellm",
+        "llamacpp",
+        "mcp",
+        "multi-sensor",
+        "ollama",
+        "php",
+        "ray",
+        "redis",
+        "ssh",
+        "vllm"
+      ],
+      "evidence": []
+    },
+    {
+      "ip": "46.151.178.14",
+      "category": "redis-exploit",
+      "categories": [
+        "redis-exploit"
+      ],
+      "confidence": 95,
+      "first_seen": "2026-10-20",
+      "last_seen": "2026-12-29",
+      "tags": [
+        "exploit",
+        "honeypot",
+        "iis",
+        "jupyter",
+        "litellm",
+        "llamacpp",
+        "mcp",
+        "multi-sensor",
+        "ollama",
+        "php",
+        "redis",
+        "ssh",
+        "vllm"
+      ],
+      "evidence": []
+    },
+    {
+      "ip": "206.187.193.83",
+      "category": "docker-abuse",
+      "categories": [
+        "docker-abuse",
+        "llamacpp-abuse"
+      ],
+      "confidence": 95,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-29",
+      "tags": [
+        "abuse",
+        "docker",
+        "gpu-probing",
+        "honeypot",
+        "iis",
+        "key-replay",
+        "llamacpp",
+        "multi-sensor",
+        "prompt-abuse"
+      ],
+      "evidence": [
+        "prompt-abuse:prompt-sent",
+        "gpu-probing:gpu-recon-command"
+      ]
+    },
+    {
       "ip": "192.42.116.65",
       "category": "docker-abuse",
       "categories": [
@@ -218,6 +352,58 @@
         "php",
         "redis",
         "vllm"
+      ],
+      "evidence": []
+    },
+    {
+      "ip": "94.249.205.37",
+      "category": "ollama-abuse",
+      "categories": [
+        "ollama-abuse"
+      ],
+      "confidence": 90,
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "tags": [
+        "abuse",
+        "honeypot",
+        "ollama",
+        "prompt-abuse"
+      ],
+      "evidence": [
+        "prompt-abuse:prompt-sent"
+      ]
+    },
+    {
+      "ip": "92.118.39.63",
+      "category": "ssh-exploit",
+      "categories": [
+        "ssh-exploit"
+      ],
+      "confidence": 90,
+      "first_seen": "2026-11-13",
+      "last_seen": "2026-12-29",
+      "tags": [
+        "bruteforce",
+        "exploit",
+        "honeypot",
+        "ssh"
+      ],
+      "evidence": []
+    },
+    {
+      "ip": "84.54.23.57",
+      "category": "mcp-abuse",
+      "categories": [
+        "mcp-abuse"
+      ],
+      "confidence": 90,
+      "first_seen": "2026-11-20",
+      "last_seen": "2026-12-29",
+      "tags": [
+        "abuse",
+        "honeypot",
+        "mcp"
       ],
       "evidence": []
     },
@@ -302,8 +488,9 @@
     },
     {
       "ip": "45.9.148.152",
-      "category": "ray-abuse",
+      "category": "jupyter-abuse",
       "categories": [
+        "jupyter-abuse",
         "ray-abuse"
       ],
       "confidence": 90,
@@ -311,8 +498,12 @@
       "last_seen": "2026-12-29",
       "tags": [
         "abuse",
+        "hfhub",
         "honeypot",
         "jupyter",
+        "llamacpp",
+        "mcp",
+        "ollama",
         "ray"
       ],
       "evidence": []
@@ -474,6 +665,24 @@
       "evidence": []
     },
     {
+      "ip": "185.8.172.248",
+      "category": "php-nemesiis",
+      "categories": [
+        "php-nemesiis"
+      ],
+      "confidence": 90,
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "tags": [
+        "honeypot",
+        "nemesiis",
+        "php"
+      ],
+      "evidence": [
+        "nemesiis:injection-request"
+      ]
+    },
+    {
       "ip": "185.246.128.133",
       "category": "ssh-bruteforce",
       "categories": [
@@ -501,8 +710,10 @@
       "tags": [
         "abuse",
         "honeypot",
+        "mcp",
         "ollama",
-        "prompt-abuse"
+        "prompt-abuse",
+        "vllm"
       ],
       "evidence": [
         "prompt-abuse:prompt-sent"
@@ -523,6 +734,54 @@
         "exploit",
         "honeypot",
         "ssh"
+      ],
+      "evidence": []
+    },
+    {
+      "ip": "172.56.109.198",
+      "category": "ssh-bruteforce",
+      "categories": [
+        "ssh-bruteforce"
+      ],
+      "confidence": 90,
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
+      "tags": [
+        "bruteforce",
+        "honeypot",
+        "ssh"
+      ],
+      "evidence": []
+    },
+    {
+      "ip": "161.97.123.70",
+      "category": "mcp-abuse",
+      "categories": [
+        "mcp-abuse"
+      ],
+      "confidence": 90,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-29",
+      "tags": [
+        "abuse",
+        "honeypot",
+        "mcp"
+      ],
+      "evidence": []
+    },
+    {
+      "ip": "151.245.32.171",
+      "category": "mcp-abuse",
+      "categories": [
+        "mcp-abuse"
+      ],
+      "confidence": 90,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-29",
+      "tags": [
+        "abuse",
+        "honeypot",
+        "mcp"
       ],
       "evidence": []
     },
@@ -664,6 +923,22 @@
       "evidence": []
     },
     {
+      "ip": "116.110.7.147",
+      "category": "ssh-bruteforce",
+      "categories": [
+        "ssh-bruteforce"
+      ],
+      "confidence": 90,
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "tags": [
+        "bruteforce",
+        "honeypot",
+        "ssh"
+      ],
+      "evidence": []
+    },
+    {
       "ip": "114.132.157.121",
       "category": "ollama-abuse",
       "categories": [
@@ -766,7 +1041,26 @@
         "litellm",
         "llamacpp",
         "ollama",
+        "prompt-abuse",
         "vllm"
+      ],
+      "evidence": [
+        "prompt-abuse:prompt-sent"
+      ]
+    },
+    {
+      "ip": "103.214.74.138",
+      "category": "ssh-bruteforce",
+      "categories": [
+        "ssh-bruteforce"
+      ],
+      "confidence": 90,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-29",
+      "tags": [
+        "bruteforce",
+        "honeypot",
+        "ssh"
       ],
       "evidence": []
     },
@@ -1149,35 +1443,6 @@
       "evidence": []
     },
     {
-      "ip": "66.228.62.150",
-      "category": "redis-exploit",
-      "categories": [
-        "redis-exploit"
-      ],
-      "confidence": 95,
-      "first_seen": "2026-09-21",
-      "last_seen": "2026-12-28",
-      "tags": [
-        "docker",
-        "exploit",
-        "hfhub",
-        "honeypot",
-        "iis",
-        "jupyter",
-        "litellm",
-        "llamacpp",
-        "mcp",
-        "multi-sensor",
-        "ollama",
-        "php",
-        "ray",
-        "redis",
-        "ssh",
-        "vllm"
-      ],
-      "evidence": []
-    },
-    {
       "ip": "66.228.40.100",
       "category": "redis-exploit",
       "categories": [
@@ -1341,32 +1606,6 @@
       "evidence": [
         "prompt-abuse:prompt-sent"
       ]
-    },
-    {
-      "ip": "46.151.178.14",
-      "category": "redis-exploit",
-      "categories": [
-        "redis-exploit"
-      ],
-      "confidence": 95,
-      "first_seen": "2026-10-20",
-      "last_seen": "2026-12-28",
-      "tags": [
-        "exploit",
-        "honeypot",
-        "iis",
-        "jupyter",
-        "litellm",
-        "llamacpp",
-        "mcp",
-        "multi-sensor",
-        "ollama",
-        "php",
-        "redis",
-        "ssh",
-        "vllm"
-      ],
-      "evidence": []
     },
     {
       "ip": "45.79.207.110",
@@ -1609,31 +1848,6 @@
         "vllm"
       ],
       "evidence": []
-    },
-    {
-      "ip": "206.187.193.83",
-      "category": "docker-abuse",
-      "categories": [
-        "docker-abuse"
-      ],
-      "confidence": 95,
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-28",
-      "tags": [
-        "abuse",
-        "docker",
-        "gpu-probing",
-        "honeypot",
-        "iis",
-        "key-replay",
-        "llamacpp",
-        "multi-sensor",
-        "prompt-abuse"
-      ],
-      "evidence": [
-        "prompt-abuse:prompt-sent",
-        "gpu-probing:gpu-recon-command"
-      ]
     },
     {
       "ip": "20.65.202.176",
@@ -4656,22 +4870,6 @@
       "evidence": []
     },
     {
-      "ip": "172.56.109.198",
-      "category": "ssh-bruteforce",
-      "categories": [
-        "ssh-bruteforce"
-      ],
-      "confidence": 90,
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "tags": [
-        "bruteforce",
-        "honeypot",
-        "ssh"
-      ],
-      "evidence": []
-    },
-    {
       "ip": "172.200.195.165",
       "category": "ssh-bruteforce",
       "categories": [
@@ -4813,22 +5011,6 @@
       ],
       "confidence": 90,
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-28",
-      "tags": [
-        "abuse",
-        "honeypot",
-        "mcp"
-      ],
-      "evidence": []
-    },
-    {
-      "ip": "161.97.123.70",
-      "category": "mcp-abuse",
-      "categories": [
-        "mcp-abuse"
-      ],
-      "confidence": 90,
-      "first_seen": "2026-12-19",
       "last_seen": "2026-12-28",
       "tags": [
         "abuse",
@@ -5948,22 +6130,6 @@
       ]
     },
     {
-      "ip": "103.214.74.138",
-      "category": "ssh-bruteforce",
-      "categories": [
-        "ssh-bruteforce"
-      ],
-      "confidence": 90,
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-28",
-      "tags": [
-        "bruteforce",
-        "honeypot",
-        "ssh"
-      ],
-      "evidence": []
-    },
-    {
       "ip": "103.204.108.142",
       "category": "litellm-key-replay",
       "categories": [
@@ -6287,32 +6453,6 @@
         "canary:planted-key-replayed",
         "prompt-abuse:prompt-sent"
       ]
-    },
-    {
-      "ip": "71.6.146.186",
-      "category": "redis-exploit",
-      "categories": [
-        "redis-exploit"
-      ],
-      "confidence": 95,
-      "first_seen": "2026-09-20",
-      "last_seen": "2026-12-27",
-      "tags": [
-        "docker",
-        "exploit",
-        "honeypot",
-        "jupyter",
-        "litellm",
-        "llamacpp",
-        "mcp",
-        "multi-sensor",
-        "ollama",
-        "php",
-        "redis",
-        "ssh",
-        "vllm"
-      ],
-      "evidence": []
     },
     {
       "ip": "57.151.107.202",
@@ -8965,27 +9105,6 @@
       "evidence": []
     },
     {
-      "ip": "176.79.190.100",
-      "category": "jupyter-abuse",
-      "categories": [
-        "jupyter-abuse",
-        "mcp-abuse"
-      ],
-      "confidence": 90,
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-27",
-      "tags": [
-        "abuse",
-        "honeypot",
-        "iis",
-        "jupyter",
-        "llamacpp",
-        "mcp",
-        "vllm"
-      ],
-      "evidence": []
-    },
-    {
       "ip": "176.10.101.55",
       "category": "php-nemesiis",
       "categories": [
@@ -9386,22 +9505,6 @@
       "evidence": [
         "prompt-abuse:prompt-sent"
       ]
-    },
-    {
-      "ip": "151.245.32.171",
-      "category": "mcp-abuse",
-      "categories": [
-        "mcp-abuse"
-      ],
-      "confidence": 90,
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-27",
-      "tags": [
-        "abuse",
-        "honeypot",
-        "mcp"
-      ],
-      "evidence": []
     },
     {
       "ip": "151.243.11.41",
@@ -11239,23 +11342,6 @@
       "evidence": [
         "prompt-abuse:prompt-sent"
       ]
-    },
-    {
-      "ip": "92.118.39.63",
-      "category": "ssh-exploit",
-      "categories": [
-        "ssh-exploit"
-      ],
-      "confidence": 90,
-      "first_seen": "2026-11-13",
-      "last_seen": "2026-12-26",
-      "tags": [
-        "bruteforce",
-        "exploit",
-        "honeypot",
-        "ssh"
-      ],
-      "evidence": []
     },
     {
       "ip": "91.222.174.13",
@@ -17941,22 +18027,6 @@
         "exploit",
         "honeypot",
         "ssh"
-      ],
-      "evidence": []
-    },
-    {
-      "ip": "84.54.23.57",
-      "category": "mcp-abuse",
-      "categories": [
-        "mcp-abuse"
-      ],
-      "confidence": 90,
-      "first_seen": "2026-11-20",
-      "last_seen": "2026-12-24",
-      "tags": [
-        "abuse",
-        "honeypot",
-        "mcp"
       ],
       "evidence": []
     },
