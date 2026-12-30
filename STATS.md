@@ -2,25 +2,25 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**8617 attackers** · **2,038,091 hostile actions** · covering 109 day(s) through 2026-12-30
+**8623 attackers** · **2,038,231 hostile actions** · covering 109 day(s) through 2026-12-30
 
 | signal | count |
 |---|---|
 | GPU / AI-hardware probing | 543 |
-| Used a planted canary credential | 669 |
-| Seen on more than one sensor | 502 |
-| Stage-2 hosts named in payloads | 104 |
+| Used a planted canary credential | 674 |
+| Seen on more than one sensor | 503 |
+| Stage-2 hosts named in payloads | 105 |
 
 ### By category
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 14959 |
-| `ssh-bruteforce` | 2909 |
+| `canary-aws-key` | 14965 |
+| `ssh-bruteforce` | 2908 |
 | `ssh-exploit` | 1536 |
 | `mcp-abuse` | 509 |
-| `docker-abuse` | 484 |
-| `redis-exploit` | 479 |
+| `docker-abuse` | 485 |
+| `redis-exploit` | 480 |
 | `llamacpp-abuse` | 470 |
 | `litellm-key-replay` | 451 |
 | `ollama-abuse` | 293 |
@@ -33,15 +33,15 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | protocol | events |
 |---|---|
 | `ssh` | 4565 |
-| `mcp` | 1033 |
+| `mcp` | 1034 |
 | `llamacpp` | 958 |
 | `litellm` | 742 |
 | `docker` | 673 |
 | `vllm` | 614 |
 | `ollama` | 550 |
-| `redis` | 502 |
+| `redis` | 503 |
 | `jupyter` | 390 |
-| `php` | 370 |
+| `php` | 371 |
 | `hfhub` | 256 |
 | `iis` | 247 |
 | `ray` | 166 |
@@ -51,10 +51,10 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | username | tries |
 |---|---|
 | `root` | 2522 |
-| `admin` | 1255 |
+| `admin` | 1256 |
 | `345gs5662d34` | 1112 |
 | `ubuntu` | 493 |
-| `ftpuser` | 333 |
+| `ftpuser` | 334 |
 | `guest` | 324 |
 | `user` | 252 |
 | `ftp` | 228 |
@@ -73,16 +73,16 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `123456` | 1380 |
 | `345gs5662d34` | 1095 |
 | `3245gs5662d34` | 1091 |
-| `123` | 825 |
+| `123` | 826 |
 | `1234` | 742 |
 | `admin` | 580 |
 | `12345678` | 552 |
 | `12345` | 472 |
-| `1` | 365 |
+| `1` | 366 |
 | `admin123` | 351 |
 | `P@ssw0rd` | 345 |
 | `1111` | 233 |
-| `admin@123` | 216 |
+| `admin@123` | 217 |
 | `abc123` | 211 |
 | `abcd1234` | 210 |
 
