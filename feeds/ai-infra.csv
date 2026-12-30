@@ -73,6 +73,7 @@ ip,category,confidence,first_seen,last_seen,tags,evidence
 192.42.116.47,docker-abuse,95,2026-11-13,2026-12-30,abuse|docker|gpu-probing|honeypot|jupyter|multi-sensor|php|ssh,gpu-probing:gpu-recon-command
 192.42.116.116,docker-abuse,95,2026-11-03,2026-12-30,abuse|docker|gpu-probing|honeypot|iis|jupyter|multi-sensor|nemesiis|vllm,nemesiis:injection-request|gpu-probing:gpu-recon-command
 192.42.116.113,ssh-exploit,95,2026-11-05,2026-12-30,abuse|bruteforce|docker|exploit|gpu-probing|honeypot|multi-sensor|ssh|vllm,gpu-probing:gpu-recon-command
+192.42.116.112,ssh-exploit,95,2026-11-03,2026-12-30,abuse|bruteforce|docker|exploit|honeypot|multi-sensor|ollama|php|prompt-abuse|ssh|vllm,prompt-abuse:prompt-sent
 192.42.116.105,docker-abuse,95,2026-11-02,2026-12-30,abuse|docker|gpu-probing|honeypot|mcp|multi-sensor|vllm,gpu-probing:gpu-recon-command
 192.42.116.101,docker-abuse,95,2026-10-20,2026-12-30,abuse|docker|gpu-probing|honeypot|multi-sensor|vllm,gpu-probing:gpu-recon-command
 192.42.116.100,docker-abuse,95,2026-11-04,2026-12-30,abuse|bruteforce|docker|gpu-probing|honeypot|multi-sensor|ray|ssh|vllm,gpu-probing:gpu-recon-command
@@ -102,6 +103,7 @@ ip,category,confidence,first_seen,last_seen,tags,evidence
 78.174.210.99,ollama-abuse,90,2026-11-06,2026-12-30,abuse|hfhub|honeypot|iis|llamacpp|ollama|prompt-abuse|vllm,prompt-abuse:prompt-sent
 77.239.124.235,ssh-exploit,90,2026-12-27,2026-12-30,bruteforce|exploit|gpu-probing|honeypot|ssh,gpu-probing:gpu-recon-command
 77.239.124.216,ssh-exploit,90,2026-12-04,2026-12-30,bruteforce|exploit|gpu-probing|honeypot|ssh,gpu-probing:gpu-recon-command
+72.251.221.24,ollama-abuse,90,2026-12-30,2026-12-30,abuse|honeypot|ollama|prompt-abuse,prompt-abuse:prompt-sent
 67.215.237.87,vllm-abuse,90,2026-12-27,2026-12-30,abuse|exploit|honeypot|iis|jupyter|llamacpp|ollama|prompt-abuse|ray|redis|vllm,prompt-abuse:prompt-sent
 5.196.129.56,docker-abuse,90,2026-12-30,2026-12-30,abuse|docker|gpu-probing|honeypot,gpu-probing:gpu-recon-command
 5.189.152.4,mcp-abuse,90,2026-12-28,2026-12-30,abuse|honeypot|mcp,
@@ -111,14 +113,17 @@ ip,category,confidence,first_seen,last_seen,tags,evidence
 35.210.23.177,redis-exploit,90,2026-12-09,2026-12-30,exploit|honeypot|iis|mcp|redis,
 217.154.100.96,mcp-abuse,90,2026-11-09,2026-12-30,abuse|honeypot|mcp,
 212.102.51.113,ollama-abuse,90,2026-12-30,2026-12-30,abuse|honeypot|ollama|prompt-abuse,prompt-abuse:prompt-sent
+201.87.92.207,docker-abuse,90,2026-12-30,2026-12-30,abuse|docker|gpu-probing|honeypot,gpu-probing:gpu-recon-command
 2.57.122.209,ssh-exploit,90,2026-09-16,2026-12-30,bruteforce|exploit|gpu-probing|honeypot|ssh,gpu-probing:gpu-recon-command
 198.200.42.124,ollama-abuse,90,2026-11-26,2026-12-30,abuse|honeypot|key-replay|llamacpp|ollama|prompt-abuse,prompt-abuse:prompt-sent
 194.238.26.111,mcp-abuse,90,2026-12-28,2026-12-30,abuse|honeypot|mcp,
+193.47.62.237,redis-exploit,90,2026-12-21,2026-12-30,exploit|honeypot|iis|mcp|redis|vllm,
 185.245.85.150,docker-abuse,90,2026-12-30,2026-12-30,abuse|docker|gpu-probing|honeypot,gpu-probing:gpu-recon-command
 185.220.101.153,docker-abuse,90,2026-11-12,2026-12-30,abuse|docker|gpu-probing|honeypot,gpu-probing:gpu-recon-command
 18.141.110.85,ollama-abuse,90,2026-12-26,2026-12-30,abuse|honeypot|litellm|mcp|ollama|prompt-abuse|vllm,prompt-abuse:prompt-sent
 173.33.138.182,mcp-abuse,90,2026-12-26,2026-12-30,abuse|hfhub|honeypot|jupyter|llamacpp|mcp|vllm,
 173.249.56.122,mcp-abuse,90,2026-12-30,2026-12-30,abuse|honeypot|mcp,
+168.138.112.29,mcp-abuse,90,2026-10-18,2026-12-30,abuse|honeypot|mcp,
 163.245.207.210,mcp-abuse,90,2026-12-27,2026-12-30,abuse|honeypot|mcp,
 158.101.37.97,mcp-abuse,90,2026-12-08,2026-12-30,abuse|honeypot|mcp,
 154.192.13.157,ollama-abuse,90,2026-12-30,2026-12-30,abuse|honeypot|ollama|prompt-abuse,prompt-abuse:prompt-sent
@@ -126,7 +131,9 @@ ip,category,confidence,first_seen,last_seen,tags,evidence
 151.243.11.111,redis-exploit,90,2026-11-21,2026-12-30,exploit|honeypot|llamacpp|mcp|redis,
 146.70.144.48,llamacpp-abuse,90,2026-12-10,2026-12-30,abuse|honeypot|llamacpp|ollama|prompt-abuse,prompt-abuse:prompt-sent
 146.59.197.49,mcp-abuse,90,2026-10-12,2026-12-30,abuse|honeypot|mcp,
+144.126.201.180,redis-exploit,90,2026-12-30,2026-12-30,exploit|honeypot|llamacpp|redis,
 142.111.194.129,ollama-abuse,90,2026-12-08,2026-12-30,abuse|honeypot|ollama|prompt-abuse,prompt-abuse:prompt-sent
+142.11.255.105,mcp-abuse,90,2026-12-30,2026-12-30,abuse|honeypot|mcp,
 141.11.50.142,llamacpp-abuse,90,2026-12-30,2026-12-30,abuse|honeypot|llamacpp|ollama|prompt-abuse,prompt-abuse:prompt-sent
 132.196.85.195,llamacpp-abuse,90,2026-12-30,2026-12-30,abuse|honeypot|llamacpp|prompt-abuse,prompt-abuse:prompt-sent
 130.210.1.19,mcp-abuse,90,2026-12-30,2026-12-30,abuse|honeypot|mcp,
@@ -215,7 +222,6 @@ ip,category,confidence,first_seen,last_seen,tags,evidence
 195.20.205.214,docker-abuse,90,2026-12-29,2026-12-29,abuse|docker|gpu-probing|honeypot,gpu-probing:gpu-recon-command
 195.178.110.228,ssh-bruteforce,90,2026-09-14,2026-12-29,bruteforce|exploit|gpu-probing|honeypot|ssh,gpu-probing:gpu-recon-command
 195.178.110.227,ssh-exploit,90,2026-09-15,2026-12-29,bruteforce|exploit|gpu-probing|honeypot|ssh,gpu-probing:gpu-recon-command
-193.47.62.237,redis-exploit,90,2026-12-21,2026-12-29,exploit|honeypot|iis|mcp|redis|vllm,
 193.47.62.148,ssh-bruteforce,90,2026-12-01,2026-12-29,bruteforce|exploit|gpu-probing|honeypot|ssh,gpu-probing:gpu-recon-command
 193.32.162.84,ssh-exploit,90,2026-09-15,2026-12-29,bruteforce|exploit|gpu-probing|honeypot|ssh,gpu-probing:gpu-recon-command
 192.42.116.59,docker-abuse,90,2026-12-21,2026-12-29,abuse|docker|gpu-probing|honeypot,gpu-probing:gpu-recon-command
@@ -228,7 +234,6 @@ ip,category,confidence,first_seen,last_seen,tags,evidence
 169.58.155.11,mcp-abuse,90,2026-12-23,2026-12-29,abuse|honeypot|mcp,
 169.58.123.254,mcp-abuse,90,2026-10-20,2026-12-29,abuse|honeypot|mcp,
 169.150.218.76,ollama-abuse,90,2026-12-29,2026-12-29,abuse|honeypot|ollama|prompt-abuse,prompt-abuse:prompt-sent
-168.138.112.29,mcp-abuse,90,2026-10-18,2026-12-29,abuse|honeypot|mcp,
 161.97.123.70,mcp-abuse,90,2026-12-19,2026-12-29,abuse|honeypot|mcp,
 161.118.193.89,docker-abuse,90,2026-12-29,2026-12-29,abuse|docker|gpu-probing|honeypot|php,gpu-probing:gpu-recon-command
 158.69.219.21,mcp-abuse,90,2026-11-30,2026-12-29,abuse|honeypot|mcp,
@@ -448,7 +453,6 @@ ip,category,confidence,first_seen,last_seen,tags,evidence
 35.206.133.147,ssh-bruteforce,95,2026-11-02,2026-12-26,bruteforce|honeypot|iis|mcp|multi-sensor|php|ssh,
 192.42.116.66,docker-abuse,95,2026-11-12,2026-12-26,abuse|docker|gpu-probing|honeypot|jupyter|llamacpp|multi-sensor|vllm,gpu-probing:gpu-recon-command
 192.42.116.45,docker-abuse,95,2026-11-02,2026-12-26,abuse|docker|gpu-probing|honeypot|mcp|multi-sensor|ray|vllm,gpu-probing:gpu-recon-command
-192.42.116.112,ssh-exploit,95,2026-11-03,2026-12-26,bruteforce|docker|exploit|honeypot|multi-sensor|php|ssh|vllm,
 185.220.100.244,docker-abuse,95,2026-11-05,2026-12-26,abuse|docker|gpu-probing|honeypot|litellm|multi-sensor|vllm,gpu-probing:gpu-recon-command
 179.167.57.199,docker-abuse,95,2026-12-22,2026-12-26,abuse|docker|gpu-probing|honeypot|multi-sensor|ray,gpu-probing:gpu-recon-command
 154.31.159.91,mcp-abuse,95,2026-12-17,2026-12-26,abuse|docker|gpu-probing|hfhub|honeypot|iis|jupyter|litellm|llamacpp|mcp|multi-sensor|ollama|ray|vllm,gpu-probing:gpu-recon-command
