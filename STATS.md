@@ -2,23 +2,23 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**8834 attackers** · **2,063,685 hostile actions** · covering 110 day(s) through 2026-12-31
+**8839 attackers** · **2,063,846 hostile actions** · covering 110 day(s) through 2026-12-31
 
 | signal | count |
 |---|---|
 | GPU / AI-hardware probing | 552 |
 | Used a planted canary credential | 691 |
-| Seen on more than one sensor | 523 |
+| Seen on more than one sensor | 524 |
 | Stage-2 hosts named in payloads | 110 |
 
 ### By category
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 15073 |
-| `ssh-bruteforce` | 2971 |
+| `canary-aws-key` | 15075 |
+| `ssh-bruteforce` | 2973 |
 | `ssh-exploit` | 1534 |
-| `redis-exploit` | 523 |
+| `redis-exploit` | 526 |
 | `mcp-abuse` | 514 |
 | `docker-abuse` | 504 |
 | `llamacpp-abuse` | 478 |
@@ -32,25 +32,25 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 4629 |
-| `mcp` | 1049 |
+| `ssh` | 4631 |
+| `mcp` | 1050 |
 | `llamacpp` | 985 |
-| `litellm` | 755 |
+| `litellm` | 756 |
 | `docker` | 698 |
 | `vllm` | 630 |
 | `ollama` | 568 |
-| `redis` | 546 |
-| `php` | 402 |
-| `jupyter` | 400 |
+| `redis` | 549 |
+| `php` | 403 |
+| `jupyter` | 401 |
 | `iis` | 284 |
-| `hfhub` | 270 |
+| `hfhub` | 271 |
 | `ray` | 171 |
 
 ### Top usernames tried
 
 | username | tries |
 |---|---|
-| `root` | 2560 |
+| `root` | 2562 |
 | `admin` | 1287 |
 | `345gs5662d34` | 1112 |
 | `ubuntu` | 513 |
@@ -70,16 +70,16 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | password | tries |
 |---|---|
-| `123456` | 1422 |
+| `123456` | 1423 |
 | `345gs5662d34` | 1093 |
 | `3245gs5662d34` | 1090 |
 | `123` | 851 |
 | `1234` | 765 |
 | `admin` | 587 |
-| `12345678` | 566 |
+| `12345678` | 567 |
 | `12345` | 486 |
 | `1` | 380 |
-| `P@ssw0rd` | 358 |
+| `P@ssw0rd` | 359 |
 | `admin123` | 357 |
 | `1111` | 237 |
 | `admin@123` | 218 |
