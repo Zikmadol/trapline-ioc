@@ -2,7 +2,7 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**8878 attackers** · **2,066,755 hostile actions** · covering 111 day(s) through 2027-01-01
+**8883 attackers** · **2,067,115 hostile actions** · covering 111 day(s) through 2027-01-01
 
 | signal | count |
 |---|---|
@@ -16,9 +16,9 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | category | IPs |
 |---|---|
 | `canary-aws-key` | 15091 |
-| `ssh-bruteforce` | 2987 |
+| `ssh-bruteforce` | 2988 |
 | `ssh-exploit` | 1533 |
-| `redis-exploit` | 532 |
+| `redis-exploit` | 536 |
 | `mcp-abuse` | 514 |
 | `docker-abuse` | 505 |
 | `llamacpp-abuse` | 479 |
@@ -32,34 +32,34 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | protocol | events |
 |---|---|
-| `ssh` | 4645 |
-| `mcp` | 1052 |
-| `llamacpp` | 988 |
-| `litellm` | 757 |
+| `ssh` | 4646 |
+| `mcp` | 1053 |
+| `llamacpp` | 990 |
+| `litellm` | 758 |
 | `docker` | 702 |
-| `vllm` | 632 |
+| `vllm` | 633 |
 | `ollama` | 569 |
-| `redis` | 555 |
+| `redis` | 559 |
 | `php` | 411 |
-| `jupyter` | 402 |
+| `jupyter` | 403 |
 | `iis` | 291 |
-| `hfhub` | 272 |
-| `ray` | 171 |
+| `hfhub` | 275 |
+| `ray` | 172 |
 
 ### Top usernames tried
 
 | username | tries |
 |---|---|
 | `root` | 2573 |
-| `admin` | 1290 |
+| `admin` | 1292 |
 | `345gs5662d34` | 1112 |
-| `ubuntu` | 513 |
+| `ubuntu` | 514 |
 | `ftpuser` | 345 |
 | `guest` | 331 |
 | `user` | 256 |
 | `ftp` | 232 |
 | `config` | 214 |
-| `test` | 207 |
+| `test` | 208 |
 | `bin` | 196 |
 | `george` | 196 |
 | `1234` | 191 |
@@ -81,7 +81,7 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `1` | 383 |
 | `P@ssw0rd` | 361 |
 | `admin123` | 358 |
-| `1111` | 238 |
+| `1111` | 239 |
 | `admin@123` | 219 |
 | `abc123` | 215 |
 | `abcd1234` | 213 |
