@@ -1,11 +1,14 @@
 ip,category,confidence,first_seen,last_seen,tags,evidence
 91.92.47.16,iis-nemesiis,95,2026-12-11,2027-01-01,abuse|exploit|hfhub|honeypot|iis|jupyter|llamacpp|mcp|multi-sensor|nemesiis|nemesiis-exploit|php|php2shell|vllm,php2shell:upload-progress-field|nemesiis:injection-request|nemesiis:exploit-payload
+192.42.116.65,docker-abuse,95,2026-11-05,2027-01-01,abuse|bruteforce|docker|exploit|gpu-probing|honeypot|iis|multi-sensor|nemesiis|php|ssh|vllm,nemesiis:injection-request|gpu-probing:gpu-recon-command
 192.42.116.115,docker-abuse,95,2026-10-22,2027-01-01,abuse|docker|gpu-probing|honeypot|iis|jupyter|litellm|llamacpp|multi-sensor|nemesiis|ollama|vllm,nemesiis:injection-request|gpu-probing:gpu-recon-command
 185.220.101.143,iis-nemesiis,95,2026-12-21,2027-01-01,docker|honeypot|iis|multi-sensor|nemesiis,nemesiis:injection-request
 149.245.193.94,iis-nemesiis,95,2026-12-22,2027-01-01,exploit|hfhub|honeypot|iis|llamacpp|multi-sensor|nemesiis|nemesiis-exploit|php,nemesiis:injection-request|nemesiis:exploit-payload
+95.142.10.239,php-nemesiis,90,2026-12-25,2027-01-01,honeypot|nemesiis|php,nemesiis:injection-request
 94.101.94.160,php-nemesiis,90,2026-12-22,2027-01-01,honeypot|nemesiis|php,nemesiis:injection-request
 91.218.248.1,php-nemesiis,90,2027-01-01,2027-01-01,honeypot|nemesiis|php,nemesiis:injection-request
 51.77.166.142,iis-nemesiis,90,2027-01-01,2027-01-01,honeypot|iis|nemesiis,nemesiis:injection-request
+47.111.118.189,iis-nemesiis,90,2027-01-01,2027-01-01,honeypot|iis|nemesiis,nemesiis:injection-request
 45.66.35.28,iis-nemesiis,90,2027-01-01,2027-01-01,honeypot|iis|nemesiis,nemesiis:injection-request
 217.182.67.132,iis-nemesiis,90,2027-01-01,2027-01-01,honeypot|iis|nemesiis,nemesiis:injection-request
 2.57.122.167,iis-nemesiis,90,2026-12-27,2027-01-01,exploit|honeypot|iis|llamacpp|nemesiis|nemesiis-exploit,nemesiis:injection-request|nemesiis:exploit-payload
@@ -32,13 +35,13 @@ ip,category,confidence,first_seen,last_seen,tags,evidence
 167.86.106.182,iis-nemesiis,90,2027-01-01,2027-01-01,honeypot|iis|nemesiis,nemesiis:injection-request
 163.47.214.206,iis-nemesiis,90,2027-01-01,2027-01-01,honeypot|iis|nemesiis,nemesiis:injection-request
 162.144.207.66,php-nemesiis,90,2027-01-01,2027-01-01,honeypot|nemesiis|php,nemesiis:injection-request
+14.37.87.47,php-nemesiis,90,2027-01-01,2027-01-01,honeypot|nemesiis|php,nemesiis:injection-request
 119.63.93.92,php-nemesiis,90,2026-12-25,2027-01-01,honeypot|nemesiis|php,nemesiis:injection-request
 119.18.13.92,iis-nemesiis,90,2027-01-01,2027-01-01,exploit|honeypot|iis|nemesiis|nemesiis-exploit,nemesiis:injection-request|nemesiis:exploit-payload
 45.138.12.15,canary-aws-key,98,2026-09-21,2026-12-31,canary|cloud-abuse|credential-abuse|exploit|hfhub|honeypot|iis|jupyter|llamacpp|mcp|multi-sensor|nemesiis|nemesiis-exploit|vllm,canary:planted-key-used|nemesiis:injection-request|nemesiis:exploit-payload
 5.2.69.86,docker-abuse,95,2026-11-13,2026-12-31,abuse|docker|gpu-probing|honeypot|iis|jupyter|multi-sensor|nemesiis,nemesiis:injection-request|gpu-probing:gpu-recon-command
 45.138.12.43,iis-nemesiis,95,2026-12-30,2026-12-31,exploit|honeypot|iis|multi-sensor|nemesiis|nemesiis-exploit|php,nemesiis:injection-request|nemesiis:exploit-payload
 43.247.13.248,iis-nemesiis,95,2026-12-18,2026-12-31,exploit|honeypot|iis|multi-sensor|nemesiis|nemesiis-exploit|php,nemesiis:injection-request|nemesiis:exploit-payload
-192.42.116.65,docker-abuse,95,2026-11-05,2026-12-31,abuse|bruteforce|docker|exploit|gpu-probing|honeypot|iis|multi-sensor|nemesiis|php|ssh|vllm,nemesiis:injection-request|gpu-probing:gpu-recon-command
 192.42.116.21,docker-abuse,95,2026-11-12,2026-12-31,abuse|bruteforce|docker|exploit|gpu-probing|honeypot|iis|multi-sensor|nemesiis|ssh,nemesiis:injection-request|gpu-probing:gpu-recon-command
 96.246.216.151,iis-nemesiis,90,2026-12-31,2026-12-31,exploit|honeypot|iis|nemesiis|nemesiis-exploit,nemesiis:injection-request|nemesiis:exploit-payload
 95.143.12.213,php-nemesiis,90,2026-12-31,2026-12-31,honeypot|nemesiis|php,nemesiis:injection-request
@@ -169,7 +172,6 @@ ip,category,confidence,first_seen,last_seen,tags,evidence
 103.215.80.239,php-nemesiis,90,2026-12-26,2026-12-26,honeypot|nemesiis|php,nemesiis:injection-request
 103.127.30.251,php-nemesiis,90,2026-12-26,2026-12-26,honeypot|nemesiis|php,nemesiis:injection-request
 106.54.16.45,iis-nemesiis,95,2026-12-23,2026-12-25,exploit|honeypot|iis|multi-sensor|nemesiis|nemesiis-exploit|php,nemesiis:injection-request|nemesiis:exploit-payload
-95.142.10.239,php-nemesiis,90,2026-12-25,2026-12-25,honeypot|nemesiis|php,nemesiis:injection-request
 93.152.211.14,iis-nemesiis,90,2026-12-18,2026-12-25,exploit|hfhub|honeypot|iis|jupyter|llamacpp|nemesiis|nemesiis-exploit|vllm,nemesiis:injection-request|nemesiis:exploit-payload
 80.75.4.30,php-nemesiis,90,2026-12-25,2026-12-25,honeypot|nemesiis|php,nemesiis:injection-request
 46.19.143.117,iis-nemesiis,90,2026-12-18,2026-12-25,exploit|honeypot|iis|jupyter|llamacpp|nemesiis|nemesiis-exploit|vllm,nemesiis:injection-request|nemesiis:exploit-payload
