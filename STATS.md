@@ -2,7 +2,7 @@
 
 Aggregate, sanitised view of **recent** activity against the Trapline honeypot sensors (the capture window below) — no raw logs, no credentials of ours, no prompts. The IP feed itself (`ips.txt`) is cumulative; these counts are the rolling window.
 
-**8952 attackers** · **2,074,368 hostile actions** · covering 111 day(s) through 2027-01-01
+**8955 attackers** · **2,074,563 hostile actions** · covering 111 day(s) through 2027-01-01
 
 | signal | count |
 |---|---|
@@ -15,17 +15,17 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | category | IPs |
 |---|---|
-| `canary-aws-key` | 15114 |
-| `ssh-bruteforce` | 3006 |
-| `ssh-exploit` | 1532 |
+| `canary-aws-key` | 15116 |
+| `ssh-bruteforce` | 3008 |
+| `ssh-exploit` | 1530 |
 | `redis-exploit` | 549 |
 | `mcp-abuse` | 514 |
 | `docker-abuse` | 507 |
 | `llamacpp-abuse` | 480 |
-| `litellm-key-replay` | 456 |
+| `litellm-key-replay` | 457 |
 | `ollama-abuse` | 305 |
 | `php-nemesiis` | 199 |
-| `iis-nemesiis` | 160 |
+| `iis-nemesiis` | 162 |
 | `jupyter-abuse` | 106 |
 
 ### By protocol
@@ -35,14 +35,14 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `ssh` | 4665 |
 | `mcp` | 1056 |
 | `llamacpp` | 995 |
-| `litellm` | 762 |
+| `litellm` | 764 |
 | `docker` | 708 |
 | `vllm` | 635 |
 | `ollama` | 577 |
 | `redis` | 572 |
 | `php` | 416 |
 | `jupyter` | 406 |
-| `iis` | 322 |
+| `iis` | 324 |
 | `hfhub` | 278 |
 | `ray` | 173 |
 
@@ -54,12 +54,12 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 | `admin` | 1308 |
 | `345gs5662d34` | 1112 |
 | `ubuntu` | 522 |
-| `ftpuser` | 351 |
+| `ftpuser` | 352 |
 | `guest` | 331 |
-| `user` | 258 |
+| `user` | 259 |
 | `ftp` | 234 |
-| `test` | 215 |
 | `config` | 215 |
+| `test` | 214 |
 | `bin` | 198 |
 | `george` | 197 |
 | `1234` | 192 |
@@ -70,20 +70,20 @@ Aggregate, sanitised view of **recent** activity against the Trapline honeypot s
 
 | password | tries |
 |---|---|
-| `123456` | 1451 |
+| `123456` | 1453 |
 | `345gs5662d34` | 1093 |
 | `3245gs5662d34` | 1090 |
-| `123` | 865 |
+| `123` | 866 |
 | `1234` | 776 |
-| `admin` | 591 |
+| `admin` | 592 |
 | `12345678` | 579 |
-| `12345` | 499 |
-| `1` | 394 |
+| `12345` | 500 |
+| `1` | 395 |
 | `P@ssw0rd` | 366 |
 | `admin123` | 360 |
 | `1111` | 240 |
 | `admin@123` | 220 |
-| `abc123` | 216 |
+| `abc123` | 215 |
 | `abcd1234` | 214 |
 
 ### Top commands run
